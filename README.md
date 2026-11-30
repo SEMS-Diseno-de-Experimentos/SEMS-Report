@@ -2673,6 +2673,29 @@ decisión de `AuthenticationService` ante cada respuesta posible del verificador
 | 11 | Alerts | La demanda solo se evaluaba cuando alguien llamaba al *endpoint* de evaluación: una lectura que superaba el umbral no levantaba nada por sí sola, en contra de US29, porque el pico que fija el cargo del mes dura minutos | `DemandChargePreventionFlowTests.DemandChargePrevention_DemandClimbsPastTheContractedPower_WarnsThenRaisesCriticalAndBillsTheExcess` |
 | 12 | Plataforma | La siembra de datos de demostración estaba activa salvo que se la apagara explícitamente, de modo que un despliegue nuevo nacía con cuentas y locales de ejemplo; ahora exige `SEED_DEMO_DATA=true` | `SubscriptionEndpointsTests` y los escenarios de cupos, que contaban los locales de demostración como propios |
 
+**Defectos encontrados en la revisión de noviembre de 2026.** Después de la ejecución documentada se
+recorrió la aplicación como la usaría un cliente, sección por sección, contra una base PostgreSQL 16
+local, y se revisó cada *endpoint* del *backend*. Las cifras de la Figura 142 y de cobertura no se
+modifican: son las de la ejecución del 2 de noviembre. Cada defecto se corrigió en su propio *pull
+request* y, en el *backend*, con una prueba que falla sin la corrección:
+
+| # | Módulo | Defecto | PR | Prueba que lo cubre |
+| --: | :-- | :-- | :-- | :-- |
+| 13 | Seguridad | Cualquier usuario autenticado leía y escribía los datos de otro con solo poner su identificador en la ruta o en la consulta | Backend #18 | `AuthorizationTests.ReadingAnotherUsersDataByItsRoute_IsForbidden` y `WritingDataInAnotherUsersName_IsForbidden` |
+| 14 | Seguridad | Los recursos pedidos por su propio identificador (local, zona, medidor, lectura, alerta, dispositivo, pago, suscripción) no comprobaban a quién pertenecían; ahora responden `403` según la membresía en la organización (administrador, supervisor u operador) | Backend #19 | `ResourceAuthorizationTests.ReadingAnotherAccountsResourcesByTheirIdentifier_IsForbidden`, `ASupervisorOfTheSite_ReachesItsDataWithoutOwningAnythingInIt` y `MembershipAccessPolicyTests` |
+| 15 | Plataforma | `/health/ready` respondía `Healthy` con la base accesible pero sin tablas, mientras todos los *endpoints* respondían `500` | Backend #20 | `HealthEndpointsWithoutSchemaTests.HealthReady_SchemaMissing_Returns503` |
+| 16 | Alerts | El correo se enviaba dentro de la petición que lo originaba, con tres reintentos de 2 y 4 segundos: con el servidor de correo caído, el registro de una cuenta, el cobro de un pago o una lectura con alerta tardaban seis segundos | Backend #21 | Las pruebas de correo existentes, adaptadas al envío diferido (`AccountRecoveryFlowTests`, `DemandChargePreventionFlowTests`). No hay una prueba que mida el tiempo de respuesta |
+| 17 | Plataforma | Una fecha con desplazamiento (`2026-11-20T10:00:00-05:00`) o sin zona llegaba a una columna `timestamptz` con `Kind` distinto de UTC y Npgsql la rechazaba con `500`; una fecha mal escrita también daba `500` en vez de `400` | Backend #22 | `UtcDateTimeConverterTests.EveryWayOfWritingTheSameInstant_ArrivesAsTheSameUtcMoment` y `ADateThatIsNotADate_IsTheCallersMistakeAndNotAServerFailure` |
+| 18 | Device Management | El cupo de dispositivos por local del plan solo lo aplicaba la pantalla: la API aceptaba el undécimo dispositivo de un local del plan Básico | Backend #26 | `DeviceEndpointsTests.Register_BeyondWhatThePlanIncludes_Returns409` y `Register_AfterRemovingOne_FitsAgain` |
+| 19 | Pruebas | La fábrica de pruebas compartía una sola conexión SQLite entre hilos; desde el envío diferido de correo (#16) eso producía un `500` intermitente en CI. En PostgreSQL, la base "sin esquema" de las pruebas de salud era en realidad una copia ya migrada | Backend #24 | Las cuatro suites, en los dos trabajos de CI (SQLite y PostgreSQL) |
+| 20 | Web | Cinco llamadas no coincidían con el contrato de la API: el consumo diario se agrupaba por día UTC y no por día de Lima, la baja de un medidor usaba un *endpoint* inexistente, el estado de un hallazgo se leía de un campo que no existe, el pago enviaba el plan con otra clave y el *token* se decodificaba como *base64* y no *base64url*. La analítica, además, leía varios campos con nombres que la API no publica | Web #6 y #7 | Verificado en el navegador contra la API; la aplicación web no tiene suite automatizada |
+| 21 | Web | La pantalla prometía lo que el plan no daba: cupo de 3 y 10 dispositivos cuando el plan incluye 10 y 50, "Plus" como nombre de un plan inexistente, la última lectura de cada medidor fija en cero, la hora en la zona del navegador, la fecha de renovación confundida con la de cancelación y etiquetas en castellano con la interfaz en inglés | Web #8 | Verificado en el navegador contra la API |
+| 22 | Web | Al fallar el alta de un dispositivo el formulario no decía nada; el `409` del cupo de medidores se explicaba como un código de serie incorrecto; la meta mensual de consumo solo vivía en el navegador aunque la API ya la guarda | Web #9 | Verificado en el navegador contra la API, incluida la meta leída desde un segundo navegador sin datos locales |
+
+Además de las correcciones, el *pipeline* del *backend* ejecuta desde el PR #23 la suite completa también
+contra PostgreSQL 16, que es el motor de producción: hasta entonces solo se probaba sobre SQLite, que
+acepta cosas que PostgreSQL rechaza, como el defecto 17.
+
 ### 6.1.1. Core Entities Unit Tests.
 
 Las pruebas unitarias validan las reglas de dominio de cada módulo de forma aislada: no usan base de
