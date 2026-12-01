@@ -6749,6 +6749,73 @@ codificadas en el panel, de modo que el resultado no depende de quién lo calcul
 > hay episodios de locales reales. La tabla se completa con lo que el panel muestre al cerrar las
 > cuatro semanas, y la interpretación se escribe después de ver los números, no antes.
 
+**Ensayo del piloto con datos sintéticos (no son resultados)**
+
+> ⚠️ **Todo lo que sigue es una simulación.** Los «responsables» son un programa que decide con
+> probabilidades fijadas por el equipo si baja la carga. Estos números **no** dicen si el aviso
+> funciona; dicen si el experimento está bien construido. Ningún dato se escribió en producción.
+
+Como las cuatro semanas del piloto no caben antes de esta entrega, se ensayó el piloto completo
+contra una base de datos aparte, con el script `tools/simulacion/ensayo-del-piloto.mjs` del
+backend. El script usa la API real de punta a punta: crea tres locales como los del diseño
+(8.2.4), los inscribe con consentimiento, envía lecturas cada cinco minutos y deja que **el
+servidor** abra los episodios, sortee el brazo y decida si avisa. Solo la reacción de la persona
+es simulada.
+
+| Parámetro | Valor |
+| :-- | :-- |
+| Locales | PIL-CAD-1 (200 kW), PIL-CAD-2 (160 kW), PIL-IND-1 (60 kW); 8, 8 y 7 episodios por semana |
+| Duración | 4 semanas por escenario, episodios entre 10:00 y 20:30 (hora de Lima) |
+| Reacción | Quien reacciona baja la carga entre 3 y 28 min después del cruce; quien no, entre 34 y 50 min |
+| Diferencias entre locales | +6, 0 y −6 puntos sobre la probabilidad del brazo (para que haya agrupamiento) |
+| Corte de seguridad | 6 % de los episodios de control superan lo contratado |
+| Semilla | 20261201 (el mismo número reproduce exactamente el ensayo) |
+
+Se corrieron dos escenarios, porque un análisis que siempre da «significativo» no sirve:
+
+- **Escenario A, el aviso funciona como supone H1:** 15 % de bajada a tiempo sin aviso, 55 % con
+  el texto A y 65 % con el texto B (los valores del cálculo de muestra de 8.2.5).
+- **Escenario B, el aviso no cambia nada:** 15 % en los tres brazos.
+
+| Escenario | Brazo | Episodios | Bajan en 30 min | Tasa | IC 95 % (Wilson) |
+| :-- | :-- | :-: | :-: | :-: | :-- |
+| A (con efecto) | Control | 31 | 5 | 16,1 % | 7,1 % – 32,6 % |
+| | A: valor medido | 35 | 21 | 60,0 % | 43,6 % – 74,5 % |
+| | B: texto accionable | 26 | 17 | 65,4 % | 46,2 % – 80,6 % |
+| B (sin efecto) | Control | 24 | 3 | 12,5 % | 4,3 % – 31,0 % |
+| | A: valor medido | 25 | 4 | 16,0 % | 6,4 % – 34,6 % |
+| | B: texto accionable | 42 | 7 | 16,7 % | 8,3 % – 30,6 % |
+
+| Escenario | Comparación | Diferencia | IC 95 % (Newcombe) | p (Fisher) | Lectura del panel |
+| :-- | :-- | :-: | :-- | :-: | :-- |
+| A (con efecto) | E1: aviso frente a silencio | +46,2 pp | +25,4 a +60,5 pp | < 0,001 | Hipótesis sostenida (supera el efecto mínimo de 30 pp) |
+| B (sin efecto) | E1: aviso frente a silencio | +3,9 pp | −15,9 a +17,3 pp | 0,753 | Sin diferencia; muestra incompleta (24 de 38 por grupo) |
+
+<strong>Figura 216</strong><br><img src="assets/images/tb2/ensayo-sintetico-con-efecto.png" alt="Panel del experimento con el ensayo sintético, escenario con efecto" style="width: 100vw;">
+
+<strong>Figura 217</strong><br><img src="assets/images/tb2/ensayo-sintetico-sin-efecto.png" alt="Panel del experimento con el ensayo sintético, escenario sin efecto" style="width: 100vw;">
+
+**Qué demuestra el ensayo y qué no.**
+
+- **El análisis detecta un efecto cuando existe y no lo inventa cuando no existe.** Con el mismo
+  código, el escenario A da una diferencia de 46 puntos con p < 0,001 y el B una de 4 puntos con
+  p = 0,75 y un intervalo que contiene el cero.
+- **El tamaño de muestra de 8.2.5 alcanza si el efecto es el supuesto.** Con 92 episodios en cuatro
+  semanas, el escenario A llega al tamaño requerido. En el B el panel avisa que la muestra es
+  insuficiente: con un efecto pequeño, cuatro semanas no bastan, que es justo la regla de extender
+  el piloto (8.5.1).
+- **El agrupamiento se mide.** El escenario B estimó una correlación intraclase de 0,041 y un efecto
+  de diseño de 2,2, que eleva el tamaño requerido de 17 a 38 por grupo. Sin esa corrección se
+  habría declarado suficiente una muestra que no lo es.
+- **El corte de seguridad funciona.** Un episodio de control que superó lo contratado recibió el
+  aviso y salió del análisis (escenario B).
+- **E2 sigue siendo exploratorio.** Aun con 10 puntos de diferencia real entre B y A, el ensayo no
+  la distingue (p = 0,79): confirma la decisión de 8.2.5 de no sacar conclusiones de E2 con este
+  piloto.
+- **No demuestra que el aviso funcione.** Las probabilidades del escenario A las puso el equipo.
+  La única forma de saber si H1 es cierta es el piloto con locales reales; la tabla «Resultados
+  del piloto» sigue vacía a propósito.
+
 ### 8.4.2. Re-scored and Re-prioritized Question Backlog
 
 La primera re-puntuación no depende de los resultados sino del costo de responder, que cambió
@@ -6875,7 +6942,9 @@ de ser afirmaciones y pasaron a tener un criterio de rechazo escrito antes de ve
 a tiempo) no está confirmada ni refutada: el piloto con locales reales empieza cuando estos firmen
 su inscripción. Presentar como resultado el ensayo técnico de la Figura 214 habría sido más
 cómodo y deshonesto; por eso la sección 8.4.1 queda preparada para recibir los datos y no
-rellenada con supuestos.
+rellenada con supuestos. Lo que sí se hizo fue ensayar el piloto con datos sintéticos (8.4.1): el
+análisis encuentra el efecto cuando se lo pone y no lo inventa cuando no está, así que el día que
+lleguen los datos reales el panel los va a leer bien.
 
 **Sobre la responsabilidad profesional.** La revisión previa a la entrega encontró defectos que no
 se veían en una demostración y que comprometían a usuarios reales: credenciales de un integrante
