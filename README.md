@@ -6239,26 +6239,54 @@ una ventana de tiempo. La tabla traduce el material anterior.
 
 ### 8.1.4. Question Backlog
 
-Las ocho preguntas no valen lo mismo. Se ordenan por dos criterios que se multiplican: **cuánto duele
-equivocarse** (si la respuesta es «no», ¿qué parte del producto se cae?) y **qué tan a ciegas estamos**
-(¿hay algún dato que sostenga la respuesta actual?). El costo de responder entra como desempate,
-porque una pregunta barata y decisiva se responde antes que una cara y decisiva.
+El Question Backlog de SEMS reúne las preguntas de investigación identificadas durante la planificación de los experimentos. Su propósito es establecer un orden de prioridad que permita concentrar los esfuerzos del equipo en aquellas preguntas que generan mayor aprendizaje y aportan valor al producto.
 
-| Orden | Pregunta | Costo de equivocarse | Incertidumbre | Costo de responder | Prioridad |
-| --: | :-- | :-- | :-- | :-- | :-- |
-| 1 | Q1 — ¿la alerta provoca la reducción? | Crítico: sin esto no hay propuesta de valor | Total | Medio: exige un local piloto instrumentado un mes | **Ahora** |
-| 2 | Q3 — ¿la alerta accionable funciona mejor que el número crudo? | Alto: define el contenido del aviso | Alta | Bajo: es una variante de texto sobre el mismo piloto | **Ahora** |
-| 3 | Q2 — ¿*push* en vez de correo? | Alto: seis de seis entrevistados piden el celular | Baja: la dirección se conoce, falta la magnitud | Medio: exige terminar la aplicación móvil | **Siguiente** |
-| 4 | Q8 — ¿la instalación por zona es aceptable? | Alto: bloquea la adquisición | Alta | Alto: trabajo de campo con un instalador | **Siguiente** |
-| 5 | Q4 — ¿se entiende el desglose de la factura? | Medio: afecta la percepción de valor, no la función | Media | Bajo: prueba moderada con seis personas | **Siguiente** |
-| 6 | Q6 — ¿cuánto se desplaza el consumo de punta? | Medio | Alta | Alto: dos meses de medición en varios locales | Después |
-| 7 | Q7 — ¿cuántas alertas antes de la fatiga? | Medio: sintoniza el silencio de 30 minutos | Alta | Alto: necesita volumen de alertas que hoy no existe | Después |
-| 8 | Q5 — ¿se usa la vista por zona? | Bajo: es beneficio secundario | Media | Bajo, pero necesita usuarios reales | Después |
+Para establecer la priorización se consideran cuatro criterios:
 
-**Decisión del backlog.** Se ejecutan Q1 y Q3 en el mismo experimento, porque comparten
-instrumentación y población: medir si la alerta provoca acción y, a la vez, si la redacción accionable
-mejora esa tasa. Q2, Q4 y Q8 quedan listas con su tarjeta para el siguiente ciclo. Las tres últimas
-esperan a tener volumen de usuarios, porque hoy responderlas sería inventar los datos.
+- **Confidence (Confianza):** Nivel de confianza del equipo en la respuesta esperada de la pregunta.
+- **Risk (Riesgo):** Consecuencias que podría generar una respuesta contraria a las expectativas del equipo.
+- **Impact (Impacto):** Influencia de la respuesta sobre la propuesta de valor y los objetivos del negocio.
+- **Interest (Interés):** Relevancia de responder la pregunta para el equipo y los segmentos objetivo.
+
+Cada criterio se evalúa mediante una escala del 1 al 5, donde 1 representa el nivel más bajo y 5 el nivel más alto.
+
+Debido a que las preguntas con menor confianza requieren mayor aprendizaje, se utiliza el complemento de la confianza para calcular la puntuación:
+
+**Puntuación = (6 - Confianza) + Riesgo + Impacto + Interés**
+
+En caso de empate, se prioriza la pregunta que presenta mayor riesgo. Si el empate continúa, se considera el costo de responder.
+
+| Orden | ID | Pregunta | Confianza | Riesgo | Impacto | Interés | Puntuación | Costo de responder | Prioridad |
+| --: | :-- | :-- | --: | --: | --: | --: | --: | :-- | :-- |
+| 1 | Q1 | ¿La alerta provoca la reducción de la demanda eléctrica? | 1 | 5 | 5 | 5 | 20 | Medio | Ahora |
+| 2 | Q3 | ¿La alerta accionable funciona mejor que el número crudo? | 2 | 5 | 5 | 4 | 18 | Bajo | Ahora |
+| 3 | Q8 | ¿La instalación por zona es aceptable? | 2 | 4 | 4 | 4 | 16 | Alto | Siguiente |
+| 4 | Q2 | ¿Push en vez de correo? | 4 | 4 | 5 | 5 | 16 | Medio | Siguiente |
+| 5 | Q4 | ¿Se entiende el desglose de la factura? | 3 | 3 | 4 | 4 | 14 | Bajo | Siguiente |
+| 6 | Q6 | ¿Cuánto se desplaza el consumo de punta? | 2 | 3 | 4 | 3 | 14 | Alto | Después |
+| 7 | Q7 | ¿Cuántas alertas antes de la fatiga? | 2 | 3 | 3 | 3 | 13 | Alto | Después |
+| 8 | Q5 | ¿Se usa la vista por zona? | 3 | 2 | 3 | 3 | 11 | Bajo | Después |
+
+**Motivación de las preguntas**
+
+| ID | Motivación |
+| :-- | :-- |
+| Q1 | Determinar si las alertas preventivas generan acciones que contribuyan a reducir la demanda eléctrica. |
+| Q2 | Identificar el canal de comunicación más adecuado para facilitar una respuesta oportuna. |
+| Q3 | Determinar si las recomendaciones específicas generan mayor capacidad de respuesta que los avisos convencionales. |
+| Q4 | Evaluar si los usuarios comprenden los conceptos asociados a la facturación eléctrica. |
+| Q5 | Identificar la utilidad de la información de consumo desagregada por zonas. |
+| Q6 | Determinar el potencial de desplazar el consumo eléctrico hacia horarios de menor costo. |
+| Q7 | Identificar una frecuencia de notificaciones que mantenga la atención del usuario sin generar saturación. |
+| Q8 | Evaluar la aceptación del proceso de instalación y configuración de medidores por zona. |
+
+**Organización del Question Backlog**
+
+- **Ahora:** Q1 y Q3, relacionadas directamente con la propuesta de valor de SEMS y abordadas mediante los experimentos E1 y E2.
+- **Siguiente:** Q8, Q2 y Q4, relacionadas con la adopción del producto, las preferencias de comunicación y la comprensión de la información económica.
+- **Después:** Q6, Q7 y Q5, relacionadas con el comportamiento energético y la interacción de los usuarios durante periodos más amplios.
+
+La priorización permite concentrar los recursos del equipo en las preguntas de mayor relevancia para el negocio, considerando tanto la incertidumbre existente como las consecuencias de tomar decisiones incorrectas.
 
 ### 8.1.5. Experiment Cards
 
