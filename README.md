@@ -7435,7 +7435,68 @@ De esta manera, SEMS incorpora un proceso de aprendizaje continuo que vincula la
 
 ### 8.6.2. Resumen usando Gees FrameWork
 
-> `<Pendiente: resumen del producto To-Be con el Gees Framework, según el formato visto en clase.>`
+**Producto: Smart Energy Management System (SEMS)**
+
+SEMS es una plataforma digital desarrollada por la startup Energix, orientada al monitoreo y la gestión eficiente del consumo energético de establecimientos comerciales.
+
+**Problemática**
+
+Los establecimientos comerciales presentan dificultades para controlar sus gastos eléctricos, identificar incrementos inesperados de demanda y comprender los diferentes conceptos asociados a la facturación de energía. Esta situación limita su capacidad para identificar oportunidades de ahorro y tomar decisiones oportunas.
+
+**Segmentos objetivo**
+
+- Responsables de operaciones y mantenimiento de cadenas de establecimientos comerciales.
+- Propietarios y administradores de establecimientos independientes.
+
+**Propuesta de valor**
+
+SEMS proporciona información centralizada sobre el consumo energético, demanda eléctrica, costos estimados y comportamiento de los establecimientos. Mediante alertas preventivas y recomendaciones accionables, busca facilitar la toma de decisiones y contribuir a una gestión energética más eficiente.
+
+**Ecosistema del producto**
+
+| Componente | Descripción |
+| :-- | :-- |
+| Landing Page | Presenta la propuesta de valor, las funcionalidades, los planes de suscripción y las condiciones del servicio. |
+| Frontend Web Application | Permite administrar establecimientos, consultar indicadores energéticos, visualizar alertas y analizar información de consumo. |
+| Native Mobile Application | Facilita el acceso a la información energética desde dispositivos móviles. |
+| RESTful API | Centraliza la lógica de negocio, el procesamiento de información y la comunicación entre los componentes del sistema. |
+| Experimentation Pipeline | Permite registrar episodios, asignar variantes experimentales, recolectar datos y analizar los resultados de los experimentos. |
+
+**Evolución del producto To-Be**
+
+La evolución de SEMS contempla mejoras orientadas a fortalecer la utilidad del producto y generar información que permita evaluar sus hipótesis de negocio.
+
+| User Story | Mejora |
+| :-- | :-- |
+| US45 | Registro de episodios de demanda eléctrica. |
+| US46 | Registro de eventos de interacción con el producto. |
+| US47 | Asignación aleatoria de episodios experimentales. |
+| US48 | Alertas accionables con recomendaciones específicas. |
+| US49 | Panel de resultados de los experimentos. |
+| US50 | Notificaciones push en dispositivos móviles. |
+| US51 | Confirmación de acciones realizadas ante alertas. |
+| US52 | Personalización de los canales de notificación. |
+| US53 | Informe mensual de ahorro energético verificado. |
+
+**Experimentación y aprendizaje continuo**
+
+El proceso de Experiment-Driven Development permite orientar la evolución del producto mediante preguntas de investigación, hipótesis, métricas y condiciones experimentales previamente definidas.
+
+Los experimentos E1 y E2 se enfocan en evaluar la respuesta de los usuarios ante alertas preventivas y determinar la utilidad de las recomendaciones accionables frente a los avisos convencionales.
+
+La instrumentación y los ensayos técnicos permiten verificar el funcionamiento del proceso de experimentación, mientras que la evidencia de campo permite evaluar las hipótesis relacionadas con el comportamiento de los usuarios.
+
+**Modelo de negocio**
+
+SEMS considera un modelo Software as a Service (SaaS), mediante planes de suscripción que responden a las necesidades de los diferentes segmentos objetivo. La propuesta busca generar valor mediante la identificación de oportunidades de ahorro energético y la reducción de costos operativos.
+
+**Impacto y responsabilidad**
+
+La plataforma busca generar un impacto económico, social y ambiental positivo mediante la gestión responsable de los recursos energéticos. Asimismo, considera principios de privacidad, seguridad, accesibilidad y transparencia en el tratamiento de la información.
+
+**Visión del producto**
+
+SEMS busca consolidarse como una herramienta de apoyo para la gestión energética de establecimientos comerciales, incorporando un proceso de mejora continua que permita orientar sus funcionalidades hacia las necesidades de los usuarios y tomar decisiones sustentadas en evidencia.
 
 ## Matriz de Evaluación Ética y de Impacto
 
