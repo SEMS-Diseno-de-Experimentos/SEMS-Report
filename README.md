@@ -2546,8 +2546,66 @@ sin errores de servidor, y ningún plan de pago se activa sin cobro.
 **Figura 139**  
 ![WebDeploy](assets/webDeploy.PNG)
 
-
 ### 5.2.4. Acuerdo de Servicio - SaaS
+
+SEMS establece un acuerdo de servicio bajo el modelo Software as a Service (SaaS), mediante el cual los usuarios pueden acceder a las funcionalidades de monitoreo y gestión energética a través de una suscripción. Este acuerdo define las condiciones de uso de la plataforma, los derechos y responsabilidades de los usuarios y los compromisos del proveedor, promoviendo una relación transparente, segura y responsable.
+
+**Alcance del servicio**
+
+La plataforma proporciona herramientas para visualizar el consumo energético, monitorear la demanda eléctrica, configurar alertas, consultar estimaciones de costos y obtener recomendaciones que contribuyan a mejorar la eficiencia energética de los establecimientos comerciales. El acceso a determinadas funcionalidades depende del plan de suscripción seleccionado por el usuario.
+
+**Derechos de los usuarios**
+
+- Acceder a las funcionalidades correspondientes al plan de suscripción contratado.
+- Consultar la información energética de los establecimientos bajo su administración.
+- Recibir información clara sobre las características, costos y condiciones del servicio.
+- Solicitar asistencia ante inconvenientes relacionados con el funcionamiento de la plataforma.
+- Solicitar el acceso, actualización o eliminación de sus datos personales, según corresponda.
+
+**Responsabilidades de los usuarios**
+
+- Proporcionar información correcta y actualizada durante el registro y configuración de sus establecimientos.
+- Mantener la confidencialidad de sus credenciales de acceso.
+- Utilizar la plataforma de manera responsable y exclusivamente para fines autorizados.
+- Cumplir con las condiciones de pago correspondientes al plan seleccionado.
+- Evitar cualquier actividad que comprometa la seguridad, disponibilidad o integridad del sistema.
+
+**Responsabilidades del proveedor**
+
+- Procurar la disponibilidad y el correcto funcionamiento de la plataforma.
+- Aplicar medidas de seguridad para proteger la información almacenada y procesada.
+- Realizar actividades de mantenimiento y actualización orientadas a mejorar la calidad del servicio.
+- Comunicar cambios relevantes relacionados con las condiciones de uso y las características del servicio.
+- Promover la accesibilidad y facilidad de uso de los productos digitales.
+
+**Planes de suscripción y pagos**
+
+El acceso a los servicios de SEMS se organiza mediante planes de suscripción que responden a las necesidades de los diferentes segmentos objetivo. Las características, precios y limitaciones de cada plan se comunican de manera transparente antes de su contratación. Los usuarios pueden gestionar su suscripción de acuerdo con las condiciones del plan seleccionado.
+
+**Privacidad y protección de datos**
+
+La información personal, comercial y energética proporcionada por los usuarios se utiliza para facilitar el funcionamiento de la plataforma. Los datos de consumo energético pertenecen al cliente y pueden utilizarse de manera agregada para el análisis de métricas, la evaluación de experimentos y la mejora continua del producto, evitando la exposición innecesaria de información personal.
+
+SEMS promueve la minimización de datos, el control de acceso y la protección de la información sensible como principios fundamentales del tratamiento responsable de la información.
+
+**Disponibilidad y mantenimiento**
+
+La plataforma contempla actividades de mantenimiento preventivo y correctivo para favorecer la continuidad del servicio. No obstante, pueden producirse interrupciones relacionadas con actualizaciones, problemas de conectividad o servicios de infraestructura externos.
+
+**Limitaciones del servicio**
+
+Las estimaciones de costos, alertas y recomendaciones proporcionadas por SEMS constituyen herramientas de apoyo para la toma de decisiones. Estas no sustituyen las mediciones oficiales de las empresas proveedoras de energía eléctrica ni garantizan un ahorro económico determinado, debido a que los resultados dependen de las condiciones y decisiones operativas de cada establecimiento.
+
+**Ética y responsabilidad profesional**
+
+El acuerdo de servicio considera los principios de responsabilidad profesional, privacidad, transparencia y protección del interés de los usuarios establecidos en los códigos de ética de ACM/IEEE y del Colegio de Ingenieros del Perú. Asimismo, promueve el uso responsable de la tecnología para contribuir a la eficiencia energética y reducir el impacto ambiental asociado al consumo eléctrico.
+
+**Acceso al acuerdo de servicio**
+
+Los términos y condiciones del servicio se encuentran disponibles en la Landing Page de SEMS, facilitando su consulta por parte de los visitantes y usuarios de la plataforma.
+
+URL: https://sems-diseno-de-experimentos.github.io/SEMS-Landing-Page/terms.html
+
 
 El acuerdo de servicio establece los derechos, obligaciones y restricciones de quienes usan la
 plataforma. Está publicado como *Terms and Conditions* en el *Landing Page*, en inglés y en español
@@ -6686,35 +6744,425 @@ del historial de cada repositorio en GitHub:
 
 ### 8.3.4. To-Be Validation Interviews
 
+La validación To-Be de SEMS conserva las actividades de evaluación de la experiencia original y amplía su alcance a las mejoras definidas en el To-Be Product Backlog.
+
+Se consideran los dos segmentos objetivo y los flujos de la Landing Page y de las aplicaciones web y móvil. Las actividades complementarias se vinculan con las historias de usuario US48, US50, US51, US52 y US53, orientadas a facilitar la atención de alertas, la comunicación oportuna y la comprensión del ahorro energético.
+
+Los registros de la sección 6.3 sustentan la identificación de necesidades y la formulación de estas mejoras.
+
 #### 8.3.4.1. Diseño de Entrevistas
 
-Las entrevistas de validación To-Be se hacen con los responsables de los locales piloto, al
-terminar la primera semana del piloto. No preguntan si la alerta «les gustó», que mide cortesía
-(8.2.6), sino que observan lo que hacen con ella.
+**Segmento 1:** Responsables de operaciones y mantenimiento de cadenas de retail.
 
-| Segmento | Participantes | Elementos a validar |
-| :-- | :-- | :-- |
-| #1 Responsables de operaciones de cadenas | 3 a 5, de los locales de cadena del piloto | Tarjeta de inscripción, alerta A, alerta B, panel de consumo por zona |
-| #2 Propietarios de establecimientos independientes | 3 a 5 | Tarjeta de inscripción, alerta A, alerta B, factura estimada |
+**Objetivo:** Validar la supervisión de varios establecimientos, administración de medidores, gestión de alertas y generación de reportes energéticos.
 
-**Guion (20 minutos por persona)**
+**Landing Page**
 
-1. Lea la tarjeta del piloto en la ficha de su local. ¿Qué entiende que va a pasar con sus avisos? *(Se anota si menciona que una parte se retiene y que por encima de lo contratado siempre se avisa.)*
-2. Se le muestra un aviso real de su local, en la variante que le tocó. ¿Qué haría ahora mismo? *(Se anota la acción que nombra y el tiempo que tarda en nombrarla.)*
-3. Se le muestra la otra variante del mismo episodio. ¿Cuál le dice antes qué hacer? ¿Por qué?
-4. En la factura estimada de su local, ¿qué concepto pesa más en su recibo? *(Pregunta Q4, sin nombrar antes los conceptos.)*
-5. ¿Qué le haría salir del piloto?
+1. **Comprensión del servicio**
+    - Tarea: Explore libremente la página principal de SEMS e identifique qué servicio ofrece la plataforma.
+    - Pregunta: ¿Cómo describiría el servicio de SEMS a otro responsable de operaciones?
 
-Las respuestas se evalúan con el mismo formato de heurísticas de la sección 6.3.3.
+2. **Planes de suscripción**
+    - Tarea: Busque los planes de suscripción e identifique cuál podría utilizar una cadena con varios establecimientos.
+    - Pregunta: ¿Qué información utilizaría para decidir si contratar ese plan?
+
+**Aplicación web y móvil**
+
+3. **Registro de establecimientos**
+    - Tarea: Registre un establecimiento de prueba utilizando su categoría tarifaria y potencia contratada.
+    - Pregunta: ¿Qué dato o paso le resultó más difícil de completar?
+
+4. **Comparación entre establecimientos**
+    - Tarea: Compare el consumo energético de tres establecimientos e identifique cuál presenta el peor desempeño.
+    - Pregunta: ¿Qué establecimiento considera prioritario revisar y por qué?
+
+5. **Registro de medidores**
+    - Tarea: Vincule un medidor inteligente de prueba a la zona de cámaras frigoríficas de un establecimiento.
+    - Pregunta: ¿Qué tan claro le resultó el proceso para asignar el medidor a la zona correspondiente?
+
+6. **Alertas preventivas**
+    - Tarea: Revise una alerta que indica que un establecimiento ha alcanzado el 85 % de su potencia contratada.
+    - Pregunta: ¿Cuánto margen de potencia queda disponible antes de superar el límite contratado?
+
+7. **Gestión de alertas**
+    - Tarea: Busque una alerta pendiente, revísela, márquela como reconocida y posteriormente como resuelta.
+    - Pregunta: ¿Qué diferencia entendió entre reconocer y resolver una alerta?
+
+8. **Configuración tarifaria**
+    - Tarea: Revise la tarifa eléctrica de un establecimiento e identifique los conceptos correspondientes a hora punta, fuera de punta y potencia.
+    - Pregunta: ¿Qué diferencia identifica entre estos conceptos de facturación?
+
+9. **Factura estimada**
+    - Tarea: Consulte la proyección mensual de la factura eléctrica y revise el desglose de costos.
+    - Pregunta: ¿Cuál es el concepto que representa el mayor costo en la factura mostrada?
+
+10. **Generación de reportes**
+    - Tarea: Genere un reporte mensual de consumo energético de un establecimiento para presentarlo a gerencia.
+    - Pregunta: ¿Qué información del reporte utilizaría para justificar una decisión de ahorro energético?
+
+**Evaluación final**
+
+11. **Utilidad y mejoras**
+    - Tarea: Recuerde las funcionalidades que acaba de utilizar.
+    - Pregunta: ¿Qué funcionalidad mejoraría primero para facilitar su trabajo como responsable de operaciones?
+
+**Actividades complementarias To-Be**
+
+12. **Alertas accionables (US48)**
+    - Tarea: Revise una alerta que identifica la zona de mayor consumo y su aporte estimado en kW.
+    - Pregunta: ¿La recomendación le permite identificar una acción concreta para reducir la demanda?
+
+13. **Notificaciones móviles (US50)**
+    - Tarea: Abra una notificación push y consulte el detalle del establecimiento.
+    - Pregunta: ¿La información facilita una respuesta oportuna?
+
+14. **Confirmación de acciones (US51)**
+    - Tarea: Registre la confirmación de reducción de carga mediante la opción "ya reduje carga".
+    - Pregunta: ¿Cómo contribuiría esta opción al seguimiento de las alertas?
+
+15. **Preferencia de canal (US52)**
+    - Tarea: Seleccione correo, push o ambos como canales de aviso.
+    - Pregunta: ¿Qué canal se adapta mejor a sus actividades y por qué?
+
+16. **Informe mensual de ahorro verificado (US53)**
+    - Tarea: Compare dos periodos cerrados, revise la demanda máxima, el exceso facturado y el costo evitado en soles; descargue el informe.
+    - Pregunta: ¿Qué información utilizaría para sustentar el valor de SEMS ante la gerencia?
+
+**Segmento 2:** Propietarios y administradores de establecimientos independientes.
+
+**Objetivo:** Validar si las personas pueden comprender el consumo y los costos eléctricos de su negocio, atender alertas y aprovechar recomendaciones de ahorro.
+
+**Landing Page**
+
+1. **Comprensión del servicio**
+    - Tarea: Explore la página principal de SEMS e identifique los beneficios que ofrece para un establecimiento comercial.
+    - Pregunta: ¿Qué beneficio de SEMS considera más relevante para su negocio?
+
+2. **Suscripción y disposición a pagar**
+    - Tarea: Revise los planes disponibles y seleccione el que considere adecuado para un establecimiento independiente.
+    - Pregunta: ¿Qué beneficio necesitaría obtener para justificar el pago de ese plan?
+
+**Aplicación web y móvil**
+
+3. **Registro y acceso**
+    - Tarea: Complete el registro de una cuenta de prueba e intente acceder a SEMS.
+    - Pregunta: ¿En qué parte del proceso necesitó ayuda o información adicional?
+
+4. **Recuperación de contraseña**
+    - Tarea: Imagine que olvidó su contraseña e intente iniciar el proceso para recuperar el acceso.
+    - Pregunta: ¿Qué tan claras le resultaron las instrucciones para recuperar su cuenta?
+
+5. **Panel de consumo**
+    - Tarea: Ingrese al panel principal e identifique el consumo energético y el gasto estimado del establecimiento.
+    - Pregunta: ¿Qué información del panel consultaría primero para controlar sus gastos?
+
+6. **Consumo por zona**
+    - Tarea: Revise el consumo de las diferentes zonas del establecimiento e identifique la que presenta mayor consumo.
+    - Pregunta: ¿En qué zona comenzaría a investigar posibles oportunidades de ahorro?
+
+7. **Factura estimada**
+    - Tarea: Revise el desglose de la factura estimada del establecimiento.
+    - Pregunta: ¿Qué concepto representa el mayor costo en la factura mostrada?
+
+8. **Alerta preventiva**
+    - Tarea: Revise una alerta que indica que el establecimiento ha alcanzado el 85 % de su potencia contratada.
+    - Pregunta: ¿Qué acción tomaría para evitar superar la potencia contratada?
+
+9. **Recomendaciones de ahorro**
+    - Tarea: Revise las recomendaciones de SEMS e identifique una relacionada con el consumo durante las horas punta.
+    - Pregunta: ¿Qué cambio en el funcionamiento de su negocio podría realizar a partir de esa recomendación?
+
+10. **Facilidad de uso**
+    - Tarea: Vuelva a navegar por las pantallas utilizadas durante la sesión.
+    - Pregunta: ¿Qué pantalla le resultó más difícil de comprender?
+
+**Evaluación final**
+
+11. **Valor del producto**
+    - Tarea: Considere su experiencia completa utilizando SEMS.
+    - Pregunta: ¿Recomendaría SEMS a otro propietario de un establecimiento similar al suyo? ¿Por qué?
+
+**Actividades complementarias To-Be**
+
+12. **Alertas accionables (US48)**
+    - Tarea: Revise una alerta que señala la zona de mayor consumo y su aporte estimado en kW.
+    - Pregunta: ¿Comprende qué acción podría tomar sin tener conocimientos técnicos de electricidad?
+
+13. **Notificaciones móviles (US50)**
+    - Tarea: Abra una notificación push y consulte el detalle de su local.
+    - Pregunta: ¿Recibir este aviso en su celular le ayudaría a actuar más rápido?
+
+14. **Confirmación de acciones (US51)**
+    - Tarea: Registre que ha reducido la carga mediante la opción "ya reduje carga".
+    - Pregunta: ¿Qué tan sencillo le resulta confirmar la atención de la alerta?
+
+15. **Preferencia de canal (US52)**
+    - Tarea: Seleccione correo, push o ambos como canales de aviso.
+    - Pregunta: ¿Por dónde preferiría recibir las alertas de su negocio y por qué?
+
+16. **Informe mensual de ahorro verificado (US53)**
+    - Tarea: Compare dos periodos cerrados y consulte el costo evitado en soles.
+    - Pregunta: ¿Esta información le ayudaría a decidir si el servicio justifica el costo de la suscripción?
 
 #### 8.3.4.2. Registro de Entrevistas
 
-| Segmento | Entrevistado | Edad | Distrito | Inicio en el video | Duración | Resumen |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| #1 | `<Pendiente>` | | | | | |
-| #2 | `<Pendiente>` | | | | | |
+Se consideran los registros de las entrevistas de validación documentadas en la sección 6.3.2 como antecedentes para mantener la relación entre las necesidades identificadas y las mejoras To-Be. Los enlaces, tiempos, capturas y resúmenes corresponden a los registros originales, incluidos los escenarios identificados como simulados.
 
-> Se registran cuando se realicen. No se completan con supuestos.
+Las actividades complementarias del diseño To-Be constituyen el instrumento de evaluación de las nuevas funcionalidades.
+
+##### Segmento #1 - Entrevista 1
+
+| Campo | Dato |
+| :-- | :-- |
+| Nombres y apellidos | Valia Mariajose Merino Cardenas |
+| Edad | 27 años |
+| Distrito | Lima |
+| Cargo / tipo de establecimiento | Coordinador de operaciones de cadena (Minimarkets) |
+| Número de locales a cargo | 1 local |
+| URL del video | [Ver video en Google Drive](https://drive.google.com/drive/folders/1w_WQyLCHmkiup2mhkWzIvfTI0g4gWi6J?usp=sharing) |
+| Timing de inicio | 00:25 |
+| Duración | 13:50 |
+| Screenshot | <img src="assets/images/interviews/needfinding/validation-interviews-2.png" alt="Captura Entrevista Valia" width="250"> |
+
+**Resumen de la entrevista**
+
+Valia percibió la plataforma SEMS como un servicio serio, claro y amigable, destacando que su estructura comercial y los planes de pago (*Starter*, *Business* y *Enterprise*) son intuitivos y suficientes para la toma de decisiones al adaptarse lógicamente al tamaño de cada empresa y su número de locales.
+
+Consideró que la interfaz es intuitiva para registrar establecimientos y resaltó el alto valor operativo del sistema en entornos de gestión rigurosa, señalando que utilizaría los reportes de consumo total, históricos a 30 días y comparativas semanales para justificar estrategias de ahorro ante su equipo.
+
+Aunque sugirió optimizar la experiencia visual mediante gráficos de barras de rápida carga y notificaciones urgentes directamente en dispositivos móviles, concluyó que las tarifas son accesibles y que la herramienta alivia de manera considerable la carga del trabajo operativo diario.
+
+**Resumen de Hallazgos Clave:**
+
+- **Percepción de Valor:** Información inmediata y directa, ideal para la toma rápida de decisiones al instante en negocios de un solo local.
+
+- **Curva de Aprendizaje:** La sección de métricas eléctricas avanzadas (diferencia entre potencia $kW$ y energía $kWh$) representó el mayor reto técnico por la complejidad de la jerga, requiriendo traducción a conceptos financieros directos y asistencia visual dentro de la plataforma.
+
+- **Modelo de Negocio:** Considera que la estructura de planes de suscripción (Starter, Business y Enterprise) es clara, intuitiva y predecible desde el primer momento.
+
+- **Disposición a Recomendar:** Alta disposición a recomendar la plataforma a otros administradores de locales independientes por la claridad visual y la capacidad de actuar de inmediato sobre el consumo.
+
+**Relación con las mejoras To-Be:**
+
+La necesidad de recibir notificaciones urgentes en dispositivos móviles se relaciona con US50 y US52. Asimismo, el interés por utilizar reportes para justificar estrategias de ahorro se vincula con US53.
+
+##### Segmento #1 - Entrevista 2
+
+| Campo | Dato |
+| :-- | :-- |
+| Nombres y apellidos | Miguel Pomasonco |
+| Edad | 53 años |
+| Distrito | Lima |
+| Cargo / tipo de establecimiento | Coordinador de tiendas de tamaño mediano de ventas |
+| Número de locales a cargo | 3 |
+| URL del video | [Ver video en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20201a277_upc_edu_pe/IQAV2Urz5uSNQ5ihQ1maxaXSAaPE9ZNyun9sxzKaQkl59Q4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Igdd6N) |
+| Timing de inicio | 00:00 |
+| Duración | 13:50 |
+| Screenshot | <img src="assets/images/interviews/needfinding/validation-interviews-miguel%20pomasonco.png" alt="Captura Entrevista Miguel" width="250"> |
+
+**Resumen de la entrevista**
+
+Durante la entrevista de validación, Miguel Poma Sonco evaluó las principales funcionalidades de SEMS desde la perspectiva de un responsable de operaciones de una cadena de establecimientos.
+
+En el guion de ejemplo, Miguel logró comprender el propósito de la plataforma y destacó la utilidad de monitorear el consumo energético de varios locales desde un mismo lugar. También revisó funciones como el registro de medidores, la comparación entre establecimientos, la gestión de alertas y la generación de reportes.
+
+Entre las dificultades planteadas, se identificó que algunos datos técnicos, como la potencia contratada, podrían necesitar explicaciones más claras. Además, se destacó la importancia de mejorar la comparación entre locales para identificar rápidamente cuáles requieren mayor atención.
+
+**Resumen de Hallazgos Clave:**
+
+- **Percepción de Valor:** Información inmediata y directa, ideal para la toma rápida de decisiones al instante en negocios de un solo local.
+
+- **Curva de Aprendizaje:** La sección de métricas eléctricas avanzadas (diferencia entre potencia $kW$ y energía $kWh$) representó el mayor reto técnico por la complejidad de la jerga, requiriendo traducción a conceptos financieros directos y asistencia visual dentro de la plataforma.
+
+- **Modelo de Negocio:** Considera que la estructura de planes de suscripción (Starter, Business y Enterprise) es clara, intuitiva y predecible desde el primer momento.
+
+- **Disposición a Recomendar:** Alta disposición a recomendar la plataforma a otros administradores de locales independientes por la claridad visual y la capacidad de actuar de inmediato sobre el consumo.
+
+**Relación con las mejoras To-Be:**
+
+La necesidad de simplificar los conceptos eléctricos y facilitar la atención de establecimientos con demanda elevada se relaciona con las alertas accionables de US48 y la confirmación de acciones de US51.
+
+##### Segmento #1 - Entrevista 3
+
+| Campo | Dato |
+| :-- | :-- |
+| Nombres y apellidos | Fabrizzio Estefano Varela Tapia |
+| Edad | 24 años |
+| Distrito | Lima (Santa Paula 375, Lima) |
+| Cargo / tipo de establecimiento | Coordinador de operaciones de cadena (Minimarkets) |
+| Número de locales a cargo | 3 locales |
+| URL del video | [Ver video en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20201a277_upc_edu_pe/IQATQCVhSE1GTY6xwxBHnN1tAU3QJpR2mV7eIusbS_tRVjE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=phh9Wt) |
+| Timing de inicio | 00:00 |
+| Duración | 15:28 |
+| Screenshot | <img src="assets/images/interviews/needfinding/validation-interviews-fabrizio.png" alt="Captura Entrevista Fabrizio" width="250"> |
+
+**Resumen de la entrevista**
+
+Durante la entrevista de validación propuesta, el participante exploró las principales funcionalidades de SEMS relacionadas con el monitoreo y la administración del consumo energético de establecimientos comerciales.
+
+A través de las tareas planteadas, pudo consultar los indicadores de consumo, revisar el historial energético, comparar establecimientos e identificar alertas de demanda elevada.
+
+En las respuestas simuladas, destacó que la plataforma permite visualizar información importante desde un mismo lugar y facilita la identificación de posibles gastos innecesarios. Sin embargo, se plantearon algunas dificultades para interpretar conceptos técnicos, como la potencia contratada y los costos en horas punta y fuera de punta.
+
+También se mencionó que los gráficos podrían incluir explicaciones más sencillas para facilitar su comprensión. En general, el escenario mostró que SEMS podría ser una herramienta útil para mejorar el control energético, aunque sería conveniente simplificar algunos elementos de la interfaz.
+
+**Resumen de Hallazgos Clave:**
+
+- **Percepción de Valor:** Se destacó la utilidad de contar con una plataforma que permita consultar el consumo eléctrico y los gastos estimados de manera centralizada, facilitando la supervisión de los establecimientos.
+
+- **Curva de Aprendizaje:** Los indicadores relacionados con la potencia contratada, el consumo en kWh y las tarifas eléctricas representaron las principales dificultades, por lo que se propuso incorporar explicaciones más sencillas.
+
+- **Monitoreo Energético:** La consulta del historial de consumo y la comparación entre establecimientos se consideraron funcionalidades importantes para identificar aumentos inesperados y posibles oportunidades de ahorro.
+
+- **Alertas Preventivas:** Se valoró la posibilidad de recibir advertencias antes de superar la potencia contratada, ya que permitiría identificar situaciones que necesitan atención.
+
+- **Oportunidades de Mejora:** Se planteó simplificar la presentación de los gráficos, mejorar las explicaciones de los indicadores y facilitar la identificación de los establecimientos con mayor consumo.
+
+- **Valoración General:** La plataforma se consideró una solución potencialmente útil para controlar los gastos eléctricos y apoyar la toma de decisiones, especialmente si la información presentada resulta fácil de comprender.
+
+**Relación con las mejoras To-Be:**
+
+Los aspectos identificados en el escenario se relacionan con US48, US50 y US53, mediante alertas con recomendaciones específicas, notificaciones móviles e informes que faciliten la interpretación del impacto económico.
+
+##### Segmento #2 - Entrevista 1
+
+| Campo | Dato |
+| :-- | :-- |
+| Nombres y apellidos | Yuli Mersi Ordinola Chunga |
+| Edad | 55 años |
+| Distrito | Piura |
+| Cargo / tipo de establecimiento | Propietario y administrador (Salón de eventos/Recepciones) |
+| Número de locales a cargo | 1 local |
+| URL del video | [Ver video en Google Drive](https://drive.google.com/drive/folders/1w_WQyLCHmkiup2mhkWzIvfTI0g4gWi6J?usp=sharing) |
+| Timing de inicio | 00:00 |
+| Duración | 10:00 |
+| Screenshot | <img src="assets/images/interviews/needfinding/validation-interviews-1.png" alt="Captura Entrevista Yuli" width="250"> |
+
+**Resumen de la entrevista**
+
+Yuli consideró que la plataforma mostraba la información de manera clara y directa, lo cual es oportuno para visualizar rápidamente información relevante para tomar decisiones de ahorro en su negocio.
+
+Consideró que la sección de métricas era la más complicada de usar por el hecho de requerir conocimientos sobre potencia y energía eléctrica, pero que era importante que esta información estuviera presente para un entendimiento más completo del comportamiento de los equipos de su negocio.
+
+Ella está dispuesta a recomendar la plataforma a otros dueños de locales comerciales por los beneficios económicos que pueden traer para ellos. Asimismo, comentó que los planes de pago son adecuados para clientes que comienzan a familiarizarse con la plataforma.
+
+**Resumen de Hallazgos Clave:**
+
+- **Percepción de Valor:** Información clara y directa, ideal para la toma rápida de decisiones de ahorro económico en negocios independientes.
+
+- **Curva de Aprendizaje:** La sección de métricas complejas (diferencia entre potencia y energía eléctrica) representó el mayor reto técnico por falta de conocimiento especializado, aunque valoró que los datos sigan presentes.
+
+- **Modelo de Negocio:** Considera que los planes de suscripción y precios de entrada son adecuados para usuarios que recién se familiarizan con la herramienta.
+
+- **Disposición a Recomendar:** Alta disposición a recomendar la plataforma a otros dueños de locales por el beneficio de reducción de costos.
+
+**Relación con las mejoras To-Be:**
+
+La necesidad de presentar información energética de manera comprensible se relaciona con las alertas accionables de US48 y los informes mensuales de ahorro definidos en US53.
+
+##### Segmento #2 - Entrevista 2
+
+| Campo | Dato |
+| :-- | :-- |
+| Nombres y apellidos | Angel Giuseppe Barrera Romero |
+| Edad | 30 años |
+| Distrito | San Isidro |
+| Cargo / tipo de establecimiento | Propietario y administrador (Supermercado) |
+| Número de locales a cargo | 1 local |
+| URL del video | [Ver video en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20201a277_upc_edu_pe/IQBcu7C_i46IS51ETrUuMmtzAYKIJef7de5blIcjo0abksA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ABQgXl) |
+| Timing de inicio | 00:00 |
+| Duración | 10:57 |
+| Screenshot | <img src="assets/images/interviews/needfinding/validation-interviews-angel%20barrera.png" alt="Captura Entrevista Angel" width="250"> |
+
+**Resumen de la entrevista**
+
+Durante la entrevista de validación propuesta para Ángel Giuseppe Barrera Romero, se evaluó SEMS desde la perspectiva de un propietario o administrador de un establecimiento independiente.
+
+En las respuestas simuladas, Ángel destacó la utilidad de consultar el consumo eléctrico, conocer el gasto estimado y recibir alertas cuando el consumo se acerca a los límites establecidos. También exploró las recomendaciones de ahorro energético y el monitoreo por zonas o dispositivos.
+
+Como posibles mejoras, se mencionó la necesidad de explicar algunos gráficos e indicadores de manera más sencilla, especialmente para personas sin conocimientos técnicos sobre electricidad.
+
+Finalmente, se consideró que SEMS podría ayudar a controlar mejor los gastos del negocio, aunque sería importante comprobar su efectividad en la reducción del consumo.
+
+**Resumen de Hallazgos Clave:**
+
+- **Percepción de Valor:** Se destacó la posibilidad de consultar el consumo eléctrico y el gasto estimado del establecimiento de manera rápida, permitiendo tener un mayor control de los costos de electricidad del negocio.
+
+- **Curva de Aprendizaje:** La sección de analíticas y algunos indicadores eléctricos representaron las principales dificultades de comprensión. Se consideró necesario utilizar explicaciones más sencillas para usuarios sin conocimientos técnicos.
+
+- **Modelo de Negocio:** Los planes de suscripción se consideraron una opción interesante, siempre que el ahorro económico conseguido mediante SEMS justifique el costo mensual del servicio.
+
+- **Alertas y Recomendaciones:** Las alertas preventivas y las recomendaciones de ahorro se identificaron como funcionalidades útiles para reconocer consumos elevados y tomar medidas que ayuden a reducir los gastos de electricidad.
+
+- **Disposición a Recomendar:** Se expresó una disposición favorable a recomendar SEMS a otros propietarios de establecimientos independientes, aunque sería importante comprobar que la plataforma realmente permite conseguir ahorros económicos.
+
+**Relación con las mejoras To-Be:**
+
+Las necesidades planteadas en este escenario se relacionan con US48, US51 y US53, mediante recomendaciones accionables, confirmación de acciones ante alertas e informes que permitan comprender los beneficios económicos del servicio.
+
+##### Segmento #2 - Entrevista 3
+
+| Campo | Dato |
+| :-- | :-- |
+| Nombres y apellidos | Jasmin Adriana Urrutia Peña |
+| Edad | 25 años |
+| Distrito | Santiago de Surco (Monterrico, Lima) |
+| Cargo / tipo de establecimiento | Propietario y administrador (Cafetería de especialidad) |
+| Número de locales a cargo | 1 local |
+| URL del video | [Ver video en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310342_upc_edu_pe/IQCCzZrmMHj8QLfYhIwPdf_yAfe1W5vIKjOOoqBx2VmCeH0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9QcnFK) |
+| Timing de inicio | 00:00 |
+| Duración | 14:09 |
+| Screenshot | <img src="assets/images/interviews/needfinding/validation-interviews-jasmin.png" alt="Captura Entrevista Jasmin" width="250"> |
+
+**Resumen de la entrevista**
+
+Durante esta entrevista se evaluó la plataforma SEMS desde la perspectiva de un propietario o administrador de un establecimiento independiente.
+
+En el guion simulado, el participante exploró las principales funcionalidades, como la consulta del consumo eléctrico, la visualización del gasto estimado, las alertas preventivas y las recomendaciones de ahorro energético.
+
+Se destacó que la plataforma permite conocer rápidamente cuánto está consumiendo el negocio y detectar posibles gastos innecesarios. Sin embargo, se plantearon algunas dificultades para comprender ciertos gráficos e indicadores eléctricos, especialmente aquellos relacionados con la potencia contratada y las tarifas.
+
+En general, el participante consideró que SEMS podría ser una herramienta útil para controlar los gastos de electricidad, aunque recomendó simplificar algunas explicaciones para facilitar su uso.
+
+**Resumen de Hallazgos Clave:**
+
+- **Percepción de Valor:** Se destacó la facilidad de consultar el consumo energético y los gastos estimados desde una sola plataforma, permitiendo que los propietarios tengan un mayor control de los costos eléctricos de su negocio.
+
+- **Curva de Aprendizaje:** Algunos conceptos técnicos, como la potencia contratada y la diferencia entre consumo en kWh y demanda en kW, podrían generar dificultades para usuarios sin experiencia en gestión energética.
+
+- **Modelo de Negocio:** En el escenario simulado, se consideró que los planes de suscripción podrían resultar atractivos para pequeños negocios, siempre que el ahorro obtenido justifique el pago mensual del servicio.
+
+- **Alertas y Recomendaciones:** Las alertas de consumo elevado y las recomendaciones de ahorro se identificaron como herramientas útiles para detectar problemas y tomar medidas que permitan reducir los gastos de electricidad.
+
+- **Oportunidades de Mejora:** Se propuso incorporar explicaciones más sencillas en los gráficos, mejorar la presentación de los indicadores y mostrar de manera más clara las recomendaciones de ahorro.
+
+- **Disposición a Recomendar:** En la respuesta simulada, el participante manifestó interés en recomendar SEMS a otros propietarios de pequeños establecimientos, especialmente por su utilidad para controlar los gastos energéticos.
+
+**Relación con las mejoras To-Be:**
+
+Los aspectos identificados en el escenario se relacionan con US48, US50 y US53, mediante recomendaciones de ahorro comprensibles, comunicación oportuna de alertas e información sobre los beneficios económicos asociados a la plataforma.
+
+##### Relación de los hallazgos con las mejoras To-Be
+
+| Necesidad o aspecto identificado | Mejora To-Be | User Story |
+| :-- | :-- | :-- |
+| Simplificar la interpretación de indicadores y recomendaciones energéticas. | Mensaje de alerta con la zona de mayor consumo y su aporte estimado en kW. | US48 |
+| Recibir avisos oportunos en el celular. | Notificaciones push con acceso al detalle del local. | US50 |
+| Dar seguimiento a la atención de alertas. | Confirmación explícita de reducción de carga. | US51 |
+| Adaptar los avisos al canal utilizado por los usuarios. | Preferencia de correo, push o ambos. | US52 |
+| Sustentar el valor económico de la suscripción. | Informe descargable de demanda máxima, exceso facturado y costo evitado en soles. | US53 |
+
+##### Análisis general
+
+Las mejoras propuestas relacionan la experiencia de los segmentos objetivo con los objetivos de experimentación de SEMS.
+
+Para las cadenas de retail se prioriza la supervisión de establecimientos, la atención oportuna de alertas y el sustento de decisiones operativas y económicas ante la gerencia.
+
+Para los establecimientos independientes se prioriza la claridad de las alertas, la facilidad de respuesta y la comprensión del beneficio económico asociado al uso de la plataforma.
+
+Las historias de usuario US45, US46, US47 y US49 complementan estas mejoras mediante la instrumentación, recolección de datos y medición de los experimentos.
+
+De esta manera, el diseño de validación To-Be mantiene una relación directa con las necesidades identificadas en los segmentos objetivo, orientando la evolución de SEMS hacia una experiencia más accesible, útil y enfocada en la eficiencia energética.
 
 ## 8.4. Experiment Aftermath & Analysis
 
