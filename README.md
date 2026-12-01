@@ -87,6 +87,16 @@ Universidad Peruana de Ciencias Aplicadas
 | 0.2.4 | 07/10/26 | @eliocerdan | docs: desarrollar el capítulo VII de DevOps Practices, incluyendo Continuous Integration, Continuous Delivery, Continuous Deployment y Continuous Monitoring |
 | 0.2.5 | 07/10/26 | @eliocerdan | ci: documentar e implementar el workflow de GitHub Actions para build y testing automático del backend |
 | 0.2.6 | 07/10/26 | @eliocerdan | docs: incorporar evidencias de deployment de GitHub Pages, Vercel, Render y documentación Swagger/OpenAPI |
+| 0.3.0 | 02/11/26 | @Alexiz248 | docs: incorporar la sección 6.2 de análisis estático y el capítulo VIII (8.1 a 8.3.2); actualizar los capítulos VI y VII |
+| 0.3.1 | 04/11/26 | @Alexiz248 | docs: distinguir en 8.1.1 lo construido de lo desplegado |
+| 0.3.2 | 08/11/26 | @Alexiz248 | docs: alinear los capítulos IV, V, VII y la sección 8.1.1 con el estado verificado del código |
+| 0.3.3 | 11/11/26 | @nes-ro | docs: completar las auditorías de experiencia de usuario realizada y recibida, con evidencias |
+| 0.3.4 | 12/11/26 | @winniemerino | docs: diseño, registro y evaluación heurística de las entrevistas de validación |
+| 0.3.5 | 12/11/26 | @nes-ro | docs: agregar el video About-the-Web y actualizar enlaces y duraciones de los videos |
+| 0.3.6 | 12/11/26 | @eliocerdan | docs: actualizar el informe del AV2 |
+| 0.3.7 | 30/11/26 | @Alexiz248 | docs: registrar los defectos encontrados en la revisión de noviembre |
+| 0.3.8 | 01/12/26 | @Alexiz248 | docs: actualizar las cifras de pruebas, CI y despliegue |
+| 0.4.0 | 01/12/26 | @Alexiz248 | docs: reestructurar el informe según el enunciado del TB2 (Partes I a III, 5.2.4 Acuerdo de Servicio, 8.3.3 a 8.6, Matriz de Evaluación Ética y de Impacto) |
 
 # Project Report Collaboration Insights
 
@@ -98,166 +108,212 @@ A continuación, se detallan las actividades realizadas en cada entrega, la part
 
 <strong>Figura 2</strong><br><img src="assets/images/others/02-docs-insights-av1.png" alt="Docs Insight AV1" style="width: 100vw;">
 
+**AV2**
+
+El informe creció con el capítulo VIII completo hasta el diseño de experimentos (8.1 a 8.3.2), la
+sección 6.2 de análisis estático, las auditorías de experiencia de usuario y las entrevistas de
+validación. Commits en el repositorio del informe entre el 08/10 y el 14/11: @Alexiz248 18,
+@winniemerino 5, @nes-ro 3, @eliocerdan 1.
+
+**TB2**
+
+Se reestructuró el informe según el enunciado del TB2: Partes I a III, el Acuerdo de Servicio SaaS
+(5.2.4), la evidencia de la aplicación móvil (5.2.5), el ciclo de vida To-Be del experimento
+(8.3.3 a 8.6) y la Matriz de Evaluación Ética y de Impacto. Las secciones que dependen de trabajo
+de campo (entrevistas To-Be, resultados del piloto, videos) quedan marcadas como pendientes y no
+se completan con supuestos.
+
+> `<Agregar la captura de GitHub Insights del repositorio del informe para AV2 y TB2.>`
+
 # Tabla de contenidos
 
-Tabla de contenidos  
-Student Outcome  
+Tabla de contenidos con enlaces a cada sección, hasta el cuarto nivel del esquema.
 
-**Part I: As-Is Software Project**  
-
-**Capítulo I: Introducción**  
-1.1. Startup Profile  
-1.1.1. Descripción de la Startup  
-1.1.2. Perfiles de integrantes del equipo  
-1.2. Solution Profile  
-1.2.1. Antecedentes y problemática  
-1.2.2. Lean UX Process.  
-1.2.2.1. Lean UX Problem Statements.  
-1.2.2.2. Lean UX Assumptions.  
-1.2.2.3. Lean UX Hypothesis Statements.  
-1.2.2.4. Lean UX Canvas.  
-1.3. Segmentos objetivo.  
-
-**Capítulo II: Requirements Elicitation & Analysis**  
-2.1. Competidores.  
-2.1.1. Análisis competitivo.  
-2.1.2. Estrategias y tácticas frente a competidores.  
-2.2. Entrevistas.  
-2.2.1. Diseño de entrevistas.  
-2.2.2. Registro de entrevistas.  
-2.2.3. Análisis de entrevistas.  
-2.3. Needfinding.  
-2.3.1. User Personas.  
-2.3.2. User Task Matrix.  
-2.3.3. User Journey Mapping.  
-2.3.4. Empathy Mapping.  
-2.3.5. As-is Scenario Mapping.  
-2.4. Ubiquitous Language.  
-
-**Capítulo III: Requirements Specification**  
-3.1. To-Be Scenario Mapping.  
-3.2. User Stories.  
-3.3. Product Backlog.  
-3.4. Impact Mapping.  
-
-**Capítulo IV: Product Design**  
-4.1. Style Guidelines.  
-4.1.1. General Style Guidelines.  
-4.1.2. Web Style Guidelines.  
-4.1.3. Mobile Style Guidelines.  
-4.1.3.1. iOS Mobile Style Guidelines.  
-4.1.3.2. Android Mobile Style Guidelines.  
-4.2. Information Architecture.  
-4.2.1. Organization Systems.  
-4.2.2. Labeling Systems.  
-4.2.3. SEO Tags and Meta Tags  
-4.2.4. Searching Systems.  
-4.2.5. Navigation Systems.  
-4.3. Landing Page UI Design.  
-4.3.1. Landing Page Wireframe.  
-4.3.2. Landing Page Mock-up.  
-4.4. Mobile Applications UX/UI Design.  
-4.4.1. Mobile Applications Wireframes.  
-4.4.2. Mobile Applications Wireflow Diagrams.  
-4.4.3. Mobile Applications Mock-ups.  
-4.4.4. Mobile Applications User Flow Diagrams.  
-4.5. Mobile Applications Prototyping.  
-4.5.1. Android Mobile Applications Prototyping.  
-4.5.2. iOS Mobile Applications Prototyping.  
-4.6. Web Applications UX/UI Design.  
-4.6.1. Web Applications Wireframes.  
-4.6.2. Web Applications Wireflow Diagrams.  
-4.6.3. Web Applications Mock-ups.  
-4.6.4. Web Applications User Flow Diagrams.  
-4.7. Web Applications Prototyping.  
-4.8. Domain-Driven Software Architecture.  
-4.8.1. Software Architecture Context Diagram.  
-4.8.2. Software Architecture Container Diagrams.  
-4.8.3. Software Architecture Components Diagrams.  
-4.9. Software Object-Oriented Design.  
-4.9.1. Class Diagrams.  
-4.9.2. Class Dictionary.  
-4.10. Database Design.  
-4.10.1. Relational/Non-Relational Database Diagram.  
-
-**Capítulo V: Product Implementation**  
-5.1. Software Configuration Management.  
-5.1.1. Software Development Environment Configuration.  
-5.1.2. Source Code Management.  
-5.1.3. Source Code Style Guide & Conventions.  
-5.1.4. Software Deployment Configuration.  
-5.2. Product Implementation & Deployment.  
-5.2.1. Sprint Backlogs.  
-5.2.2. Implemented Landing Page Evidence  
-5.2.3. Implemented Frontend-Web Application Evidence  
-5.2.4. Acuerdo de Servicio - SaaS  
-5.2.5. Implemented Native-Mobile Application Evidence  
-5.2.6. Implemented RESTful API and/or Serverless Backend Evidence  
-5.2.7. RESTful API documentation  
-5.2.8. Team Collaboration Insights  
-5.3. Video About-the-Product.  
-5.4. Video About-the-Web.  
-5.5. Deuda técnica identificada.  
-Part II: Verification, Validation & Pipeline
-Capítulo VI: Product Verification & Validation
-6.1. Testing Suites & Validation
-6.1.1. Core Entities Unit Tests.
-6.1.2. Core Integration Tests.
-6.1.3. Core Behavior-Driven Development
-6.1.4. Core System Tests.
-6.2. Static testing & Verification
-6.2.1. Static Code Analysis
-6.2.1.1. Coding standard & Code conventions.
-6.2.1.2. Code Quality & Code Security.
-6.2.2. Reviews
-6.3. Validation Interviews
-6.3.1. Diseño de Entrevistas
-6.3.2. Registro de Entrevistas
-6.3.3. Evaluaciones según heurísticas
-6.4. Auditoría de Experiencias de Usuario
-6.4.1. Auditoría realizada
-6.4.1.1. Información del grupo auditado
-6.4.1.2. Cronograma de auditoría realizada
-6.4.1.3. Contenido de auditoría realizada
-6.4.2. Auditoría recibida
-6.4.2.1. Información del grupo auditor
-6.4.2.2. Cronograma de auditoría recibida
-6.4.2.3. Contenido de auditoría recibida
-6.4.2.4. Resumen de modificaciones para subsanar hallazgos
-Capítulo VII: DevOps Practices
-7.1. ContinuousIntegration
-7.1.1. Tools and Practices.
-7.1.2. Build & Test Suite Pipeline Components.
-7.2. Continuous Delivery
-7.2.1. Tools and Practices.
-7.2.2. Stages Deployment Pipeline Components.
-7.3. Continuous deployment
-7.3.1. Tools and Practices.
-7.3.2. Production Deployment Pipeline Components.
-7.4. Continuous Monitoring
-7.4.1. Tools and Practices
-7.4.2. Monitoring Pipeline Components
-7.4.3. Alerting Pipeline Components
-7.4.4. Notification Pipeline Components.
-Capítulo VIII: Experiment-Driven Development
-8.1. Experiment Planning
-8.1.1. As-Is Summary.
-8.1.2. Raw Material: Assumptions, Knowledge Gaps, Ideas, Claims.
-8.1.3. Experiment-Ready Questions.
-8.1.4. Question Backlog.
-8.1.5. Experiment Cards.
-8.2. Experiment Design
-8.2.1. Hypotheses.
-8.2.2. Domain Business Metrics
-8.2.3. Measures.
-8.2.4. Conditions.
-8.2.5. Scale Calculations and Decisions.
-8.2.6. Methods Selection.
-8.2.7. Data Analytics: Goals, KPIs and Metrics Selection.
-8.2.8. Web and Mobile Tracking Plan.
-8.3. Experimentation
-8.3.1. To-Be User Stories.
-8.3.2. To-Be Product Backlog
+- [Student Outcome](#student-outcome)
+- [Part I: As-Is Software Project](#part-i-as-is-software-project)
+- [Capítulo I: Introducción](#capítulo-i-introducción)
+  - [1.1. Startup Profile](#11-startup-profile)
+    - [1.1.1. Descripción de la Startup](#111-descripción-de-la-startup)
+    - [1.1.2. Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)
+  - [1.2. Solution Profile](#12-solution-profile)
+    - [1.2.1. Antecedentes y problemática](#121-antecedentes-y-problemática)
+    - [1.2.2. Lean UX Process](#122-lean-ux-process)
+      - [1.2.2.1. Lean UX Problem Statements](#1221-lean-ux-problem-statements)
+      - [1.2.2.2. Lean UX Assumptions](#1222-lean-ux-assumptions)
+      - [1.2.2.3. Lean UX Hypothesis Statements](#1223-lean-ux-hypothesis-statements)
+      - [1.2.2.4. Lean UX Canvas](#1224-lean-ux-canvas)
+  - [1.3. Segmentos objetivo](#13-segmentos-objetivo)
+- [Capítulo II: Requirements Elicitation & Analysis](#capítulo-ii-requirements-elicitation--analysis)
+  - [2.1. Competidores](#21-competidores)
+    - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
+    - [2.1.2. Estrategias y tácticas frente a competidores](#212-estrategias-y-tácticas-frente-a-competidores)
+  - [2.2. Entrevistas](#22-entrevistas)
+    - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
+    - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
+    - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
+  - [2.3. Needfinding](#23-needfinding)
+    - [2.3.1. User Personas](#231-user-personas)
+    - [2.3.2. User Task Matrix](#232-user-task-matrix)
+    - [2.3.3. User Journey Mapping](#233-user-journey-mapping)
+    - [2.3.4. Empathy Mapping](#234-empathy-mapping)
+    - [2.3.5. As-is Scenario Mapping](#235-as-is-scenario-mapping)
+  - [2.4. Ubiquitous Language](#24-ubiquitous-language)
+- [Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)
+  - [3.1. To-Be Scenario Mapping](#31-to-be-scenario-mapping)
+  - [3.2. User Stories](#32-user-stories)
+  - [3.3. Product Backlog](#33-product-backlog)
+  - [3.4. Impact Mapping](#34-impact-mapping)
+- [Capítulo IV: Product Design](#capítulo-iv-product-design)
+  - [4.1. Style Guidelines](#41-style-guidelines)
+    - [4.1.1. General Style Guidelines](#411-general-style-guidelines)
+      - [4.1.1.1. Typography](#4111-typography)
+      - [4.1.1.2. Colors](#4112-colors)
+      - [4.1.1.3. Iconography](#4113-iconography)
+      - [4.1.1.4. Spacing and Movement](#4114-spacing-and-movement)
+      - [4.1.1.5. Tone of Communication](#4115-tone-of-communication)
+    - [4.1.2. Web Style Guidelines](#412-web-style-guidelines)
+    - [4.1.3. Mobile Style Guidelines](#413-mobile-style-guidelines)
+      - [4.1.3.1. iOS Mobile Style Guidelines](#4131-ios-mobile-style-guidelines)
+      - [4.1.3.2. Android Mobile Style Guidelines](#4132-android-mobile-style-guidelines)
+  - [4.2. Information Architecture](#42-information-architecture)
+    - [4.2.1. Organization Systems](#421-organization-systems)
+    - [4.2.2. Labeling Systems](#422-labeling-systems)
+    - [4.2.3. SEO Tags and Meta Tags](#423-seo-tags-and-meta-tags)
+    - [4.2.4. Searching Systems](#424-searching-systems)
+    - [4.2.5. Navigation Systems](#425-navigation-systems)
+  - [4.3. Landing Page UI Design](#43-landing-page-ui-design)
+    - [4.3.1. Landing Page Wireframe](#431-landing-page-wireframe)
+    - [4.3.2. Landing Page Mock-up](#432-landing-page-mock-up)
+  - [4.4. Mobile Applications UX/UI Design](#44-mobile-applications-uxui-design)
+    - [4.4.1. Mobile Applications Wireframes](#441-mobile-applications-wireframes)
+    - [4.4.2. Mobile Applications Wireflow Diagrams](#442-mobile-applications-wireflow-diagrams)
+    - [4.4.3. Mobile Applications Mock-ups](#443-mobile-applications-mock-ups)
+    - [4.4.4. Mobile Applications User Flow Diagrams](#444-mobile-applications-user-flow-diagrams)
+  - [4.5. Mobile Applications Prototyping](#45-mobile-applications-prototyping)
+    - [4.5.1. Android Mobile Applications Prototyping](#451-android-mobile-applications-prototyping)
+    - [4.5.2. iOS Mobile Applications Prototyping](#452-ios-mobile-applications-prototyping)
+  - [4.6. Web Applications UX/UI Design](#46-web-applications-uxui-design)
+    - [4.6.1. Web Applications Wireframes](#461-web-applications-wireframes)
+    - [4.6.2. Web Applications Wireflow Diagrams](#462-web-applications-wireflow-diagrams)
+    - [4.6.3. Web Applications Mock-ups](#463-web-applications-mock-ups)
+    - [4.6.4. Web Applications User Flow Diagrams](#464-web-applications-user-flow-diagrams)
+  - [4.7. Web Applications Prototyping](#47-web-applications-prototyping)
+  - [4.8. Domain-Driven Software Architecture](#48-domain-driven-software-architecture)
+    - [4.8.1. Software Architecture Context Diagram](#481-software-architecture-context-diagram)
+    - [4.8.2. Software Architecture Container Diagrams](#482-software-architecture-container-diagrams)
+    - [4.8.3. Software Architecture Components Diagrams](#483-software-architecture-components-diagrams)
+  - [4.9. Software Object-Oriented Design](#49-software-object-oriented-design)
+    - [4.9.1. Class Diagrams](#491-class-diagrams)
+    - [4.9.2. Class Dictionary](#492-class-dictionary)
+    - [4.9.3. Reglas de dominio relevantes](#493-reglas-de-dominio-relevantes)
+  - [4.10. Database Design](#410-database-design)
+    - [4.10.1. Relational Database Diagram](#4101-relational-database-diagram)
+- [Capítulo V: Product Implementation](#capítulo-v-product-implementation)
+  - [5.1. Software Configuration Management](#51-software-configuration-management)
+    - [5.1.1. Software Development Environment Configuration](#511-software-development-environment-configuration)
+    - [5.1.2. Source Code Management](#512-source-code-management)
+    - [5.1.3. Source Code Style Guide & Conventions](#513-source-code-style-guide--conventions)
+    - [5.1.4. Software Deployment Configuration](#514-software-deployment-configuration)
+  - [5.2. Product Implementation & Deployment](#52-product-implementation--deployment)
+    - [5.2.1. Sprint Backlogs](#521-sprint-backlogs)
+    - [5.2.2. Implemented Landing Page Evidence](#522-implemented-landing-page-evidence)
+    - [5.2.3. Implemented Frontend-Web Application Evidence](#523-implemented-frontend-web-application-evidence)
+    - [5.2.4. Acuerdo de Servicio - SaaS](#524-acuerdo-de-servicio---saas)
+    - [5.2.5. Implemented Native-Mobile Application Evidence](#525-implemented-native-mobile-application-evidence)
+    - [5.2.6. Implemented RESTful API and/or Serverless Backend Evidence](#526-implemented-restful-api-andor-serverless-backend-evidence)
+    - [5.2.7. RESTful API Documentation](#527-restful-api-documentation)
+    - [5.2.8. Team Collaboration Insights](#528-team-collaboration-insights)
+  - [5.3. Video About-the-Product](#53-video-about-the-product)
+  - [5.4. Video About-the-Web](#54-video-about-the-web)
+  - [5.5. Deuda técnica identificada](#55-deuda-técnica-identificada)
+- [Part II: Verification, Validation & Pipeline](#part-ii-verification-validation--pipeline)
+- [Capítulo VI: Product Verification & Validation](#capítulo-vi-product-verification--validation)
+  - [6.1. Testing Suites & Validation](#61-testing-suites--validation)
+    - [6.1.1. Core Entities Unit Tests.](#611-core-entities-unit-tests)
+    - [6.1.2. Core Integration Tests.](#612-core-integration-tests)
+    - [6.1.3. Core Behavior-Driven Development](#613-core-behavior-driven-development)
+    - [6.1.4. Core System Tests.](#614-core-system-tests)
+  - [6.2. Static Testing & Verification](#62-static-testing--verification)
+    - [6.2.1. Static Code Analysis](#621-static-code-analysis)
+      - [6.2.1.1. Coding standard & Code conventions](#6211-coding-standard--code-conventions)
+      - [6.2.1.2. Code quality & Code security](#6212-code-quality--code-security)
+    - [6.2.2. Reviews](#622-reviews)
+  - [6.3. Validation Interviews](#63-validation-interviews)
+    - [6.3.1. Diseño de Entrevistas](#631-diseño-de-entrevistas)
+    - [6.3.2. Registro de Entrevistas](#632-registro-de-entrevistas)
+    - [6.3.3. Evaluaciones según heurísticas](#633-evaluaciones-según-heurísticas)
+  - [6.4. Auditoría de Experiencias de Usuario](#64-auditoría-de-experiencias-de-usuario)
+    - [6.4.1. Auditoría realizada](#641-auditoría-realizada)
+      - [6.4.1.1. Información del grupo auditado](#6411-información-del-grupo-auditado)
+      - [6.4.1.2. Cronograma de auditoría realizada](#6412-cronograma-de-auditoría-realizada)
+      - [6.4.1.3. Contenido de auditoría realizada](#6413-contenido-de-auditoría-realizada)
+    - [6.4.2. Auditoría recibida](#642-auditoría-recibida)
+      - [6.4.2.1. Información del grupo auditor](#6421-información-del-grupo-auditor)
+      - [6.4.2.2. Cronograma de auditoría recibida](#6422-cronograma-de-auditoría-recibida)
+      - [6.4.2.3. Contenido de auditoría recibida](#6423-contenido-de-auditoría-recibida)
+      - [6.4.2.4. Resumen de modificaciones para subsanar hallazgos](#6424-resumen-de-modificaciones-para-subsanar-hallazgos)
+- [Capítulo VII: DevOps Practices](#capítulo-vii-devops-practices)
+  - [7.1. Continuous Integration](#71-continuous-integration)
+    - [7.1.1. Tools and Practices](#711-tools-and-practices)
+    - [7.1.2. Build & Test Suite Pipeline Components](#712-build--test-suite-pipeline-components)
+  - [7.2. Continuous Delivery](#72-continuous-delivery)
+    - [7.2.1. Tools and Practices](#721-tools-and-practices)
+    - [7.2.2. Stages Deployment Pipeline Components](#722-stages-deployment-pipeline-components)
+  - [7.3. Continuous deployment](#73-continuous-deployment)
+    - [7.3.1. Tools and Practices](#731-tools-and-practices)
+    - [7.3.2. Production Deployment Pipeline Components](#732-production-deployment-pipeline-components)
+  - [7.4. Continuous Monitoring](#74-continuous-monitoring)
+    - [7.4.1. Tools and Practices](#741-tools-and-practices)
+    - [7.4.2. Monitoring Pipeline Components](#742-monitoring-pipeline-components)
+    - [7.4.3. Alerting Pipeline Components](#743-alerting-pipeline-components)
+    - [7.4.4. Notification Pipeline Components](#744-notification-pipeline-components)
+- [Part III: Experiment-Driven Lifecycle](#part-iii-experiment-driven-lifecycle)
+- [Capítulo VIII: Experiment-Driven Development](#capítulo-viii-experiment-driven-development)
+  - [8.1. Experiment Planning](#81-experiment-planning)
+    - [8.1.1. As-Is Summary](#811-as-is-summary)
+    - [8.1.2. Raw Material: Assumptions, Knowledge Gaps, Ideas, Claims](#812-raw-material-assumptions-knowledge-gaps-ideas-claims)
+    - [8.1.3. Experiment-Ready Questions](#813-experiment-ready-questions)
+    - [8.1.4. Question Backlog](#814-question-backlog)
+    - [8.1.5. Experiment Cards](#815-experiment-cards)
+  - [8.2. Experiment Design](#82-experiment-design)
+    - [8.2.1. Hypotheses](#821-hypotheses)
+    - [8.2.2. Domain Business Metrics](#822-domain-business-metrics)
+    - [8.2.3. Measures](#823-measures)
+    - [8.2.4. Conditions](#824-conditions)
+    - [8.2.5. Scale Calculations and Decisions](#825-scale-calculations-and-decisions)
+    - [8.2.6. Methods Selection](#826-methods-selection)
+    - [8.2.7. Data Analytics: Goals, KPIs and Metrics Selection](#827-data-analytics-goals-kpis-and-metrics-selection)
+    - [8.2.8. Web and Mobile Tracking Plan](#828-web-and-mobile-tracking-plan)
+  - [8.3. Experimentation](#83-experimentation)
+    - [8.3.1. To-Be User Stories](#831-to-be-user-stories)
+    - [8.3.2. To-Be Product Backlog](#832-to-be-product-backlog)
+    - [8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle](#833-pipeline-supported-experiment-driven-to-be-software-platform-lifecycle)
+      - [8.3.3.1. To-Be Sprint Backlogs](#8331-to-be-sprint-backlogs)
+      - [8.3.3.2. Implemented To-Be Landing Page Evidence](#8332-implemented-to-be-landing-page-evidence)
+      - [8.3.3.3. Implemented To-Be Frontend-Web Application Evidence](#8333-implemented-to-be-frontend-web-application-evidence)
+      - [8.3.3.4. Implemented To-Be Native-Mobile Application Evidence](#8334-implemented-to-be-native-mobile-application-evidence)
+      - [8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence](#8335-implemented-to-be-restful-api-andor-serverless-backend-evidence)
+      - [8.3.3.6. Team Collaboration Insights](#8336-team-collaboration-insights)
+    - [8.3.4. To-Be Validation Interviews](#834-to-be-validation-interviews)
+      - [8.3.4.1. Diseño de Entrevistas](#8341-diseño-de-entrevistas)
+      - [8.3.4.2. Registro de Entrevistas](#8342-registro-de-entrevistas)
+  - [8.4. Experiment Aftermath & Analysis](#84-experiment-aftermath--analysis)
+    - [8.4.1. Analysis and Interpretation of Results](#841-analysis-and-interpretation-of-results)
+    - [8.4.2. Re-scored and Re-prioritized Question Backlog](#842-re-scored-and-re-prioritized-question-backlog)
+  - [8.5. Continuous Learning](#85-continuous-learning)
+    - [8.5.1. Shareback Session Artifacts: Learning Workflow](#851-shareback-session-artifacts-learning-workflow)
+  - [8.6. To-Be Software Platform Pre-launch](#86-to-be-software-platform-pre-launch)
+    - [8.6.1. About-the-Product Intro Video](#861-about-the-product-intro-video)
+    - [8.6.2. Resumen usando Gees FrameWork](#862-resumen-usando-gees-framework)
+  - [Matriz de Evaluación Ética y de Impacto](#matriz-de-evaluación-ética-y-de-impacto)
+- [Conclusiones](#conclusiones)
+  - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+  - [Video App Validation](#video-app-validation)
+  - [Video About-the-Team](#video-about-the-team)
+- [Bibliografía](#bibliografía)
+- [Anexos](#anexos)
+  - [Anexo A. Videos de Exposiciones](#anexo-a-videos-de-exposiciones)
+  - [Anexo B. Enlaces del proyecto](#anexo-b-enlaces-del-proyecto)
 
 ## Student Outcome
 
@@ -269,8 +325,10 @@ El curso contribuye al cumplimiento del Student Outcome ABET:
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
-| **4.c.1 Reconoce responsabilidad ética y profesional en situaciones de ingeniería de software.** | **Encalada Salazar, Alexis** <br><br> **AV1:** En el planteamiento de SEMS, reconocí la responsabilidad de comunicar el alcance de la solución y diferenciar los beneficios esperados de los resultados comprobados, evitando presentar el ahorro energético como una garantía. <br><br> **TB1:** Durante el desarrollo de las pruebas unitarias y de integración, reconocí la responsabilidad profesional de validar correctamente el comportamiento de los componentes antes de considerar una funcionalidad como terminada. Asimismo, apoyé en la documentación del reporte, procurando que las evidencias presentadas correspondieran con el funcionamiento real del sistema. <br><br> **Rojas Tello, Nestor Alonso** <br><br> **AV1:** En el análisis de competidores y segmentos objetivo, consideré la importancia de sustentar las comparaciones y las necesidades con información verificable, sin atribuir a los usuarios características que no hayan sido recogidas en la investigación. <br><br> **TB1:** Durante el desarrollo y testing de la aplicación móvil, consideré la responsabilidad de verificar que las funcionalidades implementadas respondieran correctamente antes de ser utilizadas por los usuarios. Además, colaboré con la documentación de los avances realizados en el reporte. <br><br> **Merino Ordinola, Winnie Lisbeth** <br><br> **AV1:** En el análisis de la experiencia del usuario, reconocí la necesidad de solicitar consentimiento para registrar entrevistas y cuidar la exposición de datos personales al documentar las respuestas y elaborar los User Personas. <br><br> **TB1:** Al participar en el testing y desarrollo de la aplicación web, reconocí la importancia de validar las funcionalidades antes de su entrega y evitar presentar como completas aquellas que todavía presentaran errores. También apoyé en la elaboración del reporte y la presentación del proyecto. <br><br> **Noriega Collado, Jean Fabio** <br><br> **AV1:** En la definición de requisitos, consideré la responsabilidad de presentar las estimaciones de consumo y facturación con claridad, para que el usuario pueda distinguirlas de los valores definitivos del recibo eléctrico. <br><br> **TB1:** Durante el desarrollo de la aplicación móvil y mi apoyo en Backend y Frontend, reconocí la responsabilidad de mantener coherencia entre los distintos componentes del sistema, evitando cambios que pudieran afectar el funcionamiento de otras partes de la solución. También colaboré en la documentación del proyecto. <br><br> **Ramos Cerdan, Elias Daniel** <br><br> **AV1:** Al analizar las recomendaciones de ahorro, reconocí que reducir el consumo no debe comprometer la seguridad de las personas ni la continuidad de equipos esenciales, como los de refrigeración. <br><br> **TB1:** Durante el desarrollo de la aplicación web y la elaboración del reporte, reconocí la responsabilidad de documentar únicamente funcionalidades y resultados que pudieran ser sustentados mediante evidencias del sistema, manteniendo consistencia entre lo implementado y lo presentado. | **AV1:** El análisis de SEMS permite reconocer que la responsabilidad profesional comprende proteger la información de los participantes, sustentar las afirmaciones del informe y comunicar las limitaciones de la solución. Las recomendaciones de ahorro deben respetar la seguridad y las necesidades operativas de cada establecimiento. <br><br> **TB1:** Como equipo, fortalecimos nuestra responsabilidad ética y profesional al comprender que el desarrollo de SEMS no consiste únicamente en implementar funcionalidades, sino también en probarlas, integrarlas y documentarlas correctamente. Las actividades de testing, desarrollo web y móvil, integración entre componentes y elaboración del informe nos permitieron mantener correspondencia entre lo implementado y las evidencias presentadas, reduciendo el riesgo de comunicar resultados que no hayan sido previamente verificados. |
-| **4.c.2 Emite juicios informados considerando el impacto de las soluciones de ingeniería de software en contextos globales, económicos, ambientales y sociales.** | **Encalada Salazar, Alexis** <br><br> **AV1:** Al evaluar la propuesta de valor, consideré que el beneficio económico de SEMS debe contrastarse con los costos de adopción y operación, para que la inversión resulte razonable para los establecimientos objetivo. <br><br> **TB1:** Mediante las pruebas unitarias y de integración, evalué la confiabilidad de los componentes de SEMS considerando que errores en el procesamiento de información podrían afectar las decisiones de consumo y ahorro realizadas por los establecimientos. <br><br> **Rojas Tello, Nestor Alonso** <br><br> **AV1:** A partir del análisis del mercado y de los segmentos, consideré que una solución de gestión energética debe adaptarse a las tarifas y condiciones de cada contexto. Por ello, reconocí que el enfoque peruano de SEMS no puede trasladarse a otros países sin revisar sus condiciones locales. <br><br> **TB1:** Durante el desarrollo de la aplicación móvil, consideré la importancia de ofrecer acceso práctico a la información energética desde dispositivos móviles, facilitando que los responsables de los establecimientos puedan consultar información y tomar decisiones sin depender exclusivamente de una computadora. <br><br> **Merino Ordinola, Winnie Lisbeth** <br><br> **AV1:** Al analizar las necesidades de los usuarios, consideré el impacto social de interfaces y alertas comprensibles para personas sin formación eléctrica, de modo que puedan tomar decisiones sin depender de conocimientos técnicos especializados. <br><br> **TB1:** En el desarrollo y testing de la aplicación web, consideré que una interfaz comprensible y funcional facilita que los usuarios interpreten la información de consumo energético y puedan utilizarla para tomar decisiones que contribuyan a reducir costos y consumos innecesarios. <br><br> **Noriega Collado, Jean Fabio** <br><br> **AV1:** En la priorización de funcionalidades, valoré el monitoreo y las alertas por su aporte a la detección de consumos evitables. Distinguí el beneficio ambiental de reducir el consumo del beneficio económico de desplazarlo a horarios de menor costo. <br><br> **TB1:** Al trabajar en la aplicación móvil y apoyar la integración con Backend y Frontend, consideré que la disponibilidad y consistencia de los datos es necesaria para que SEMS pueda generar información útil para la toma de decisiones económicas y energéticas de los establecimientos. <br><br> **Ramos Cerdan, Elias Daniel** <br><br> **AV1:** Al evaluar el uso de SEMS en negocios, consideré que las decisiones de ahorro deben equilibrarse con la conservación de productos, las condiciones de trabajo y la atención al cliente, evitando trasladar el ahorro a perjuicios para trabajadores o consumidores. <br><br> **TB1:** Durante el desarrollo de la aplicación web, consideré que la presentación clara de la información energética permite que los usuarios identifiquen comportamientos de consumo y evalúen posibles acciones de ahorro, manteniendo el equilibrio entre reducción de costos, uso responsable de energía y necesidades operativas. | **AV1:** La evaluación de SEMS integra los costos y beneficios para el negocio, el uso responsable de la energía y las consecuencias para trabajadores y clientes. También reconoce que su aplicación en otros contextos requiere adaptar tarifas y condiciones de uso. Estos criterios orientan decisiones de diseño que equilibran viabilidad económica, responsabilidad ambiental y bienestar social. <br><br> **TB1:** Como equipo, analizamos el impacto de SEMS más allá de su funcionamiento técnico. Reconocimos que una plataforma confiable y accesible puede contribuir económicamente mediante una mejor gestión del consumo, ambientalmente mediante la reducción de consumos innecesarios y socialmente al proporcionar información comprensible para la toma de decisiones. Asimismo, consideramos que estos beneficios dependen de la calidad de los datos, del correcto funcionamiento del sistema y de que las recomendaciones no interfieran con las necesidades operativas de cada establecimiento. |
+| **4.c.1 Reconoce responsabilidad ética y profesional en situaciones de ingeniería de software.** | **Encalada Salazar, Alexis** <br><br> **AV1:** En el planteamiento de SEMS, reconocí la responsabilidad de comunicar el alcance de la solución y diferenciar los beneficios esperados de los resultados comprobados, evitando presentar el ahorro energético como una garantía. <br><br> **TB1:** Durante el desarrollo de las pruebas unitarias y de integración, reconocí la responsabilidad profesional de validar correctamente el comportamiento de los componentes antes de considerar una funcionalidad como terminada. Asimismo, apoyé en la documentación del reporte, procurando que las evidencias presentadas correspondieran con el funcionamiento real del sistema. <br><br> **AV2:** En el diseño del experimento del capítulo VIII reconocí que retener avisos al grupo de control podía dejar a un local peor que sin el producto. Por eso el diseño exige consentimiento escrito por local, un corte de seguridad que avisa siempre por encima del 100 % de lo contratado y la exclusión de esos episodios del análisis. <br><br> **TB2:** En la revisión previa a la entrega encontré que la aplicación móvil traía precargadas las credenciales reales de un integrante y sembraba datos inventados en cuentas reales, y que un plan de pago podía activarse sin cobrar. Los corregí por *Pull Request*, los registré en el informe y avisé al equipo para cambiar la credencial expuesta, en lugar de dejarlos fuera de la demostración. <br><br> **Rojas Tello, Nestor Alonso** <br><br> **AV1:** En el análisis de competidores y segmentos objetivo, consideré la importancia de sustentar las comparaciones y las necesidades con información verificable, sin atribuir a los usuarios características que no hayan sido recogidas en la investigación. <br><br> **TB1:** Durante el desarrollo y testing de la aplicación móvil, consideré la responsabilidad de verificar que las funcionalidades implementadas respondieran correctamente antes de ser utilizadas por los usuarios. Además, colaboré con la documentación de los avances realizados en el reporte. <br><br> **AV2 / TB2:** `<Pendiente: lo redacta el integrante.>` <br><br> **Merino Ordinola, Winnie Lisbeth** <br><br> **AV1:** En el análisis de la experiencia del usuario, reconocí la necesidad de solicitar consentimiento para registrar entrevistas y cuidar la exposición de datos personales al documentar las respuestas y elaborar los User Personas. <br><br> **TB1:** Al participar en el testing y desarrollo de la aplicación web, reconocí la importancia de validar las funcionalidades antes de su entrega y evitar presentar como completas aquellas que todavía presentaran errores. También apoyé en la elaboración del reporte y la presentación del proyecto. <br><br> **AV2 / TB2:** `<Pendiente: lo redacta el integrante.>` <br><br> **Noriega Collado, Jean Fabio** <br><br> **AV1:** En la definición de requisitos, consideré la responsabilidad de presentar las estimaciones de consumo y facturación con claridad, para que el usuario pueda distinguirlas de los valores definitivos del recibo eléctrico. <br><br> **TB1:** Durante el desarrollo de la aplicación móvil y mi apoyo en Backend y Frontend, reconocí la responsabilidad de mantener coherencia entre los distintos componentes del sistema, evitando cambios que pudieran afectar el funcionamiento de otras partes de la solución. También colaboré en la documentación del proyecto. <br><br> **AV2 / TB2:** `<Pendiente: lo redacta el integrante.>` <br><br> **Ramos Cerdan, Elias Daniel** <br><br> **AV1:** Al analizar las recomendaciones de ahorro, reconocí que reducir el consumo no debe comprometer la seguridad de las personas ni la continuidad de equipos esenciales, como los de refrigeración. <br><br> **TB1:** Durante el desarrollo de la aplicación web y la elaboración del reporte, reconocí la responsabilidad de documentar únicamente funcionalidades y resultados que pudieran ser sustentados mediante evidencias del sistema, manteniendo consistencia entre lo implementado y lo presentado. <br><br> **AV2 / TB2:** `<Pendiente: lo redacta el integrante.>` | **AV1:** El análisis de SEMS permite reconocer que la responsabilidad profesional comprende proteger la información de los participantes, sustentar las afirmaciones del informe y comunicar las limitaciones de la solución. Las recomendaciones de ahorro deben respetar la seguridad y las necesidades operativas de cada establecimiento. <br><br> **TB1:** Como equipo, fortalecimos nuestra responsabilidad ética y profesional al comprender que el desarrollo de SEMS no consiste únicamente en implementar funcionalidades, sino también en probarlas, integrarlas y documentarlas correctamente. Las actividades de testing, desarrollo web y móvil, integración entre componentes y elaboración del informe nos permitieron mantener correspondencia entre lo implementado y las evidencias presentadas, reduciendo el riesgo de comunicar resultados que no hayan sido previamente verificados. <br><br> **TB2:** La responsabilidad profesional se tradujo en controles verificables y no en declaraciones: consentimiento y corte de seguridad en el experimento, términos que declaran el uso de los datos, y la corrección pública de defectos que comprometían a usuarios reales. El equipo prefirió dejar sin completar los resultados del piloto antes que presentar datos simulados como evidencia. |
+| **4.c.2 Emite juicios informados considerando el impacto de las soluciones de ingeniería de software en contextos globales, económicos, ambientales y sociales.** | **Encalada Salazar, Alexis** <br><br> **AV1:** Al evaluar la propuesta de valor, consideré que el beneficio económico de SEMS debe contrastarse con los costos de adopción y operación, para que la inversión resulte razonable para los establecimientos objetivo. <br><br> **TB1:** Mediante las pruebas unitarias y de integración, evalué la confiabilidad de los componentes de SEMS considerando que errores en el procesamiento de información podrían afectar las decisiones de consumo y ahorro realizadas por los establecimientos. <br><br> **AV2:** Fijé el efecto mínimo de E1 en 30 puntos a partir de la economía del cliente (S/ 87.60 por kW-mes de exceso frente a S/ 79.90 del plan Pro) y no a partir de lo que fuera fácil de detectar, porque un efecto real pero menor no pagaría el producto. <br><br> **TB2:** Implementé la prueba gratis de 30 días para que el cliente compruebe el ahorro antes de pagar, la eliminación de la propia cuenta conforme a la Ley 29733, y un registro de eventos con identificadores opacos que permite medir el experimento sin guardar nombres ni correos. <br><br> **Rojas Tello, Nestor Alonso** <br><br> **AV1:** A partir del análisis del mercado y de los segmentos, consideré que una solución de gestión energética debe adaptarse a las tarifas y condiciones de cada contexto. Por ello, reconocí que el enfoque peruano de SEMS no puede trasladarse a otros países sin revisar sus condiciones locales. <br><br> **TB1:** Durante el desarrollo de la aplicación móvil, consideré la importancia de ofrecer acceso práctico a la información energética desde dispositivos móviles, facilitando que los responsables de los establecimientos puedan consultar información y tomar decisiones sin depender exclusivamente de una computadora. <br><br> **AV2 / TB2:** `<Pendiente: lo redacta el integrante.>` <br><br> **Merino Ordinola, Winnie Lisbeth** <br><br> **AV1:** Al analizar las necesidades de los usuarios, consideré el impacto social de interfaces y alertas comprensibles para personas sin formación eléctrica, de modo que puedan tomar decisiones sin depender de conocimientos técnicos especializados. <br><br> **TB1:** En el desarrollo y testing de la aplicación web, consideré que una interfaz comprensible y funcional facilita que los usuarios interpreten la información de consumo energético y puedan utilizarla para tomar decisiones que contribuyan a reducir costos y consumos innecesarios. <br><br> **AV2 / TB2:** `<Pendiente: lo redacta el integrante.>` <br><br> **Noriega Collado, Jean Fabio** <br><br> **AV1:** En la priorización de funcionalidades, valoré el monitoreo y las alertas por su aporte a la detección de consumos evitables. Distinguí el beneficio ambiental de reducir el consumo del beneficio económico de desplazarlo a horarios de menor costo. <br><br> **TB1:** Al trabajar en la aplicación móvil y apoyar la integración con Backend y Frontend, consideré que la disponibilidad y consistencia de los datos es necesaria para que SEMS pueda generar información útil para la toma de decisiones económicas y energéticas de los establecimientos. <br><br> **AV2 / TB2:** `<Pendiente: lo redacta el integrante.>` <br><br> **Ramos Cerdan, Elias Daniel** <br><br> **AV1:** Al evaluar el uso de SEMS en negocios, consideré que las decisiones de ahorro deben equilibrarse con la conservación de productos, las condiciones de trabajo y la atención al cliente, evitando trasladar el ahorro a perjuicios para trabajadores o consumidores. <br><br> **TB1:** Durante el desarrollo de la aplicación web, consideré que la presentación clara de la información energética permite que los usuarios identifiquen comportamientos de consumo y evalúen posibles acciones de ahorro, manteniendo el equilibrio entre reducción de costos, uso responsable de energía y necesidades operativas. <br><br> **AV2 / TB2:** `<Pendiente: lo redacta el integrante.>` | **AV1:** La evaluación de SEMS integra los costos y beneficios para el negocio, el uso responsable de la energía y las consecuencias para trabajadores y clientes. También reconoce que su aplicación en otros contextos requiere adaptar tarifas y condiciones de uso. Estos criterios orientan decisiones de diseño que equilibran viabilidad económica, responsabilidad ambiental y bienestar social. <br><br> **TB1:** Como equipo, analizamos el impacto de SEMS más allá de su funcionamiento técnico. Reconocimos que una plataforma confiable y accesible puede contribuir económicamente mediante una mejor gestión del consumo, ambientalmente mediante la reducción de consumos innecesarios y socialmente al proporcionar información comprensible para la toma de decisiones. Asimismo, consideramos que estos beneficios dependen de la calidad de los datos, del correcto funcionamiento del sistema y de que las recomendaciones no interfieran con las necesidades operativas de cada establecimiento. <br><br> **TB2:** El experimento se diseñó para decidir con evidencia si SEMS genera un ahorro que justifique su precio, en lugar de prometerlo. Las mismas decisiones miran el impacto social (los datos se agregan por local y zona, nunca por persona), el ambiental (bajar la demanda de punta) y el global (datos alojados fuera del Perú, tratados según la Ley 29733 y minimizados en los eventos). |
+
+# Part I: As-Is Software Project
 
 # Capítulo I: Introducción
 
@@ -2417,12 +2475,43 @@ Separarlas evita el fallo más común de esta clase de despliegues: un servicio 
 
 **Total estimado:** 82 horas.
 
-> Se amplía con un cuadro por sprint en cada entrega.
-
-*Figura ** (Sprint 1)*
 <strong>Figura 137</strong><br><img src="assets/images/figures/xx-sprint-1.png" alt="Sprint 1" style="width: 100vw;">
 
-> Se amplía con un cuadro por sprint en cada entrega.
+**Sprint 2 — Cierre del producto para el TB2**
+
+El objetivo, con la plantilla de Scrum.org: *Our focus is on* cerrar los defectos que impedían usar
+SEMS como producto comercial (seguridad, contrato entre web y API, planes y pagos). *We believe it
+delivers* una plataforma en la que un responsable de local puede registrarse, probarla 30 días y
+pagar el plan que necesita, *to* los dos segmentos objetivo. *This will be confirmed when* una
+cuenta creada desde cero completa organización, local, medidor y regla de demanda en producción
+sin errores de servidor, y ningún plan de pago se activa sin cobro.
+
+| Sprint | Objetivo | Fecha inicio | Fecha fin |
+| :-- | :-- | :-- | :-- |
+| 2 | Cerrar los defectos de seguridad, contrato y facturación, y dejar la prueba gratis real | 17/11/2026 | 01/12/2026 |
+
+| Repositorio | PR | Work item | Responsable | Estado |
+| :-- | :-- | :-- | :-- | :-- |
+| SEMS-Backend | #15 | Retirar el endpoint de borrado sin autenticación, la cuenta de administrador por defecto y el secreto JWT publicado | Encalada Salazar, Alexis | Done |
+| SEMS-Backend | #18, #19 | Autorización por usuario y por recurso: nadie lee ni modifica datos de otra cuenta u organización | Encalada Salazar, Alexis | Done |
+| SEMS-Backend | #17 | Costo estimado de cada lectura | Encalada Salazar, Alexis | Done |
+| SEMS-Backend | #20, #25 | Disponibilidad medida con una consulta real y diagnóstico del chequeo que falla | Encalada Salazar, Alexis | Done |
+| SEMS-Backend | #21 | Envío de correos fuera de la petición que los origina | Encalada Salazar, Alexis | Done |
+| SEMS-Backend | #22 | Fechas del cuerpo leídas siempre como instante UTC | Encalada Salazar, Alexis | Done |
+| SEMS-Backend | #23, #24 | Suite de pruebas contra PostgreSQL en el CI | Encalada Salazar, Alexis | Done |
+| SEMS-Backend | #26 | Cupo de dispositivos por local según el plan | Encalada Salazar, Alexis | Done |
+| SEMS-Backend | #27 | Migración de producción desbloqueada (registros huérfanos de notificaciones) | Encalada Salazar, Alexis | Done |
+| SEMS-Backend | #28 | Eliminación de la propia cuenta (Ley 29733) | Encalada Salazar, Alexis | Done |
+| SEMS-Backend | #29 | Metas por dispositivo guardadas en la cuenta | Encalada Salazar, Alexis | Done |
+| SEMS-Backend | #32 | Catálogo de planes sincronizado con lo que se vende | Encalada Salazar, Alexis | Done |
+| SEMS-Backend | #33 | Prueba gratis real de 30 días y cambio de plan confirmado por el pago | Encalada Salazar, Alexis | Done |
+| SEMS-Backend | #34 | Cambio de contraseña con la sesión iniciada | Encalada Salazar, Alexis | Done |
+| SEMS-Web-Application | #6, #7 | Alinear con el contrato de la API las llamadas que no coincidían | Encalada Salazar, Alexis | Done |
+| SEMS-Web-Application | #8, #9 | Que la pantalla diga la verdad sobre planes, medidores, fechas y errores de cupo | Encalada Salazar, Alexis | Done |
+| SEMS-Web-Application | #10 | Metas en la cuenta, eliminación de cuenta y suite de pruebas unitarias | Encalada Salazar, Alexis | Done |
+| SEMS-Web-Application | #11 | Prueba gratis y pago de planes por checkout | Encalada Salazar, Alexis | Done |
+| SEMS-Web-Application | #12 | Cambio de contraseña desde Configuración | Encalada Salazar, Alexis | Done |
+| SEMS-Landing-Page | #1, #2 | Enlaces a la aplicación, precios reales y términos con la prueba de 30 días | Encalada Salazar, Alexis | Done |
 
 ### 5.2.2. Implemented Landing Page Evidence
 
@@ -2517,35 +2606,94 @@ Los términos y condiciones del servicio se encuentran disponibles en la Landing
 
 URL: https://sems-diseno-de-experimentos.github.io/SEMS-Landing-Page/terms.html
 
+
+El acuerdo de servicio establece los derechos, obligaciones y restricciones de quienes usan la
+plataforma. Está publicado como *Terms and Conditions* en el *Landing Page*, en inglés y en español
+latinoamericano, y enlazado desde el pie de todas las pantallas de la aplicación web y desde el
+formulario de registro, que pide aceptarlo antes de crear la cuenta.
+
+| Dato | Valor |
+| :-- | :-- |
+| Publicado en | <https://sems-diseno-de-experimentos.github.io/SEMS-Landing-Page/terms.html> |
+| Idiomas | en-US (por defecto) y es-419 |
+| Enlazado desde | Pie del *Landing Page*, pie de la aplicación web, registro de cuenta |
+| Marco normativo | Ley 29733 de Protección de Datos Personales; Código de Ética de la ACM/IEEE |
+
+**Contenido del acuerdo**
+
+| Cláusula | Qué establece |
+| :-- | :-- |
+| 1. El servicio | SEMS recibe las mediciones de los medidores registrados, las asigna a un local y una zona, aplica la tarifa comercial vigente y produce tableros, alertas y proyecciones de factura |
+| 2. Cuentas y acceso | El usuario responde por la exactitud de lo que registra (categoría tarifaria y potencia contratada de cada local); el acceso se concede por rol y por local, y lo decide el administrador de la organización; las credenciales son responsabilidad de su titular |
+| 3. Planes y pagos | Planes mensuales por número de locales; toda cuenta nueva empieza con 30 días gratis del plan Básico, sin tarjeta; al vencer conserva sus datos pero no puede agregar locales hasta pagar; la cancelación surte efecto al terminar el periodo pagado |
+| 4. Política de privacidad | Datos tratados, contraseñas solo como resumen irreversible, datos de consumo propiedad de la organización, eliminación de la cuenta desde la aplicación, Ley 29733, registro de uso con identificadores opacos y reglas del piloto de alertas (participación voluntaria, consentimiento por local, retención aleatoria de avisos, corte de seguridad al superar lo contratado, salida en cualquier momento) |
+| 5. Acuerdo de nivel de servicio | Disponibilidad comprometida por plan y compensación cuando no se cumple; la prueba gratis no tiene compromiso de nivel de servicio |
+| 6. Responsabilidad | Energix no responde por decisiones tomadas con la información mostrada, por montos facturados por terceros ni por interrupciones de los medidores, la red o la infraestructura del cliente |
+| 7. Cambios a los términos | Todo cambio sustancial se anuncia por correo con al menos 30 días de anticipación |
+| 8. Contacto | Energix · Lima, Perú · hola@energix.pe |
+
+<strong>Figura 140</strong><br><img src="assets/images/tb2/web-registro-terminos.png" alt="Registro con aceptación de términos" style="width: 100vw;">
+
 ### 5.2.5. Implemented Native-Mobile Application Evidence
 
-> `<Evidencia de la aplicación móvil.>`
+| Dato | Valor |
+| :-- | :-- |
+| Repositorio | <https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Mobile-App> |
+| Tecnología | Flutter (Dart), Provider, go_router, Dio, fl_chart |
+| Plataformas | Android (APK generado por el CI), iOS y web desde el mismo código |
+| Backend | La API de producción por defecto; otra URL se fija al compilar con `--dart-define=API_URL` |
+| Análisis estático | `flutter analyze`: 0 errores y 0 advertencias |
+| Pruebas | 15 pruebas unitarias y de *widgets* en verde; una prueba de punta a punta contra un backend real, que se ejecuta con credenciales tomadas del entorno |
+| Integración continua | *Workflow* `Mobile CI`: análisis, pruebas y APK de *release* descargable en cada cambio a `develop` y `main` |
 
-### 5.2.6. Implemented RESTful API Evidence
+**Módulos implementados**
+
+| Módulo | Pantallas |
+| :-- | :-- |
+| Identidad | Inicio de sesión, registro, recuperación y restablecimiento de contraseña, verificación de cuenta |
+| Resumen | Consumo y costo del mes, proyección de la factura, curva de los últimos 14 días |
+| Dispositivos | Alta, edición y baja de dispositivos por local y zona |
+| Monitoreo | Medidores, lecturas y escáner QR para vincular medidores |
+| Analítica | Predicción de la factura, recomendaciones y reportes |
+| Alertas | Alertas de consumo y su estado |
+| Suscripción | Plan vigente, prueba gratis con los días restantes y pago de planes por checkout |
+| Organización | Metas de consumo y datos de la organización |
+
+**Correcciones del cierre (PR #4 de SEMS-Mobile-App).** La revisión de la aplicación encontró
+dos defectos que comprometían a usuarios reales, y se corrigieron antes de distribuirla: la
+pantalla de inicio de sesión venía rellenada con las credenciales reales de un integrante del
+equipo, y el registro y el inicio de sesión sembraban dispositivos, lecturas y alertas inventadas
+en la cuenta real del usuario. Además, el pago de planes registraba una tarjeta ficticia y
+cambiaba el plan sin cobrar; ahora pasa por el checkout, igual que la aplicación web.
+
+<strong>Figura 141</strong><br><img src="assets/images/tb2/movil-login.png" alt="Inicio de sesión de la aplicación móvil" width="260"> <img src="assets/images/tb2/movil-resumen.png" alt="Resumen de la aplicación móvil" width="260"> <img src="assets/images/tb2/movil-suscripcion.png" alt="Suscripción con prueba gratis en la aplicación móvil" width="260">
+
+### 5.2.6. Implemented RESTful API and/or Serverless Backend Evidence
 
 | Dato | Valor |
 | :-- | :-- |
 | Repositorio | <https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Backend> |
 | Desplegado en | <https://sems-backend-diseno.onrender.com/swagger>  |
 | Tecnología | ASP.NET Core 8, C#, Entity Framework Core, PostgreSQL |
-| Endpoints | 111 |
+| Endpoints | 132 |
 | Módulos | 8 |
-| Tablas | 33 |
-| Pruebas | 68, todas en verde |
+| Tablas | 38 |
+| Pruebas | 707 automatizadas (unitarias, de integración, BDD y de sistema), en verde contra SQLite y PostgreSQL |
+| Idiomas de la API | Inglés por defecto; español latinoamericano (es-419) con la cabecera `Accept-Language` |
 
 **Estado de la implementación por módulo**
 
 | Módulo | Estado | Endpoints |
 | :-- | :-- | --: |
-| Identity & Access Management | Implementado | 8 |
+| Identity & Access Management | Implementado | 12 |
 | Organizations | Implementado | 16 |
 | Device Management | Implementado | 18 |
-| Energy Monitoring | Implementado | 23 |
-| Analytics | Implementado | 13 |
-| Alerts | Implementado | 14 |
+| Energy Monitoring | Implementado | 31 |
+| Analytics | Implementado | 15 |
+| Alerts (incluye el experimento de alertas de demanda) | Implementado | 21 |
 | Subscriptions | Implementado | 7 |
 | Payments | Implementado | 12 |
-| **Total** | | **111** |
+| **Total** | | **132** |
 
 **Seguridad implementada**
 
@@ -2560,7 +2708,7 @@ URL: https://sems-diseno-de-experimentos.github.io/SEMS-Landing-Page/terms.html
 - Los datos de la tarjeta nunca llegan al servidor: se introducen en la página de la pasarela y la
   aplicación solo recibe un identificador del medio de pago.
 
-**Figura 140**  
+**Figura 142**  
 ![BackDeploy](assets/backDeploy.PNG)
 
 ### 5.2.7. RESTful API Documentation
@@ -2570,8 +2718,8 @@ del propio código, de modo que documentación e implementación no pueden diver
 
 | Dato | Valor |
 | :-- | :-- |
-| Interfaz de documentación | `<URL del servicio>/swagger` |
-| Documento OpenAPI | `<URL del servicio>/swagger/v1/swagger.json` |
+| Interfaz de documentación | <https://sems-backend-diseno.onrender.com/swagger> |
+| Documento OpenAPI | <https://sems-backend-diseno.onrender.com/swagger/v1/swagger.json> |
 | Título | SEMS API |
 | Descripción | Smart Energy Management System. Modular monolith: one bounded context per module. |
 | Idioma | Inglés |
@@ -2605,7 +2753,38 @@ Content-Type: application/json
 }
 ```
 
-> `<Insertar capturas de la interfaz de documentación desplegada.>`
+**Endpoints agregados en el cierre**
+
+| Verbo | Ruta | Acción |
+| :-- | :-- | :-- |
+| PUT | `/api/v1/users/me/password` | Cambia la contraseña de quien llama; pide la actual, cierra las otras sesiones y devuelve una sesión nueva |
+| DELETE | `/api/v1/users/me` | Elimina la propia cuenta y lo que cada módulo guarda de ella |
+| GET, PUT, DELETE | `/api/v1/experiments/demand-alerts/sites/{siteId}/enrollment` | Consulta, inscribe (con `consent: true` obligatorio) o retira el local del piloto |
+| POST | `/api/v1/experiments/demand-alerts/episodes/{episodeId}/opened` | Registra la primera apertura del aviso de un episodio |
+| GET | `/api/v1/experiments/demand-alerts/results` | Resultados de E1 y E2 con intervalos y valores p; solo analistas |
+| GET | `/api/v1/experiments/demand-alerts/episodes.csv` | Episodios del piloto en CSV; solo analistas |
+| GET | `/api/v1/experiments/demand-alerts/access` | Si quien llama puede ver los resultados |
+| POST | `/api/v1/product-events` | Eventos de producto del navegador; solo los del plan de seguimiento y sin datos personales |
+
+**Ejemplo — inscripción de un local al piloto**
+
+```http
+PUT /api/v1/experiments/demand-alerts/sites/{siteId}/enrollment
+Authorization: Bearer <token>
+Accept-Language: es-419
+Content-Type: application/json
+
+{ "consent": false }
+```
+
+```json
+{
+  "code": "VALIDATION_ERROR",
+  "message": "se requiere consentimiento: durante el piloto se retendrá parte de los avisos de este local"
+}
+```
+
+<strong>Figura 143</strong><br><img src="assets/images/tb2/api-swagger-experimento.png" alt="Documentación OpenAPI de los endpoints del experimento" style="width: 100vw;">
 
 ### 5.2.8. Team Collaboration Insights
 
@@ -2615,7 +2794,7 @@ Content-Type: application/json
 | Flujo de trabajo | GitFlow |
 | Convención de commits | Conventional Commits |
 
-**Figura 141**  
+**Figura 144**  
 ![Commits](assets/Commits.PNG)
 
 ## 5.3. Video About-the-Product
@@ -2641,11 +2820,16 @@ producto quede documentado con honestidad y sea verificable en la siguiente entr
 | :-- | :-- | :-- | :-- | :-- |
 | DT01 | ~~La aplicación web conserva la vista `/household` («Mi hogar») del segmento anterior de viviendas~~ **Resuelta.** La vista desapareció con el *release* del modelo comercial; `/sites` ocupa su lugar y la ruta antigua queda como redirección | Aplicación web | — | Cerrada |
 | DT02 | ~~El formulario de alta de dispositivo no envía `siteId`, que la API exige como obligatorio~~ **Resuelta.** El formulario elige local y zona, y envía ambos; la zona viaja como nula cuando no se asigna | Aplicación web | — | Cerrada |
-| DT03 | La aplicación web muestra la interfaz en español por defecto | Aplicación web | Incumple la restricción de idioma por defecto en inglés | Sprint 2 |
-| DT04 | No existe suite de pruebas automatizadas en la aplicación web | Aplicación web | Sin red de seguridad ante regresiones | Sprint 2 |
-| DT05 | ~~No existe pipeline de integración continua~~ **Resuelta parcialmente.** El *backend* tiene el *workflow* `Backend CI` desde el 7 de octubre (PR 7); la aplicación web y la móvil siguen sin pipeline | SEMS-Web-Application, SEMS-Mobile-App | El `npm run lint` y el `npm run build` de la web se ejecutan a mano | Sprint 2 |
-| DT06 | La aplicación móvil está iniciada (48 archivos Dart, ~5 800 líneas) pero no tiene *pipeline* de integración ni de distribución, y sus pruebas no se ejecutan de forma automatizada | SEMS-Mobile-App | `flutter analyze` y `flutter test` se ejecutan a mano, si se ejecutan | Sprint 2 |
+| DT03 | ~~La aplicación web muestra la interfaz en español por defecto~~ **Resuelta.** La interfaz arranca en inglés y recuerda el idioma elegido; la API responde en el idioma que pide la web | Aplicación web | — | Cerrada |
+| DT04 | ~~No existe suite de pruebas automatizadas en la aplicación web~~ **Resuelta.** Suite de Vitest que corre en el CI en cada cambio | Aplicación web | — | Cerrada |
+| DT05 | ~~No existe pipeline de integración continua~~ **Resuelta.** El *backend* (`Backend CI`, también contra PostgreSQL), la aplicación web (`web-ci`) y la móvil (`Mobile CI`) se analizan y prueban en cada cambio | Los tres repositorios | — | Cerrada |
+| DT06 | ~~La aplicación móvil no tiene pipeline ni pruebas automatizadas~~ **Resuelta parcialmente.** `Mobile CI` analiza, prueba y genera el APK; falta automatizar su distribución con Firebase App Distribution | SEMS-Mobile-App | El APK se sube a mano a Firebase | TB2 |
+| DT07 | El resumen de la aplicación móvil valoriza el consumo del mes con una tarifa fija de S/ 0.78 por kWh, mientras la proyección usa la tarifa comercial del local | SEMS-Mobile-App | Las dos cifras del resumen no son comparables entre sí | Siguiente ciclo |
+| DT08 | Las claves de Stripe no están configuradas en producción | Configuración de Render | El pago de planes responde «No se pudo iniciar el pago»; la prueba gratis funciona | Antes de vender |
+| DT09 | El paquete Dart de la aplicación móvil conserva el nombre de plantilla `flutter_application_1` | SEMS-Mobile-App | Solo estético; el identificador de la app Android ya es `pe.energix.sems` | Siguiente ciclo |
 
+
+# Part II: Verification, Validation & Pipeline
 
 # Capítulo VI: Product Verification & Validation
 
@@ -2688,17 +2872,17 @@ sobre 226 clases en 90 archivos. Las cifras de las figuras se obtienen directame
 | Core System Tests | 4 | 6 | 6 | 0 | 11.00 s |
 | **Total** | **51** | **582** | **582** | **0** | **42.8 s** |
 
-*Figura 142 (Resumen general de resultados de las cuatro suites)*
+*Figura 145 (Resumen general de resultados de las cuatro suites)*
 <img src="assets/images/figures/32-test-results-summary.png" alt="Resumen general de resultados" style="width: 100vw;">
 
 > Total de pruebas, aprobadas, fallidas y omitidas por suite, generado a partir de los cuatro archivos `.trx`.
 
-*Figura 143 (Resumen de cobertura de código)*
+*Figura 146 (Resumen de cobertura de código)*
 <img src="assets/images/figures/33-coverage-summary.png" alt="Resumen de cobertura" style="width: 100vw;">
 
 > Reporte de *ReportGenerator* sobre la combinación de los cuatro archivos de cobertura.
 
-*Figura 144 (Cobertura de código por módulo)*
+*Figura 147 (Cobertura de código por módulo)*
 <img src="assets/images/figures/34-coverage-by-module.png" alt="Cobertura por módulo" style="width: 100vw;">
 
 > Cobertura de líneas y de ramas de cada uno de los ocho módulos, del núcleo compartido y de `Program`,
@@ -2734,7 +2918,7 @@ decisión de `AuthenticationService` ante cada respuesta posible del verificador
 
 **Defectos encontrados en la revisión de noviembre de 2026.** Después de la ejecución documentada se
 recorrió la aplicación como la usaría un cliente, sección por sección, contra una base PostgreSQL 16
-local, y se revisó cada *endpoint* del *backend*. Las cifras de la Figura 142 y de cobertura no se
+local, y se revisó cada *endpoint* del *backend*. Las cifras de la Figura 145 y de cobertura no se
 modifican: son las de la ejecución del 2 de noviembre. Cada defecto se corrigió en su propio *pull
 request* y, en el *backend*, con una prueba que falla sin la corrección:
 
@@ -2895,7 +3079,7 @@ y su hora local de Perú (UTC-5):
 - Costo de potencia con 0, 5000 o 250 000 kWh → siempre el mismo (independiente de la energía)
 - Sin demanda registrada → costo de potencia `0`
 - Cualquier consumo → `Total = Subtotal + IGV`
-- Ejemplo de la sección 5.2.6 → subtotal `32108.80`, IGV `5779.58`, total `37888.38`
+- Ejemplo de la sección 5.2.7 → subtotal `32108.80`, IGV `5779.58`, total `37888.38`
 
 **`tests/Sems.Api.Tests/Energy/EnergyCommandServiceTests.cs`** Prueba el servicio
 `EnergyCommandService` con el puerto `IEnergyPricingProvider` simulado:
@@ -3037,7 +3221,7 @@ petición en *snake_case* y respuesta en *PascalCase*.
 - S/ 29.90 → `2990` céntimos para Stripe
 - Pago → nace pendiente; solo al procesarse registra la fecha de cobro
 
-*Figura 145 (Resultados de las pruebas unitarias por clase)*
+*Figura 148 (Resultados de las pruebas unitarias por clase)*
 <img src="assets/images/figures/35-unit-tests-by-class.png" alt="Pruebas unitarias por clase" style="width: 100vw;">
 
 > 27 clases de prueba agrupadas por módulo, todas aprobadas.
@@ -3123,7 +3307,7 @@ Archivo de la fábrica: **`tests/Sems.Api.TestSupport/SemsApiFactory.cs`**.
 
 **Energy Monitoring** — `tests/Sems.Api.IntegrationTests/Energy/EnergyEndpointsTests.cs`
 
-- `POST /api/v1/energy/bill-estimate` con el ejemplo de la sección 5.2.6 → `200 OK` con `subtotal 32108.80`, `igv 5779.58` y `total 37888.38`
+- `POST /api/v1/energy/bill-estimate` con el ejemplo de la sección 5.2.7 → `200 OK` con `subtotal 32108.80`, `igv 5779.58` y `total 37888.38`
 - Demanda igual a la contratada → `has_power_excess = false`
 - Mismo consumo con un pico mayor → solo crece `power_cost`
 - Categoría `XYZ`, consumo negativo o potencia contratada `0` → `400 Bad Request`; sin token → `401 Unauthorized`
@@ -3182,7 +3366,7 @@ Archivo de la fábrica: **`tests/Sems.Api.TestSupport/SemsApiFactory.cs`**.
 - `GET /swagger/v1/swagger.json` → `200 OK` con los *endpoints* de todos los módulos
 - Petición de comprobación previa desde `http://localhost:5173` → incluye `Access-Control-Allow-Origin`; desde un origen no registrado → no la incluye
 
-*Figura 146 (Resultados de las pruebas de integración por clase)*
+*Figura 149 (Resultados de las pruebas de integración por clase)*
 <img src="assets/images/figures/36-integration-tests-by-class.png" alt="Pruebas de integración por clase" style="width: 100vw;">
 
 > 14 clases de prueba en 13 archivos, todas aprobadas contra la API completa.
@@ -3200,7 +3384,7 @@ llaman a la API real levantada con `WebApplicationFactory`; cada *feature* tiene
 su propia base de datos. Donde una misma regla se valida con varios valores se usa *Scenario Outline*
 con una tabla *Examples*.
 
-*Figura 147 (Escenarios BDD agrupados por feature)*
+*Figura 150 (Escenarios BDD agrupados por feature)*
 <img src="assets/images/figures/37-bdd-scenarios-by-feature.png" alt="Escenarios BDD por feature" style="width: 100vw;">
 
 > 32 escenarios en seis *features*; cada fila de *Examples* es una ejecución, lo que da 54 ejecuciones.
@@ -3262,7 +3446,7 @@ Feature: Account registration and sign-in
     Then the access is rejected as unauthorized
 ```
 
-*Figura 148 (Ejecución de la feature de registro e inicio de sesión)*
+*Figura 151 (Ejecución de la feature de registro e inicio de sesión)*
 <img src="assets/images/figures/38-bdd-feature-authentication.png" alt="Ejecución BDD de autenticación" style="width: 100vw;">
 
 > Cada escenario muestra los pasos ejecutados y el método que los implementa.
@@ -3374,7 +3558,7 @@ Feature: Organization, site and zone registration
     Then the site is registered in the organization
 ```
 
-*Figura 149 (Ejecución de la feature de organización, locales y zonas)*
+*Figura 152 (Ejecución de la feature de organización, locales y zonas)*
 <img src="assets/images/figures/39-bdd-feature-organizations-and-sites.png" alt="Ejecución BDD de organizaciones" style="width: 100vw;">
 
 > Los tres RUC mal formados y las tres categorías tarifarias se ejecutan como filas de *Examples*.
@@ -3434,7 +3618,7 @@ Feature: Estimated commercial bill
     Then the request is rejected as invalid
 ```
 
-*Figura 150 (Ejecución de la feature de factura estimada)*
+*Figura 153 (Ejecución de la feature de factura estimada)*
 <img src="assets/images/figures/40-bdd-feature-bill-estimate.png" alt="Ejecución BDD de factura estimada" style="width: 100vw;">
 
 > El exceso se cobra solo con demanda mayor que la contratada: 100 kW y 120 kW no generan exceso, 150 kW sí.
@@ -3477,7 +3661,7 @@ Feature: Peak hours of the commercial tariff
     And the tariff applies them every day
 ```
 
-*Figura 151 (Ejecución de la feature de horario de punta)*
+*Figura 154 (Ejecución de la feature de horario de punta)*
 <img src="assets/images/figures/41-bdd-feature-peak-hours.png" alt="Ejecución BDD de horario de punta" style="width: 100vw;">
 
 > Bordes 17:59, 18:00, 22:59 y 23:00, y domingo con y sin exclusión.
@@ -3543,7 +3727,7 @@ Feature: Demand alerts before the contracted power is exceeded
     And the manager receives the alert by email
 ```
 
-*Figura 152 (Ejecución de la feature de alertas de demanda)*
+*Figura 155 (Ejecución de la feature de alertas de demanda)*
 <img src="assets/images/figures/42-bdd-feature-demand-alerts.png" alt="Ejecución BDD de alertas de demanda" style="width: 100vw;">
 
 > El umbral exacto (102 kW) y la potencia contratada exacta (120 kW) generan `WARNING`; 120.1 kW genera `CRITICAL`.
@@ -3589,7 +3773,7 @@ Feature: Submeter registration and removal
     And the submeter "SM-0005" is kept with the status "REMOVED"
 ```
 
-*Figura 153 (Ejecución de la feature de alta y baja de medidores)*
+*Figura 156 (Ejecución de la feature de alta y baja de medidores)*
 <img src="assets/images/figures/43-bdd-feature-submeters.png" alt="Ejecución BDD de medidores" style="width: 100vw;">
 
 > El medidor dado de baja deja el listado del local y se conserva con estado `REMOVED`.
@@ -3605,7 +3789,7 @@ varios módulos en una misma prueba y verificando el resultado en cada paso, inc
 eventos de dominio entre módulos (correos enviados por `AlertTriggered`, `PasswordResetRequested` y
 `PaymentProcessed`).
 
-*Figura 154 (Resultados de las pruebas de sistema por flujo)*
+*Figura 157 (Resultados de las pruebas de sistema por flujo)*
 <img src="assets/images/figures/44-system-tests-by-class.png" alt="Pruebas de sistema por flujo" style="width: 100vw;">
 
 > Cuatro flujos, seis pruebas, todas aprobadas.
@@ -3632,7 +3816,7 @@ rechaza y no aparece en el listado.
 
 Archivo: **`tests/Sems.Api.SystemTests/OnboardingFlowTests.cs`**
 
-*Figura 155 (Ejecución del flujo de alta de un establecimiento)*
+*Figura 158 (Ejecución del flujo de alta de un establecimiento)*
 <img src="assets/images/figures/45-system-flow-onboarding.png" alt="Flujo de alta" style="width: 100vw;">
 
 **Flujo 2: Prevención del cargo por potencia**
@@ -3664,7 +3848,7 @@ que una demanda que no pasa de 101.9 kW no genera alertas, correos ni exceso.
 
 Archivo: **`tests/Sems.Api.SystemTests/DemandChargePreventionFlowTests.cs`**
 
-*Figura 156 (Ejecución del flujo de prevención del cargo por potencia)*
+*Figura 159 (Ejecución del flujo de prevención del cargo por potencia)*
 <img src="assets/images/figures/46-system-flow-demand-charge-prevention.png" alt="Flujo de prevención del cargo por potencia" style="width: 100vw;">
 
 **Flujo 3: Contratación y pago de un plan**
@@ -3682,7 +3866,7 @@ comprobante y un único correo de comprobante.
 
 Archivo: **`tests/Sems.Api.SystemTests/SubscriptionPaymentFlowTests.cs`**
 
-*Figura 157 (Ejecución del flujo de contratación y pago)*
+*Figura 160 (Ejecución del flujo de contratación y pago)*
 <img src="assets/images/figures/47-system-flow-subscription-payment.png" alt="Flujo de contratación y pago" style="width: 100vw;">
 
 **Flujo 4: Recuperación de la cuenta**
@@ -3699,7 +3883,7 @@ nueva contraseña permite iniciar sesión.
 
 Archivo: **`tests/Sems.Api.SystemTests/AccountRecoveryFlowTests.cs`**
 
-*Figura 158 (Ejecución del flujo de recuperación de la cuenta)*
+*Figura 161 (Ejecución del flujo de recuperación de la cuenta)*
 <img src="assets/images/figures/48-system-flow-account-recovery.png" alt="Flujo de recuperación de la cuenta" style="width: 100vw;">
 
 | Suite | Archivos | Pruebas | Passed | Failed |
@@ -3752,7 +3936,7 @@ no tienen regla automática y se verifican en la revisión por pares descrita en
 
 **Decisión registrada: una sola regla de excepción al estándar.** El proyecto activa
 `GenerateDocumentationFile` porque la documentación XML es la fuente del documento OpenAPI
-(sección 5.2.6), pero silencia el aviso `CS1591` (*missing XML comment for publicly visible type or
+(sección 5.2.7), pero silencia el aviso `CS1591` (*missing XML comment for publicly visible type or
 member*) con `<NoWarn>$(NoWarn);1591</NoWarn>`. Exigir comentario en los 226 tipos del ensamblado
 habría producido comentarios vacíos escritos para callar al compilador, que es exactamente el tipo
 de documentación que después miente. La documentación XML se exige donde se publica: en las acciones
@@ -4294,7 +4478,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 En la vista mejorada, el registro guiado de materiales tiene el botón "Confirmar movimiento en datos de ensayo", el registro rápido de asistencia tiene "Guardar asistencia de ensayo" y la guía de Proyectos invita a "Registrar un material en entorno de ensayo". Estos textos hacen creer al usuario que trabaja en un entorno de prueba, pero las acciones se guardan en los datos reales de la obra: al confirmar un uso de 1 kg de cemento aparece el mensaje "Movimiento de ensayo registrado. Se actualizará el stock." y el stock del inventario baja de 450 kg a 449 kg. Además, los registros se guardan con notas internas como "EC01 - escenario controlado" y "EC02 - jornada de ensayo", que luego aparecen en el historial de la obra. Un supervisor podría "probar" la función y alterar sin querer el inventario o la asistencia.
 
-**Figura 159**  
+**Figura 162**  
 _Movimiento "de ensayo" que descuenta el stock real del inventario_
 
 <p align="center">
@@ -4314,7 +4498,7 @@ Quitar la palabra "ensayo" de los botones y mensajes si la acción guarda datos 
 
 La variante B del experimento EC10 tiene sus textos nuevos escritos directamente en español ("Menos tiempo registrando, más tiempo supervisando.", "Soy supervisor", "Solicitar demostración"), pero el resto del Landing Page sigue el idioma activo, que por defecto es inglés. El resultado es una misma pantalla con el menú, la tarjeta "From the site to the office" y las secciones "Our proposal" o "Benefits" en inglés, junto a titulares y botones en español. El selector de idioma no corrige el problema, porque los textos de la variante B no están traducidos.
 
-**Figura 160**  
+**Figura 163**  
 _Variante B del Landing Page con titulares en español y el resto en inglés_
 
 <p align="center">
@@ -4334,7 +4518,7 @@ Pasar los textos de la variante B a los archivos de traducción (`i18n`) con su 
 
 Al ingresar a Asistencia, la lista se filtra automáticamente por la fecha de hoy (desde y hasta) y el botón "Filtrar" muestra un contador "2". Si todavía no se ha registrado asistencia en el día, la pantalla muestra "No hay resultados para tu búsqueda. Prueba con otras palabras o limpia los filtros", aunque el usuario no escribió ninguna búsqueda. El supervisor puede pensar que la obra no tiene registros de asistencia, cuando el historial existe y solo está oculto por un filtro que él no aplicó. El problema se mantiene en la vista mejorada, donde el mensaje aparece debajo del panel de registro rápido.
 
-**Figura 161**  
+**Figura 164**  
 _Pantalla de Asistencia vacía con dos filtros activos por defecto_
 
 <p align="center">
@@ -4354,7 +4538,7 @@ Mostrar el filtro activo sobre la lista (por ejemplo, un chip "Hoy" con opción 
 
 El supervisor de obra trabaja principalmente en campo, desde el celular. En la vista móvil, las tablas (Materiales, Tareas, Trabajadores, Incidentes) conservan todas sus columnas dentro de una tarjeta con desplazamiento horizontal. En Materiales, la tabla mide 908 px dentro de una pantalla de 390 px: solo se ven Material, Cantidad y Stock, y el precio, la unidad, el proveedor y el menú de acciones (⋮), que sirve para editar o registrar movimientos, quedan fuera de la pantalla sin ninguna indicación de que se puede deslizar.
 
-**Figura 162**  
+**Figura 165**  
 _Tabla de Materiales en vista móvil con columnas recortadas_
 
 <p align="center">
@@ -4374,7 +4558,7 @@ En pantallas angostas, mostrar cada registro como una tarjeta (nombre, stock con
 
 Al hacer clic en "¿Olvidaste tu contraseña?", la aplicación muestra: "Por seguridad, el restablecimiento lo realiza el equipo de soporte de ArquiTech. Escríbenos desde el correo registrado en tu cuenta". No indica a qué correo escribir, y el texto "¿Necesitas ayuda? Contacta a soporte" no es un enlace. Un usuario que olvidó su contraseña no tiene forma de recuperar el acceso desde la aplicación; el correo de contacto (contacto@arquitech.com) solo aparece en el pie del Landing Page.
 
-**Figura 163**  
+**Figura 166**  
 _Mensaje de recuperación de contraseña sin medio de contacto_
 
 <p align="center">
@@ -4392,9 +4576,9 @@ Incluir el correo de soporte como enlace `mailto:` con el asunto ya escrito ("Re
 
 **Problema:**
 
-Varias pantallas muestran al usuario el vocabulario interno del equipo. La página de mejoras se titula "Laboratorio experimental" y cada tarjeta lleva un código como "EC06 · Variante B" o "EC01 · Variante B". En el Landing Page, la variante B muestra sobre el titular la etiqueta "ARQUITECH - EC10 / VARIANTE B" (Figura 160), y el formulario de demostración termina con "Prototipo experimental. No guarda correos en un servidor ni confirma conversiones comerciales" (Figura 172). Para un supervisor o un posible cliente estos términos no tienen significado y transmiten que el producto no está terminado.
+Varias pantallas muestran al usuario el vocabulario interno del equipo. La página de mejoras se titula "Laboratorio experimental" y cada tarjeta lleva un código como "EC06 · Variante B" o "EC01 · Variante B". En el Landing Page, la variante B muestra sobre el titular la etiqueta "ARQUITECH - EC10 / VARIANTE B" (Figura 163), y el formulario de demostración termina con "Prototipo experimental. No guarda correos en un servidor ni confirma conversiones comerciales" (Figura 175). Para un supervisor o un posible cliente estos términos no tienen significado y transmiten que el producto no está terminado.
 
-**Figura 164**  
+**Figura 167**  
 _Página "Laboratorio experimental" con los códigos de cada experimento_
 
 <p align="center">
@@ -4414,14 +4598,14 @@ Reservar los códigos de experimento para el registro interno de métricas y mos
 
 Los paneles de la vista mejorada muestran algunos valores tal como los envía el Backend. En "Alertas priorizadas de obra" el tipo de incidente aparece como "MATERIAL_SHORTAGE", mientras que la tabla de abajo dice "Falta de material", y el contador dice "1 alertas críticas". En el "Reporte asistido" del supervisor y en el panel del contratante el estado de la obra aparece como "ACTIVE", aunque el resto de la aplicación usa "Activo". El reporte asistido también resume los movimientos como "Entradas y usos: 1 y 3", un formato difícil de leer.
 
-**Figura 165**  
+**Figura 168**  
 _Alerta crítica con el tipo de incidente "MATERIAL_SHORTAGE"_
 
 <p align="center">
   <img src="assets/auditory/arquitech/07-alertas-valor-tecnico.png" width="900" alt="Panel Alertas priorizadas de obra con el texto 1 alertas críticas y la alerta MATERIAL_SHORTAGE">
 </p>
 
-**Figura 166**  
+**Figura 169**  
 _Reporte asistido con el estado "ACTIVE" y el resumen "Entradas y usos: 1 y 3"_
 
 <p align="center">
@@ -4441,7 +4625,7 @@ Reutilizar en los paneles las mismas traducciones de estados y tipos que ya usan
 
 Cada panel de la vista mejorada se inserta encima del contenido del módulo y en varios casos repite lo que ya está en la página. En Movimientos de materiales, el "Historial con trazabilidad" muestra los mismos movimientos que la tabla de abajo, por lo que el usuario ve dos veces el historial completo. En Tareas, el panel vuelve a listar las cinco tareas de la tabla. En el Reporte semanal del contratante, el panel repite avance, tareas e incidencias y ofrece un botón "Abrir reporte semanal" estando ya en esa página; en el del supervisor conviven "Descargar PDF" y "Generar PDF con datos consolidados" sin explicar la diferencia. En Materiales, el registro guiado duplica los botones "Registrar entrada" y "Registrar salida". Como consecuencia, en una pantalla de 1366 × 800 px la tabla principal de Materiales o de Movimientos empieza por debajo del primer pantallazo.
 
-**Figura 167**  
+**Figura 170**  
 _Movimientos de materiales con el historial mostrado dos veces_
 
 <p align="center">
@@ -4461,7 +4645,7 @@ Integrar cada mejora en el componente que ya existe en lugar de agregar un bloqu
 
 Cuando el panel y la tabla muestran los mismos datos, no coinciden. En Tareas, "Vaciado de losa del piso 7" figura como "Pendiente" en el panel y como "En progreso" en la tabla, y la etiqueta de vencida aparece como "VENCIDA" en el panel y "Vencida" en la tabla. En Movimientos, el panel usa "Uso" y "Entrada de material" mientras que la tabla usa "Salida" y "Entrada". Las fechas también cambian de formato: el panel muestra "10/11/2026 09:00" y la tabla "10 Nov 2026, 09:00", y las cantidades aparecen como "1000 unidad" en el panel y "+1,000 unidad" en la tabla.
 
-**Figura 168**  
+**Figura 171**  
 _Misma tarea con estado "Pendiente" en el panel y "En progreso" en la tabla_
 
 <p align="center">
@@ -4481,7 +4665,7 @@ Usar en los paneles los mismos componentes de etiqueta de estado, los mismos té
 
 El panel "Registro rápido por jornada" lista a los 12 trabajadores de la obra, cada uno con un desplegable "Seleccionar", y el botón "Guardar asistencia de ensayo" se mantiene deshabilitado hasta que se elige el estado de todos. No hay opción para marcar a todos como presentes y luego cambiar solo las excepciones, ni para guardar los que ya se completaron. En una obra real con decenas de trabajadores, el registro "rápido" exige tantas selecciones como personas.
 
-**Figura 169**  
+**Figura 172**  
 _Registro rápido con un desplegable por trabajador y el botón de guardar deshabilitado_
 
 <p align="center">
@@ -4501,7 +4685,7 @@ Agregar la acción "Marcar todos como presentes" y dejar como presente el valor 
 
 En la pantalla de Proyectos, la vista mejorada muestra la guía "Primeros pasos para supervisor" con botones "Explorar" para revisar tareas, registrar un material y revisar alertas. Esos botones abren el módulo del primer proyecto que aparece en la tabla, pero la guía no dice qué proyecto es. Si el usuario ordena, filtra o cambia de página, el destino cambia sin aviso, y puede terminar registrando un material en una obra distinta de la que pensaba.
 
-**Figura 170**  
+**Figura 173**  
 _Guía "Primeros pasos" en la lista de proyectos, sin indicar la obra de destino_
 
 <p align="center">
@@ -4521,7 +4705,7 @@ Mostrar la guía dentro de un proyecto ya seleccionado o pedir que el usuario el
 
 El nuevo botón "Vista original / Vista mejorada" ocupa espacio en la barra superior. En una pantalla de 390 px de ancho, el avatar que abre el menú de usuario (perfil y cierre de sesión) queda cortado en el borde derecho y la página entera se puede desplazar hacia los lados: mide 412 px con la vista original y 421 px con la vista mejorada. En la vista mejorada, además, el botón "Confirmar movimiento en datos de ensayo" se sale de su tarjeta.
 
-**Figura 171**  
+**Figura 174**  
 _Barra superior en celular con el avatar cortado en el borde derecho_
 
 <p align="center">
@@ -4541,7 +4725,7 @@ En pantallas angostas, mostrar el selector de vista solo con su ícono o moverlo
 
 En la variante B, el formulario "Solicitar demostración" pide la organización y el correo, pero el botón "Preparar solicitud de demostración" no envía nada: abre un correo prellenado en la aplicación de correo del dispositivo. Muchas personas usan el correo desde el navegador (Gmail u Outlook web) y no tienen una aplicación de correo configurada; en ese caso el clic no produce ningún resultado visible. El formulario no avisa antes de esta dependencia y la nota al pie habla de "prototipo experimental".
 
-**Figura 172**  
+**Figura 175**  
 _Formulario de solicitud de demostración de la variante B_
 
 <p align="center">
@@ -4561,7 +4745,7 @@ Enviar la solicitud a un servicio propio o de formularios y confirmar en pantall
 
 El segmento objetivo son supervisores de obra y contratantes de empresas en Lima, pero el Landing Page carga siempre en inglés ("Your site, organized. Your decisions, clear."), aunque el navegador esté configurado en español. El visitante tiene que encontrar el selector de idioma para leer la propuesta en su idioma. La aplicación web, en cambio, sí respeta el idioma del navegador, por lo que el paso del Landing Page a la aplicación se siente inconsistente.
 
-**Figura 173**  
+**Figura 176**  
 _Landing Page cargado en inglés con el navegador configurado en español_
 
 <p align="center">
@@ -4579,7 +4763,7 @@ Usar el español como idioma por defecto, o detectar el idioma del navegador en 
 
 **Problema:**
 
-En el encabezado del Landing Page (Figura 173), el botón que lleva a la aplicación web tiene como texto solo "ArquiTech →", igual que el logo de al lado. Un visitante no sabe si ese botón inicia sesión, abre una demo o vuelve al inicio de la página, y un usuario que ya tiene cuenta no encuentra una opción explícita de "Iniciar sesión".
+En el encabezado del Landing Page (Figura 176), el botón que lleva a la aplicación web tiene como texto solo "ArquiTech →", igual que el logo de al lado. Un visitante no sabe si ese botón inicia sesión, abre una demo o vuelve al inicio de la página, y un usuario que ya tiene cuenta no encuentra una opción explícita de "Iniciar sesión".
 
 **Recomendación:**
 
@@ -4594,7 +4778,7 @@ Cambiar el texto a la acción que realiza, por ejemplo "Iniciar sesión" o "Ingr
 
 En un ancho de 390 px, el bloque del video del equipo y la tarjeta de Misión y Visión miden más que la pantalla (522 px). Toda la página puede desplazarse hacia los lados y los textos de Misión y Visión quedan cortados en el borde derecho. Ocurre tanto en la versión pública como en las dos variantes del experimento EC10.
 
-**Figura 174**  
+**Figura 177**  
 _Sección Nosotros en vista móvil con el texto cortado a la derecha_
 
 <p align="center">
@@ -4614,14 +4798,14 @@ Apilar el video y la tarjeta en una sola columna con `width: 100%` y `min-width:
 
 En los formularios de registro, como "Registrar material" o "Registrar proyecto", ningún campo indica si es obligatorio u opcional. El usuario lo descubre al presionar el botón de guardar, cuando aparecen varios mensajes "Este campo es obligatorio" a la vez (en Registrar material: Material, Unidad de medida, Proveedor y RUC del proveedor).
 
-**Figura 175**  
+**Figura 178**  
 _Formulario Registrar material antes de enviar, sin marcas de campos obligatorios_
 
 <p align="center">
   <img src="assets/auditory/arquitech/17-registrar-material.png" width="900" alt="Diálogo Registrar material con todos los campos sin indicación de obligatorio">
 </p>
 
-**Figura 176**  
+**Figura 179**  
 _El mismo formulario después de intentar guardarlo vacío_
 
 <p align="center">
@@ -4639,7 +4823,7 @@ Marcar los campos obligatorios con un asterisco y una leyenda "* Campo obligator
 
 **Problema:**
 
-En "Registrar material" (Figura 175), la unidad de medida se escribe a mano, sin opciones ni ejemplo. Esto permite registrar el mismo material con unidades escritas de formas distintas ("kg", "Kg", "kilos"; "unidad", "und") y dificulta comparar cantidades y leer los reportes. En el inventario evaluado ya conviven abreviaturas y palabras completas: "kg", "m³", "varilla", "unidad" y "litro".
+En "Registrar material" (Figura 178), la unidad de medida se escribe a mano, sin opciones ni ejemplo. Esto permite registrar el mismo material con unidades escritas de formas distintas ("kg", "Kg", "kilos"; "unidad", "und") y dificulta comparar cantidades y leer los reportes. En el inventario evaluado ya conviven abreviaturas y palabras completas: "kg", "m³", "varilla", "unidad" y "litro".
 
 **Recomendación:**
 
@@ -4652,7 +4836,7 @@ Reemplazar el campo por una lista desplegable con las unidades más usadas en ob
 
 **Problema:**
 
-El campo de contraseña del inicio de sesión muestra "••••••••" como placeholder (Figura 163), por lo que parece que ya tiene una contraseña guardada. En "Registrar material" (Figura 175), el placeholder del RUC del proveedor es "20100124567", un RUC completo de 11 dígitos con un color muy parecido al de un valor ingresado. En ambos casos el usuario puede creer que el campo ya está lleno.
+El campo de contraseña del inicio de sesión muestra "••••••••" como placeholder (Figura 166), por lo que parece que ya tiene una contraseña guardada. En "Registrar material" (Figura 178), el placeholder del RUC del proveedor es "20100124567", un RUC completo de 11 dígitos con un color muy parecido al de un valor ingresado. En ambos casos el usuario puede creer que el campo ya está lleno.
 
 **Recomendación:**
 
@@ -4667,7 +4851,7 @@ Dejar vacío el placeholder de la contraseña y, para el RUC, usar una indicaci�
 
 La tabla de Materiales muestra dos columnas numéricas, "Cantidad" y "Stock" (por ejemplo, Cemento: 500 y 450), sin explicar que "Cantidad" es el total ingresado y "Stock" lo disponible. "Cantidad" se muestra en negrita, por lo que destaca más que el stock disponible, que es el dato que el supervisor necesita para decidir si debe reabastecer. La columna "Fecha" tampoco aclara a qué se refiere: el cemento ingresó el 01 Oct 2026, pero la tabla muestra 10 Nov 2026, la fecha de su último movimiento.
 
-**Figura 177**  
+**Figura 180**  
 _Tabla de inventario con las columnas Cantidad, Stock y Fecha_
 
 <p align="center">
@@ -4687,7 +4871,7 @@ Renombrar las columnas como "Ingresado", "Disponible" y "Último movimiento" (o 
 
 En la sección "Nosotros", junto a la Misión y la Visión, aparece un bloque oscuro con un ícono de reproducción y el texto "Space for the team video" ("Espacio para el video del equipo" en español). El ícono parece un botón, pero no reproduce nada, y el bloque ocupa más de la mitad del ancho de la sección. Transmite la idea de que el sitio no está terminado.
 
-**Figura 178**  
+**Figura 181**  
 _Bloque provisional del video del equipo en la sección Nosotros_
 
 <p align="center">
@@ -4707,7 +4891,7 @@ Incrustar el video About-the-Team cuando esté publicado o, mientras tanto, ocul
 
 En el pie del Landing Page, los íconos de Facebook, Instagram y X enlazan a `https://www.facebook.com/`, `https://www.instagram.com/` y `https://x.com/`, no a perfiles de ArquiTech. Un posible cliente que quiera conocer más de la empresa termina en la página de inicio de la red social, lo que le resta credibilidad al producto. Además, el ícono de X todavía es el pájaro de Twitter.
 
-**Figura 179**  
+**Figura 182**  
 _Pie del Landing Page con los íconos de redes sociales_
 
 <p align="center">
@@ -4727,7 +4911,7 @@ Enlazar los perfiles reales de ArquiTech o retirar los íconos de las redes en l
 
 En el Reporte semanal aparecen textos como "1 entradas · 3 salidas" y "1 material(es) por debajo del stock mínimo", y en las alertas "1 alertas críticas", que no adaptan el plural a la cantidad. Además, el menú y el módulo se llaman "Incidentes", pero el reporte usa "Incidencias registradas" y "2 sin resolver en la obra", y dentro de la misma tabla del reporte vuelve a aparecer "Tipo de incidente".
 
-**Figura 180**  
+**Figura 183**  
 _Reporte semanal con plurales sin resolver y el término "Incidencias"_
 
 <p align="center">
@@ -4745,7 +4929,7 @@ Usar la pluralización de ngx-translate (formato ICU) para mostrar "1 entrada" y
 
 **Problema:**
 
-En toda la aplicación la acción principal se muestra con un botón naranja rojizo ("Añadir material", "Nuevo proyecto", "Iniciar sesión" y los botones de la vista mejorada). En los diálogos de registro, en cambio, el botón de confirmar es verde (Figura 175). Ese verde no se usa en ningún otro botón de acción, así que la misma jerarquía de acción se ve distinta según la pantalla.
+En toda la aplicación la acción principal se muestra con un botón naranja rojizo ("Añadir material", "Nuevo proyecto", "Iniciar sesión" y los botones de la vista mejorada). En los diálogos de registro, en cambio, el botón de confirmar es verde (Figura 178). Ese verde no se usa en ningún otro botón de acción, así que la misma jerarquía de acción se ve distinta según la pantalla.
 
 **Recomendación:**
 
@@ -4760,7 +4944,7 @@ Usar el mismo estilo de botón primario en las páginas y en los diálogos, y re
 
 Al iniciar sesión, la barra lateral muestra Materiales, Trabajadores, Asistencia y los demás módulos en gris, sin poder abrirlos. La explicación ("Selecciona un proyecto para ver sus módulos") aparece en letra pequeña al pie del menú, lejos de los elementos deshabilitados, y la forma de entrar a un proyecto es el enlace "Ver detalles". Un usuario nuevo puede pensar que no tiene permisos para esos módulos.
 
-**Figura 181**  
+**Figura 184**  
 _Lista de proyectos con los módulos del menú atenuados_
 
 <p align="center">
@@ -4778,7 +4962,7 @@ Ubicar el mensaje justo debajo de "Proyectos", en el lugar de los módulos, o mo
 
 **Problema:**
 
-En Materiales, la pestaña que no está seleccionada ("Movimientos" cuando se está en Inventario, e "Inventario" cuando se está en Movimientos) usa texto gris #746f6a sobre fondo #f1ede8, con una relación de contraste de 4,26:1. Es menor que el mínimo de 4,5:1 que exige WCAG 2.1 AA para texto de ese tamaño (13 px), por lo que puede leerse con dificultad en pantallas con mucho brillo, como en obra, o por personas con baja visión (Figura 177).
+En Materiales, la pestaña que no está seleccionada ("Movimientos" cuando se está en Inventario, e "Inventario" cuando se está en Movimientos) usa texto gris #746f6a sobre fondo #f1ede8, con una relación de contraste de 4,26:1. Es menor que el mínimo de 4,5:1 que exige WCAG 2.1 AA para texto de ese tamaño (13 px), por lo que puede leerse con dificultad en pantallas con mucho brillo, como en obra, o por personas con baja visión (Figura 180).
 
 **Recomendación:**
 
@@ -4898,7 +5082,7 @@ Los problemas se clasifican con la misma escala utilizada en la auditoría reali
 
 Las operaciones de crear, editar y eliminar dispositivos solo definen qué ocurre cuando tienen éxito. La vista no presenta el error de estas operaciones: el formulario puede permanecer abierto después de pulsar Guardar, o el dispositivo puede seguir en la lista tras confirmar su eliminación, sin explicar si hubo un problema de conexión, validación o permisos. El mensaje de error de carga inicial no cubre estos fallos de guardado.
 
-**Figura 182**  
+**Figura 185**  
 _Formulario de dispositivo después de un intento de guardado fallido, sin explicación visible_
 
 <p align="center">
@@ -4918,7 +5102,7 @@ Mostrar un mensaje junto al formulario o la tarjeta, conservar los datos ingresa
 
 En Alertas, las acciones de marcar una alerta como resuelta, crear un umbral y cambiar una preferencia de notificación no muestran un error propio si la petición falla. La persona puede repetir la acción sin saber si se guardó o pensar que desactivó un aviso cuando el cambio no se confirmó.
 
-**Figura 183**  
+**Figura 186**  
 _Preferencia de notificación que no se guarda y no presenta un mensaje de error_
 
 <p align="center">
@@ -4938,7 +5122,7 @@ Incorporar mensajes de éxito y error por acción. Mantener el estado anterior s
 
 La vista de Suscripción muestra «¡Pago realizado! Tu comprobante llegará por correo.» al encontrar paid=1 en la dirección. Ese mensaje no espera una confirmación del estado del pago desde el servidor. Por ello, la interfaz puede anunciar un pago exitoso sin haberlo comprobado. 
 
-**Figura 184**  
+**Figura 187**  
 _Mensaje de pago realizado al abrir la ruta con paid=1 sin completar una compra_
 
 <p align="center">
@@ -4958,7 +5142,7 @@ Mostrar «Estamos verificando tu pago» al regresar de la pasarela. Consultar el
 
 Los interruptores comunican si están activados o desactivados, pero no tienen un nombre accesible ni muestran el texto que se les asigna desde el formulario. En Notificaciones, el nombre del canal está en un elemento separado sin asociación con el botón. En Nuevo local no se muestra la etiqueta «Los domingos no cuentan como hora punta». El estado queda visible sin una etiqueta que explique con claridad qué se cambia.
 
-**Figura 185**  
+**Figura 188**  
 _Interruptor de exclusión de domingos sin su etiqueta en el formulario de local_
 
 <p align="center">
@@ -4978,7 +5162,7 @@ Asignar a cada interruptor un nombre mediante aria-label o aria-labelledby y mos
 
 Los diálogos no relacionan su título con el nombre accesible, no llevan el foco al contenido al abrirse, no contienen el recorrido de Tab ni devuelven el foco al control de origen al cerrarse. Se contempla el cierre con Escape. Esto deja sin implementar la orientación y el recorrido necesarios para completar los formularios con teclado o lector de pantalla.
 
-**Figura 186**  
+**Figura 189**  
 _Recorrido de teclado del formulario de dispositivo con foco fuera del diálogo_
 
 <p align="center">
@@ -4998,7 +5182,7 @@ Asociar el título con aria-labelledby, llevar el foco al primer control útil, 
 
 El diálogo se centra en una capa fija, pero UiModal no define altura máxima ni desplazamiento vertical para su contenido. Agregar dispositivo contiene numerosos campos. Esta combinación presenta un riesgo de que el inicio o los botones del formulario queden fuera del área visible en un celular o con zoom. 
 
-**Figura 187**  
+**Figura 190**  
 _Comprobación de alcance de los controles de Agregar dispositivo en vista móvil_
 
 <p align="center">
@@ -5018,7 +5202,7 @@ Limitar el contenido a la altura disponible y habilitar desplazamiento vertical 
 
 Login muestra «Verifica tus credenciales» para cualquier excepción, incluida una falta de conexión. Registro responde «No se pudo crear la cuenta. Intenta nuevamente.» sin orientar sobre la causa ni el siguiente paso. Una persona puede cambiar una contraseña correcta o repetir un registro que no podrá completarse hasta que se restablezca el servicio.
 
-**Figura 188**  
+**Figura 191**  
 _Error de conexión presentado como un problema de credenciales en el inicio de sesión_
 
 <p align="center">
@@ -5038,7 +5222,7 @@ Diferenciar problemas de conexión y disponibilidad de los errores de validació
 
 En Métodos de pago, el botón de papelera llama directamente a la eliminación de la tarjeta. No se presenta una confirmación con sus últimos dígitos ni una opción para deshacer. Un clic accidental puede obligar a volver a registrar el medio de pago. La mutación tampoco presenta un mensaje específico si la eliminación falla.
 
-**Figura 189**  
+**Figura 192**  
 _Eliminación directa de un medio de pago desde su botón de papelera_
 
 <p align="center">
@@ -5058,7 +5242,7 @@ Pedir confirmación antes de retirar la tarjeta e identificarla por marca y últ
 
 La pantalla de verificación utiliza el mismo estado de error cuando falta el enlace válido o la petición falla. En ese estado no ofrece un control para reenviar el correo de verificación. La persona no puede resolver desde esa pantalla la necesidad de un nuevo enlace.
 
-**Figura 190**  
+**Figura 193**  
 _Estado de error de verificación sin acción para reenviar el enlace_
 
 <p align="center">
@@ -5078,7 +5262,7 @@ Ofrecer «Solicitar otro correo de verificación» y una explicación en lenguaj
 
 El formulario traduce los tipos de equipo, por ejemplo COLD_ROOM como «Cámara de frío», pero la tarjeta muestra directamente el código del tipo. Tras registrar el equipo, la persona puede ver COLD_ROOM o DISPLAY_FRIDGE en lugar del nombre que eligió. La misma entidad usa dos vocabularios distintos en el formulario y en su tarjeta.
 
-**Figura 191**  
+**Figura 194**  
 _Tarjeta de dispositivo con un tipo interno como COLD_ROOM o DISPLAY_FRIDGE_
 
 <p align="center">
@@ -5098,7 +5282,7 @@ Compartir el mismo diccionario de etiquetas entre formulario, tarjetas, filtros 
 
 Los nombres de los perfiles de consumo están definidos solo en español. El selector del formulario y la tarjeta los muestran sin traducir, incluso cuando las etiquetas de alrededor están en inglés. Se produce una mezcla de idiomas en una misma tarea.
 
-**Figura 192**  
+**Figura 195**  
 _Formulario en inglés con perfiles como Cámara de frío o Sin perfil en español_
 
 <p align="center">
@@ -5118,7 +5302,7 @@ Definir una clave de traducción por perfil y resolver su etiqueta según el idi
 
 Ubicación y Perfil de consumo aparecen en el mismo formulario que los datos enviados al servidor, pero se guardan por separado en localStorage. La interfaz no explica esa diferencia. Al entrar desde otro navegador, los valores pueden faltar aunque el dispositivo siga registrado, lo que parece una pérdida de datos para quien completó el formulario.
 
-**Figura 193**  
+**Figura 196**  
 _Comparación de un mismo dispositivo con y sin sus datos locales en dos navegadores_
 
 <p align="center">
@@ -5138,7 +5322,7 @@ Guardar esos campos en el servidor junto al dispositivo o identificarlos expresa
 
 En Configuración, el segmento se selecciona en una tarjeta independiente que indica «Recuerda guardar los cambios arriba». El botón Guardar cambios pertenece visualmente a Datos de la cuenta. Idioma y tema, en cambio, se aplican al pulsarlos. La persona debe recordar qué preferencias se guardan inmediatamente y cuáles requieren volver a otra tarjeta.
 
-**Figura 194**  
+**Figura 197**  
 _Selección de segmento separada del botón que confirma su guardado_
 
 <p align="center">
@@ -5158,7 +5342,7 @@ Colocar una acción de guardado junto al segmento o unificar el formulario con u
 
 El enlace del pie de página rotulado About Energix, o su traducción al español, apunta a #problem. Su destino explica el problema energético en lugar de presentar a la empresa o al equipo. La etiqueta promete un contenido diferente del que la persona encuentra.
 
-**Figura 195**  
+**Figura 198**  
 _Destino del enlace Acerca de Energix en la sección del problema energético_
 
 <p align="center">
@@ -5178,7 +5362,7 @@ Crear una sección sobre Energix y enlazarla desde el pie, o cambiar la etiqueta
 
 Cuando falla el inicio de la cámara, el lector QR muestra «No se pudo acceder a la cámara. Revisa los permisos.». No ofrece Reintentar ni instrucciones para recuperar el permiso desde ese mismo estado. La persona debe deducir que necesita cambiar los permisos y cerrar y volver a abrir el lector.
 
-**Figura 196**  
+**Figura 199**  
 _Lector QR con permiso de cámara denegado y sin acción de reintento_
 
 <p align="center">
@@ -5198,7 +5382,7 @@ Añadir Reintentar y una indicación breve para habilitar la cámara. Ofrecer co
 
 En Nuevo local y Agregar dispositivo, varios campos son obligatorios, pero sus etiquetas no incorporan una marca o leyenda que lo indique. Algunos campos sí se anuncian como opcionales, como Zona, mientras otros opcionales, como Ubicación, no lo indican. La persona descubre parte de los requisitos recién al intentar guardar.
 
-**Figura 197**  
+**Figura 200**  
 _Campos obligatorios y opcionales sin una identificación visual uniforme_
 
 <p align="center">
@@ -5372,12 +5556,12 @@ con la compilación rota ni con una prueba en rojo.
 | 11 | `pull_request` | `feat/cierre-del-back` | `success` | 29 de octubre |
 | 12 | `push` | `develop` | `success` | 29 de octubre |
 
-**Figura 198**  
+**Figura 201**  
 ![Backend CI Workflow Runs](assets/chapter7/backend-ci-workflow-runs.png)
 
 En el detalle de la ejecución se observa que cada una de las etapas del pipeline fue completada correctamente. El proceso incluyó la preparación del entorno, restauración de dependencias, compilación de la solución y ejecución de las pruebas automatizadas.
 
-**Figura 199**  
+**Figura 202**  
 ![Backend CI Build and Test Details](assets/chapter7/backend-ci-build-and-test-details.png)
 
 De esta manera, el pipeline permite detectar automáticamente errores de compilación o fallos en las pruebas antes de que los cambios sean incorporados a las ramas principales del proyecto.
@@ -5487,7 +5671,7 @@ El workflow se ejecuta mediante un evento `push` y realiza las siguientes etapas
 
 La ejecución del pipeline finalizó correctamente, mostrando todas sus etapas en estado exitoso.
 
-**Figura 200**  
+**Figura 203**  
 ![Landing Page Deployment Pipeline](assets/chapter7/landing-page-deployment-pipeline.png)
 
 El *workflow* que lo define es el siguiente:
@@ -5545,7 +5729,7 @@ El despliegue se encuentra asociado a la rama `main` del repositorio. Vercel rec
 
 En la evidencia se observa que el deployment se encuentra en estado **Ready**, indicando que la versión fue construida y publicada correctamente.
 
-**Figura 201**  
+**Figura 204**  
 ![Web Application Production Deployment](assets/chapter7/web-application-vercel-deployment.jpeg)
 
 El flujo general de esta etapa es:
@@ -5560,7 +5744,7 @@ El servicio ejecuta la aplicación ASP.NET Core dentro del entorno de producció
 
 En los registros de ejecución se observa que la aplicación fue iniciada correctamente en el entorno `Production` y que el servicio quedó disponible públicamente.
 
-**Figura 202**  
+**Figura 205**  
 ![Backend Render Deployment](assets/chapter7/backend-render-deployment.jpeg)
 
 El flujo general del Backend es:
@@ -5699,7 +5883,7 @@ Las principales etapas del deployment son:
 4. **Deployment:** GitHub Pages publica la nueva versión del sitio.
 5. **Verificación:** se comprueba que el sitio quede disponible públicamente.
 
-**Figura 203**  
+**Figura 206**  
 ![Landing Page Deployment Pipeline](assets/chapter7/landing-page-deployment-pipeline.png)
 
 #### Web Application
@@ -5716,7 +5900,7 @@ Las principales etapas del deployment son:
 4. **Deployment:** Vercel publica la aplicación en el entorno de producción.
 5. **Verificación:** el deployment queda identificado con el estado `Ready`, confirmando que la aplicación se encuentra disponible.
 
-**Figura 204**  
+**Figura 207**  
 ![Web Application Production Deployment](assets/chapter7/web-application-vercel-deployment.jpeg)
 
 #### Backend
@@ -5735,23 +5919,23 @@ Las principales etapas del deployment del Backend son:
 
 En los registros de Render se observa que el servicio se ejecuta utilizando el entorno `Production` y que la aplicación inicia correctamente.
 
-**Figura 205**  
+**Figura 208**  
 ![Backend Render Deployment](assets/chapter7/backend-render-deployment.jpeg)
 
 Como parte de la verificación del Backend se utilizó Swagger/OpenAPI, permitiendo visualizar los diferentes endpoints disponibles en la API de SEMS.
 
 Las siguientes evidencias muestran la documentación interactiva del servicio:
 
-**Figura 206**  
+**Figura 209**  
 ![Swagger Evidence 1](assets/chapter7/swagger-01.png)
 
-**Figura 207**  
+**Figura 210**  
 ![Swagger Evidence 2](assets/chapter7/swagger-02.png)
 
-**Figura 208**  
+**Figura 211**  
 ![Swagger Evidence 3](assets/chapter7/swagger-03.png)
 
-**Figura 209**  
+**Figura 212**  
 ![Swagger Evidence 4](assets/chapter7/swagger-04.png)
 
 
@@ -5900,6 +6084,8 @@ El flujo de notificación del proyecto puede resumirse de la siguiente manera:
 `Pipeline / Deployment → Execution Result → Status Notification → Team Review → Corrective Action`
 
 De esta manera, el equipo puede mantenerse informado sobre el estado de los procesos de integración y despliegue, reduciendo el tiempo necesario para identificar y corregir fallos que puedan afectar la estabilidad de SEMS.
+
+# Part III: Experiment-Driven Lifecycle
 
 # Capítulo VIII: Experiment-Driven Development
 
@@ -6135,7 +6321,7 @@ diseñarle uno que no se puede correr.
 
 **El efecto mínimo no es arbitrario.** El umbral de 30 puntos de H1 sale de la aritmética del
 negocio, no del gusto: el cargo por exceso de potencia en media tensión es de S/ 87.60 por kW-mes
-frente a S/ 58.40 por kW-mes de potencia contratada (sección 5.2.6). Evitar 10 kW de exceso en un
+frente a S/ 58.40 por kW-mes de potencia contratada (sección 5.2.7). Evitar 10 kW de exceso en un
 local ahorra S/ 876 al mes, muy por encima de los S/ 79.90 del plan Pro. Una mejora menor a 30
 puntos dejaría el ahorro esperado por debajo de lo que el cliente paga, y entonces el producto no
 se sostiene aunque el efecto fuera estadísticamente real.
@@ -6408,6 +6594,153 @@ sobre el papel: el producto funciona y está probado, pero no sabe mirarse a sí
 entre esta entrega y la siguiente es exactamente esa: pasar de **demostrar que el software hace lo
 que dice** —que es lo que prueban los capítulos VI y VII— a **demostrar que sirve para lo que fue
 hecho**, que es lo único que el cliente va a pagar.
+
+**Estado al cierre del TB2.** Las historias US45 a US49 están implementadas, probadas y en
+revisión para su despliegue (sección 8.3.3). El producto ya sabe mirarse a sí mismo: cada cruce
+del umbral se registra como episodio, cae al azar en un brazo y alimenta el panel de resultados.
+Lo que falta ya no es software, sino el piloto con locales reales, que es lo que la sección 8.4
+deja preparado para analizar sin cambiar nada del código.
+
+### 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
+
+El experimento no se construyó al margen del producto: viaja por el mismo *pipeline* del
+capítulo VII. Cada historia se desarrolló en una rama `feat/*`, entró por *Pull Request* contra
+`develop` (o `main` en la web y el *Landing Page*) y no se integra sin que el CI pase. Al integrarse,
+Render y Vercel despliegan solos, y la migración de la base de datos se aplica al arrancar la API.
+Que el experimento dependa del *pipeline* no es un detalle de forma: si una regla del episodio se
+rompe, la prueba que la fija falla en el CI antes de llegar a un local piloto.
+
+| Etapa | Qué verifica para el experimento | Herramienta |
+| :-- | :-- | :-- |
+| Integración continua | 29 pruebas unitarias del episodio, de la estadística y de los brazos; 7 de integración de punta a punta; las mismas contra PostgreSQL | GitHub Actions (`Backend CI`) |
+| Integración continua web | Pruebas del servicio del experimento y del registro de eventos, lint y *build* | GitHub Actions (`web-ci`) |
+| Entrega continua | La migración `ExperimentoDeAlertasDeDemanda` crea `al_demand_episodes`, `al_experiment_enrollments` y `an_product_events` al desplegar | EF Core Migrations, Render |
+| Despliegue continuo | La web publica la tarjeta de inscripción y el panel al integrarse en `main` | Vercel |
+| Monitoreo | Los eventos `threshold_crossed`, `alert_sent` y `episode_closed` quedan registrados con su hora, y el panel muestra los episodios en curso | `an_product_events`, panel del experimento |
+
+#### 8.3.3.1. To-Be Sprint Backlogs
+
+**Sprint 3 — Instrumentación del experimento**
+
+*Our focus is on* que el producto registre cada cruce del umbral como un episodio medible y
+decida al azar si avisa y cómo. *We believe it delivers* la capacidad de responder Q1 y Q3 con
+evidencia, *to* el equipo de producto y a los locales piloto. *This will be confirmed when* un local
+inscrito genera episodios repartidos en control, texto A y texto B, y el panel calcula la tasa de
+recuperación de cada brazo con su intervalo.
+
+| ID | User Story | Work item | Responsable | Estado |
+| :-- | :-- | :-- | :-- | :-- |
+| US45 | Episodio de demanda como entidad | Modelo `DemandEpisode`: apertura en el umbral, recuperación a los 30 minutos, cierre con dos lecturas bajas o a los 60 minutos | Encalada Salazar, Alexis | Done |
+| US45 | Episodio de demanda como entidad | Demanda del local como suma de sus medidores, no la de la última lectura | Encalada Salazar, Alexis | Done |
+| US46 | Registro de eventos de producto | Tabla `an_product_events` y puerto compartido para todos los módulos | Encalada Salazar, Alexis | Done |
+| US46 | Registro de eventos de producto | Eventos del servidor: `threshold_crossed`, `alert_suppressed`, `alert_sent`, `demand_recovered`, `episode_closed`, `account_registered`, `demand_rule_created`, `subscription_changed` | Encalada Salazar, Alexis | Done |
+| US46 | Registro de eventos de producto | Eventos de la web con lista cerrada y sin datos personales: `zone_breakdown_viewed`, `site_comparison_viewed`, `bill_estimate_viewed` | Encalada Salazar, Alexis | Done |
+| US47 | Asignación aleatoria de episodios | Sorteo 1:1:1 por episodio (1:1 sin zonas) y consentimiento por local | Encalada Salazar, Alexis | Done |
+| US47 | Asignación aleatoria de episodios | Corte de seguridad: aviso siempre por encima del 100 % y exclusión del episodio | Encalada Salazar, Alexis | Done |
+| US48 | Variante accionable del mensaje | Texto B: zona con más carga y kW que hay que bajar | Encalada Salazar, Alexis | Done |
+| US48 | Apertura del aviso | Enlace del correo con el episodio y registro de la primera apertura | Encalada Salazar, Alexis | Done |
+| US49 | Panel de resultados del experimento | Wilson, Newcombe, prueba z, Fisher exacto, correlación intraclase y efecto de diseño; exportación CSV | Encalada Salazar, Alexis | Done |
+| US49 | Panel de resultados del experimento | Pantalla de resultados, visible solo para los analistas configurados en el servidor | Encalada Salazar, Alexis | Done |
+| US50 | Notificación *push* | Aviso por *push* en la aplicación móvil (E3) | — | To-do |
+| US51 | Confirmación de acción | Botón «ya reduje carga» en la alerta | — | To-do |
+| US52 | Preferencia de canal | Elegir correo o *push* | — | To-do |
+| US53 | Informe mensual de ahorro verificado | Contraste del cargo por potencia con el mes anterior | — | To-do |
+
+#### 8.3.3.2. Implemented To-Be Landing Page Evidence
+
+El *Landing Page* no forma parte del alcance de E1 y E2, pero su acuerdo de servicio sí: el
+diseño de 8.2.7 exige que el uso de las lecturas para el experimento conste en él. Los términos
+publicados declaran ahora el registro de uso con identificadores opacos y las reglas del piloto,
+y describen la prueba gratis de 30 días que reemplazó al plan gratuito inexistente.
+
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+| :-- | :-- | :-- | :-- | :-- |
+| SEMS-Landing-Page | fix/prueba-de-30-dias | 533d055 | fix(terms): replace the free Starter plan with the 30-day trial | 01/12/2026 |
+| SEMS-Landing-Page | docs/terminos-del-piloto | 18d2cd5 | docs(terms): disclose usage analytics and the demand alert pilot | 01/12/2026 |
+
+#### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
+
+La aplicación web aporta tres piezas del experimento. La **tarjeta del piloto**, en la ficha de
+cada local, explica sin rodeos que parte de los avisos se retendrá y no deja inscribir el local
+sin marcar el consentimiento. La **apertura del aviso**: el correo de una alerta de demanda lleva
+el episodio en el enlace, y abrir la página registra la latencia. El **panel de resultados** muestra
+por brazo la proporción de recuperación a tiempo con su intervalo, las dos comparaciones con su
+valor p y si ya se alcanzó la muestra planificada.
+
+<strong>Figura 213</strong><br><img src="assets/images/tb2/web-experimento-inscripcion.png" alt="Tarjeta de inscripción al piloto" style="width: 100vw;">
+
+<strong>Figura 214</strong><br><img src="assets/images/tb2/web-experimento-resultados.png" alt="Panel de resultados del experimento" style="width: 100vw;">
+
+> Los números de la Figura 214 provienen de un ensayo técnico con lecturas simuladas en un entorno
+> local, hecho para comprobar el *pipeline* de datos de punta a punta. **No son resultados del
+> experimento**: el piloto con locales reales se analiza en la sección 8.4.
+
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+| :-- | :-- | :-- | :-- | :-- |
+| SEMS-Web-Application | feat/experimento-alertas-de-demanda | f44f4c0 | feat(tracking): send the client-side product events of the tracking plan | 01/12/2026 |
+| SEMS-Web-Application | feat/experimento-alertas-de-demanda | ec06161 | feat(experiment): enroll sites with consent and show the demand alert results | 01/12/2026 |
+| SEMS-Web-Application | feat/terminos-en-la-app | 0599d17 | feat(legal): link the terms and privacy policy from every screen | 01/12/2026 |
+| SEMS-Web-Application | feat/terminos-en-la-app | b5bf229 | feat(i18n): ask the API for the interface language | 01/12/2026 |
+
+#### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
+
+La aplicación móvil es la condición de E3 (canal *push*), que queda para el siguiente ciclo. En
+este hito se dejó lista para distribuirse a los locales piloto: compila contra el *backend* de
+producción, el CI genera el APK y se eliminaron los dos defectos que impedían entregarla a usuarios
+reales (credenciales precargadas y datos inventados en cuentas reales). También muestra la prueba
+gratis y paga los planes por el mismo checkout que la web (Figura 141).
+
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+| :-- | :-- | :-- | :-- | :-- |
+| SEMS-Mobile-App | fix/credenciales-y-ci | d85a6d3 | fix(auth): stop shipping a team member's real credentials | 01/12/2026 |
+| SEMS-Mobile-App | fix/credenciales-y-ci | 7943b06 | fix(auth): stop seeding fake data into real accounts on sign-in | 01/12/2026 |
+| SEMS-Mobile-App | fix/credenciales-y-ci | 10b4e26 | fix(config): build against production and stop versioning .env | 01/12/2026 |
+| SEMS-Mobile-App | fix/credenciales-y-ci | 517df4b | feat(subscription): show the free trial and pay plans through checkout | 01/12/2026 |
+| SEMS-Mobile-App | fix/credenciales-y-ci | 82c6564 | fix(alerts): drop an always-true null check | 01/12/2026 |
+| SEMS-Mobile-App | fix/credenciales-y-ci | 157db89 | ci: analyze, test and build the Android app on every change | 01/12/2026 |
+
+#### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
+
+El *backend* concentra la lógica del experimento, porque es el único lugar donde la medición no
+depende de que el usuario tenga una pestaña abierta.
+
+| Pieza | Dónde | Qué hace |
+| :-- | :-- | :-- |
+| `DemandEpisode` | Módulo Alerts, dominio | Unidad de análisis con las reglas de 8.2.3; el reloj es el de las lecturas, no el del servidor |
+| `ExperimentEnrollment` | Módulo Alerts, dominio | Consentimiento por local; nadie entra al piloto por defecto |
+| `IArmAssigner` | Módulo Alerts, puerto | Sorteo del brazo por episodio; las pruebas lo fijan para no depender del azar |
+| `ISiteLoadReader` | Puerto de Alerts implementado con Energy | Demanda del local como suma de sus medidores con dato de los últimos 15 minutos, y la zona con más carga para el texto B |
+| `ExperimentStatistics` | Módulo Alerts, aplicación | Wilson, Newcombe (método 10), prueba z, Fisher exacto, tamaño de muestra, correlación intraclase y efecto de diseño |
+| `IProductEventLog` | Compartido; implementado en Analytics | Registro de eventos de todos los módulos en una sola tabla; un fallo al registrar no tumba la operación |
+| Localización | Compartido | Mensajes en inglés por defecto y en español latinoamericano con `Accept-Language` |
+
+Las fórmulas estadísticas se contrastaron con valores publicados antes de confiar en ellas: los
+tamaños de muestra reproducen la tabla de 8.2.5 (17, 97, 19 y 39 por grupo), el intervalo de la
+diferencia reproduce el ejemplo de Newcombe (1998) para 56/70 frente a 48/80 (0.0524 a 0.3339) y
+la prueba de Fisher reproduce el ejemplo clásico de 3/4 frente a 1/4 (p = 0.4857).
+
+<strong>Figura 215</strong><br><img src="assets/images/tb2/api-swagger-experimento.png" alt="Endpoints del experimento en la documentación OpenAPI" style="width: 100vw;">
+
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+| :-- | :-- | :-- | :-- | :-- |
+| SEMS-Backend | feat/experimento-alertas-de-demanda | 68514bd | feat(analytics): record product events from the tracking plan | 01/12/2026 |
+| SEMS-Backend | feat/experimento-alertas-de-demanda | e9871a3 | feat(alerts): run the demand alert experiment with episodes and random arms | 01/12/2026 |
+| SEMS-Backend | feat/i18n-de-la-api | 549f330 | feat(i18n): answer API messages in English or Latin American Spanish | 01/12/2026 |
+
+#### 8.3.3.6. Team Collaboration Insights
+
+Commits por integrante desde el TB1 (08/10/2026) hasta el cierre de este hito, contados a partir
+del historial de cada repositorio en GitHub:
+
+| Integrante | Backend | Web | Landing | Móvil | Informe |
+| :-- | --: | --: | --: | --: | --: |
+| Encalada Salazar, Alexis (@Alexiz248) | 76 | 44 | 5 | 2 | 27 |
+| Noriega Collado, Jean Fabio (@dumbaskidd) | 9 | 0 | 0 | 30 | 0 |
+| Rojas Tello, Nestor Alonso (@nes-ro) | 3 | 0 | 0 | 3 | 3 |
+| Merino Ordinola, Winnie Lisbeth (@winniemerino) | 3 | 0 | 0 | 2 | 5 |
+| Ramos Cerdan, Elias Daniel (@eliocerdan) | 2 | 0 | 0 | 2 | 1 |
+
+> `<Agregar las capturas de GitHub Insights de cada repositorio para el periodo del TB2.>`
 
 ### 8.3.4. To-Be Validation Interviews
 
@@ -6831,9 +7164,189 @@ Las historias de usuario US45, US46, US47 y US49 complementan estas mejoras medi
 
 De esta manera, el diseño de validación To-Be mantiene una relación directa con las necesidades identificadas en los segmentos objetivo, orientando la evolución de SEMS hacia una experiencia más accesible, útil y enfocada en la eficiencia energética.
 
-# Conclusiones, Bibliografía y Anexos
+## 8.4. Experiment Aftermath & Analysis
 
-## Conclusiones
+### 8.4.1. Analysis and Interpretation of Results
+
+**Cómo se analiza.** Las reglas de decisión se fijaron antes de mirar los datos (8.2.5) y están
+codificadas en el panel, de modo que el resultado no depende de quién lo calcule:
+
+1. Entran al análisis los episodios cerrados o vencidos (más de 60 minutos desde el cruce). Los
+   que siguen en curso se cuentan aparte y los excluidos por el corte de seguridad no entran.
+2. Para cada brazo se calcula la proporción de recuperación a tiempo con su intervalo de Wilson
+   al 95 %.
+3. **E1** compara «con aviso» (A + B) contra control; **E2** compara B contra A. Para cada
+   comparación se informa la diferencia, su intervalo de Newcombe, la prueba z y la prueba exacta
+   de Fisher. Se decide con Fisher, porque con 17 a 29 episodios por grupo la aproximación normal
+   todavía no es de fiar.
+4. El tamaño requerido se corrige por agrupamiento: con la correlación intraclase estimada entre
+   locales se calcula el efecto de diseño y se multiplica el tamaño de 8.2.5.
+5. Hipótesis sostenida solo si la diferencia es significativa **y** alcanza el efecto mínimo
+   (30 puntos para E1). Una diferencia significativa menor que el efecto mínimo se informa como
+   tal: es real, pero no paga el producto.
+6. E2 se informa como exploratorio, tal como se decidió antes de empezar.
+
+**Resultados del piloto**
+
+| Comparación | Episodios (tratamiento / control) | Diferencia | IC 95 % | p (Fisher) | Decisión |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| E1: aviso frente a silencio | `<del panel al cerrar el piloto>` | | | | |
+| E2: texto B frente a texto A | `<del panel al cerrar el piloto>` | | | | |
+
+> El piloto empieza cuando los locales firman su inscripción; hasta la fecha de esta versión no
+> hay episodios de locales reales. La tabla se completa con lo que el panel muestre al cerrar las
+> cuatro semanas, y la interpretación se escribe después de ver los números, no antes.
+
+**Ensayo del piloto con datos sintéticos (no son resultados)**
+
+> ⚠️ **Todo lo que sigue es una simulación.** Los «responsables» son un programa que decide con
+> probabilidades fijadas por el equipo si baja la carga. Estos números **no** dicen si el aviso
+> funciona; dicen si el experimento está bien construido. Ningún dato se escribió en producción.
+
+Como las cuatro semanas del piloto no caben antes de esta entrega, se ensayó el piloto completo
+contra una base de datos aparte, con el script `tools/simulacion/ensayo-del-piloto.mjs` del
+backend. El script usa la API real de punta a punta: crea tres locales como los del diseño
+(8.2.4), los inscribe con consentimiento, envía lecturas cada cinco minutos y deja que **el
+servidor** abra los episodios, sortee el brazo y decida si avisa. Solo la reacción de la persona
+es simulada.
+
+| Parámetro | Valor |
+| :-- | :-- |
+| Locales | PIL-CAD-1 (200 kW), PIL-CAD-2 (160 kW), PIL-IND-1 (60 kW); 8, 8 y 7 episodios por semana |
+| Duración | 4 semanas por escenario, episodios entre 10:00 y 20:30 (hora de Lima) |
+| Reacción | Quien reacciona baja la carga entre 3 y 28 min después del cruce; quien no, entre 34 y 50 min |
+| Diferencias entre locales | +6, 0 y −6 puntos sobre la probabilidad del brazo (para que haya agrupamiento) |
+| Corte de seguridad | 6 % de los episodios de control superan lo contratado |
+| Semilla | 20261201 (el mismo número reproduce exactamente el ensayo) |
+
+Se corrieron dos escenarios, porque un análisis que siempre da «significativo» no sirve:
+
+- **Escenario A, el aviso funciona como supone H1:** 15 % de bajada a tiempo sin aviso, 55 % con
+  el texto A y 65 % con el texto B (los valores del cálculo de muestra de 8.2.5).
+- **Escenario B, el aviso no cambia nada:** 15 % en los tres brazos.
+
+| Escenario | Brazo | Episodios | Bajan en 30 min | Tasa | IC 95 % (Wilson) |
+| :-- | :-- | :-: | :-: | :-: | :-- |
+| A (con efecto) | Control | 31 | 5 | 16,1 % | 7,1 % – 32,6 % |
+| | A: valor medido | 35 | 21 | 60,0 % | 43,6 % – 74,5 % |
+| | B: texto accionable | 26 | 17 | 65,4 % | 46,2 % – 80,6 % |
+| B (sin efecto) | Control | 24 | 3 | 12,5 % | 4,3 % – 31,0 % |
+| | A: valor medido | 25 | 4 | 16,0 % | 6,4 % – 34,6 % |
+| | B: texto accionable | 42 | 7 | 16,7 % | 8,3 % – 30,6 % |
+
+| Escenario | Comparación | Diferencia | IC 95 % (Newcombe) | p (Fisher) | Lectura del panel |
+| :-- | :-- | :-: | :-- | :-: | :-- |
+| A (con efecto) | E1: aviso frente a silencio | +46,2 pp | +25,4 a +60,5 pp | < 0,001 | Hipótesis sostenida (supera el efecto mínimo de 30 pp) |
+| B (sin efecto) | E1: aviso frente a silencio | +3,9 pp | −15,9 a +17,3 pp | 0,753 | Sin diferencia; muestra incompleta (24 de 38 por grupo) |
+
+<strong>Figura 216</strong><br><img src="assets/images/tb2/ensayo-sintetico-con-efecto.png" alt="Panel del experimento con el ensayo sintético, escenario con efecto" style="width: 100vw;">
+
+<strong>Figura 217</strong><br><img src="assets/images/tb2/ensayo-sintetico-sin-efecto.png" alt="Panel del experimento con el ensayo sintético, escenario sin efecto" style="width: 100vw;">
+
+**Qué demuestra el ensayo y qué no.**
+
+- **El análisis detecta un efecto cuando existe y no lo inventa cuando no existe.** Con el mismo
+  código, el escenario A da una diferencia de 46 puntos con p < 0,001 y el B una de 4 puntos con
+  p = 0,75 y un intervalo que contiene el cero.
+- **El tamaño de muestra de 8.2.5 alcanza si el efecto es el supuesto.** Con 92 episodios en cuatro
+  semanas, el escenario A llega al tamaño requerido. En el B el panel avisa que la muestra es
+  insuficiente: con un efecto pequeño, cuatro semanas no bastan, que es justo la regla de extender
+  el piloto (8.5.1).
+- **El agrupamiento se mide.** El escenario B estimó una correlación intraclase de 0,041 y un efecto
+  de diseño de 2,2, que eleva el tamaño requerido de 17 a 38 por grupo. Sin esa corrección se
+  habría declarado suficiente una muestra que no lo es.
+- **El corte de seguridad funciona.** Un episodio de control que superó lo contratado recibió el
+  aviso y salió del análisis (escenario B).
+- **E2 sigue siendo exploratorio.** Aun con 10 puntos de diferencia real entre B y A, el ensayo no
+  la distingue (p = 0,79): confirma la decisión de 8.2.5 de no sacar conclusiones de E2 con este
+  piloto.
+- **No demuestra que el aviso funcione.** Las probabilidades del escenario A las puso el equipo.
+  La única forma de saber si H1 es cierta es el piloto con locales reales; la tabla «Resultados
+  del piloto» sigue vacía a propósito.
+
+### 8.4.2. Re-scored and Re-prioritized Question Backlog
+
+La primera re-puntuación no depende de los resultados sino del costo de responder, que cambió
+con lo construido en este hito. La re-puntuación por resultados se hace al cerrar E1.
+
+| Pregunta | Costo de responder antes | Costo de responder ahora | Motivo | Nueva prioridad |
+| :-- | :-- | :-- | :-- | :-- |
+| Q1 — ¿la alerta provoca la reducción? | Medio | **Bajo** | Episodio, sorteo y panel implementados; solo falta el piloto | **Ahora** |
+| Q3 — ¿la alerta accionable funciona mejor? | Bajo | **Bajo** | Texto B implementado sobre el mismo piloto | **Ahora** (exploratorio) |
+| Q5 — ¿se usa la vista por zona? | Bajo, pero sin usuarios | **Bajo** | El evento `zone_breakdown_viewed` ya se registra con cada visita | Sube de «Después» a **Siguiente** |
+| Q4 — ¿se entiende el desglose de la factura? | Bajo | **Bajo** | El evento `bill_estimate_viewed` permite elegir a quién entrevistar | **Siguiente** |
+| Q2 — ¿*push* en vez de correo? | Medio | Medio | La app móvil ya se distribuye, pero falta el servicio de *push* (US50) | **Siguiente** |
+| Q8 — ¿la instalación por zona es aceptable? | Alto | Alto | Sin cambios: exige trabajo de campo | Siguiente |
+| Q7 — ¿cuántas alertas antes de la fatiga? | Alto | Medio | `alert_sent` y `alert_opened` permiten medir la caída de aperturas por semana | Después |
+| Q6 — ¿cuánto se desplaza el consumo de punta? | Alto | Alto | Sigue necesitando dos meses y decenas de locales | Después |
+
+## 8.5. Continuous Learning
+
+### 8.5.1. Shareback Session Artifacts: Learning Workflow
+
+El aprendizaje no termina en el panel: cada semana del piloto se cierra con una sesión corta en
+la que el equipo comparte lo que los datos dicen y decide qué cambia.
+
+**Flujo de aprendizaje**
+
+1. **Recolectar.** El lunes se exporta el CSV de episodios de la semana anterior desde el panel.
+2. **Revisar exclusiones.** Se marcan los episodios que el sistema no puede saber que hay que
+   excluir: cortes de suministro y episodios que empezaron en los 30 minutos siguientes al cierre
+   del local (8.2.4).
+3. **Analizar.** Se leen en el panel las tasas por brazo y el ritmo de episodios. Si en la segunda
+   semana el ritmo está por debajo de 15 episodios semanales, se extiende el piloto a seis semanas
+   (8.2.5), sin mirar todavía la diferencia entre brazos.
+4. **Compartir.** Sesión de 30 minutos con todo el equipo y, cuando sea posible, con un
+   responsable de un local piloto.
+5. **Decidir y registrar.** Cada aprendizaje se escribe en una tarjeta y, si cambia algo, se
+   convierte en historia del backlog.
+
+**Tarjeta de aprendizaje** (se llena una por hallazgo)
+
+| Campo | Contenido |
+| :-- | :-- |
+| Creíamos que | `<la hipótesis o el supuesto de partida>` |
+| Observamos | `<el dato, con la cifra y su intervalo>` |
+| Por lo tanto aprendimos | `<lo que cambia en nuestra comprensión>` |
+| Y por eso vamos a | `<la decisión: seguir, ajustar el texto, ampliar la muestra, abandonar>` |
+| Evidencia | `<enlace al CSV o a la captura del panel>` |
+
+**Roles en la sesión.** Quien analiza presenta los números; quien construyó la funcionalidad
+explica qué podría estar midiendo mal; quien habla con los locales trae lo que dijeron. Ninguna
+decisión de producto se toma con una semana de datos de un solo local.
+
+## 8.6. To-Be Software Platform Pre-launch
+
+### 8.6.1. About-the-Product Intro Video
+
+| Dato | Valor |
+| :-- | :-- |
+| Enlace | `<Pendiente: video de pre-lanzamiento con el estado To-Be>` |
+| Duración | `<mm:ss>` |
+| Contenido mínimo | Prueba gratis de 30 días, inscripción al piloto con consentimiento, alerta accionable, testimonio de un entrevistado de validación |
+
+### 8.6.2. Resumen usando Gees FrameWork
+
+> `<Pendiente: resumen del producto To-Be con el Gees Framework, según el formato visto en clase.>`
+
+## Matriz de Evaluación Ética y de Impacto
+
+La matriz aplica el formato del Anexo F del enunciado a SEMS. Cada fila parte de una decisión real
+del producto o de un hallazgo de este hito, no de riesgos genéricos.
+
+| Dimensión | Identificación de riesgos e impactos | Evaluación del impacto (¿a quién afecta y cuánto?) | Estrategias de mitigación y acciones de diseño |
+| :-- | :-- | :-- | :-- |
+| 1. Salud pública y seguridad | **Negativo:** una recomendación de «apagar equipos» puede llevar a cortar refrigeración o climatización, con riesgo para la cadena de frío y el confort térmico. En el piloto, el grupo de control no recibe aviso y podría terminar en un pico mayor. **Positivo:** avisar a tiempo evita sobrecargas del tablero. | Consumidores (alimentos), trabajadores del local y el propio local. Magnitud alta si se apaga refrigeración; acotada en el piloto. | El texto accionable solo sugiere carga no esencial (aire acondicionado adicional, iluminación de exhibición) y nunca refrigeración. Corte de seguridad: por encima del 100 % de lo contratado se avisa siempre y el episodio sale del análisis. Consentimiento escrito por local. |
+| 2. Inclusión y accesibilidad | **Negativo:** el producto exige medidores, conectividad y entender una tarifa con cargo por potencia, que excluye a quien no tiene formación eléctrica. **Positivo:** traduce la tarifa a acciones concretas. | Propietarios de establecimientos independientes, el segmento con menos recursos. Magnitud media. | Interfaz en inglés y español latinoamericano, atributos ARIA, textos en lenguaje llano, aplicación móvil, plan Básico de S/ 29.90 con 30 días de prueba sin tarjeta. |
+| 3. Impacto social y cultural | **Negativo:** el consumo por zona podría usarse para vigilar o culpar al personal de un área. Un exceso de alertas desgasta la atención. | Trabajadores de los locales. Magnitud media. | Los datos se agregan por local y zona, nunca por persona. Silencio de 30 minutos entre avisos del mismo nivel. La fatiga de alertas es una pregunta del backlog (Q7) y no un supuesto. |
+| 4. Impacto económico | **Positivo:** evitar 10 kW de exceso ahorra unos S/ 876 al mes en media tensión. **Negativo:** si el ahorro no supera lo que cuesta el plan y los medidores, el cliente pierde dinero; prometer ahorro sin comprobarlo sería engañoso. | Pequeños negocios. Magnitud alta para quien paga sin ahorrar. | El efecto mínimo de E1 se fijó en la economía del cliente (8.2.1), no en la significancia. El *Landing Page* no promete un ahorro garantizado. La prueba gratis deja comprobarlo antes de pagar, y ningún plan se activa sin cobro confirmado. |
+| 5. Impacto ambiental | **Positivo:** bajar o desplazar la demanda de punta reduce la generación de punta del sistema, la más cara y contaminante. **Negativo:** los medidores son hardware que termina como residuo, y el servicio consume cómputo. | Medio ambiente urbano. Magnitud media. | Monolito modular en lugar de ocho microservicios: menos infraestructura encendida. Se reutilizan los medidores que el local ya tenga. El desplazamiento real se medirá (Q6) antes de presentarlo como beneficio. |
+| 6. Enfoque global | **Negativo:** la API, la base de datos y la web se alojan en proveedores en la nube fuera del Perú, lo que expone los datos a otras jurisdicciones. | Todos los usuarios. Magnitud media. | Tratamiento según la Ley 29733, declarado en los términos. Minimización: los eventos de producto llevan identificadores opacos y nunca correo ni nombre; al borrar una cuenta se anonimizan. Contraseñas solo como resumen; transporte cifrado. |
+| 7. Revelación de peligros y responsabilidad | **Hallazgos reales de este hito:** la aplicación móvil traía precargadas las credenciales reales de un integrante; el registro y el inicio de sesión en el móvil sembraban datos inventados en cuentas reales; un plan de pago podía activarse sin cobrar; las claves de Stripe no están configuradas en producción. | Usuarios reales y el integrante cuya cuenta quedó expuesta. Magnitud alta. | Todos se corrigieron por *Pull Request* y quedaron registrados en este informe (5.2.5, 5.5) en lugar de ocultarse. La credencial expuesta debe cambiarse aunque ya no esté en el código, porque sigue en el historial del repositorio. Lo que no se pudo resolver (Stripe) se declara como deuda DT08 y no se presenta como funcionando. |
+
+# Conclusiones
+
+## Conclusiones y recomendaciones
 
 **Sobre el segmento y el problema.** El sector comercial concentra 9 157,3 GWh anuales, el 17,18 %
 de la venta nacional de energía eléctrica a cliente final. A diferencia del residencial, enfrenta
@@ -6866,19 +7379,95 @@ error producía facturas estimadas favorables al cliente y nadie lo habría nota
 haber verificado en la fuente primaria la cifra de participación del sector comercial en lugar de
 aceptar un dato de circulación frecuente que resultó no coincidir con el anuario oficial.
 
+**Sobre el TB2: de demostrar que el software funciona a poder demostrar que sirve.** Los
+capítulos VI y VII prueban que SEMS hace lo que dice: 707 pruebas automatizadas, CI en los tres
+productos y despliegue continuo. El capítulo VIII agrega lo que faltaba: el producto ahora registra
+cada cruce del umbral como un episodio, decide al azar si avisa y cómo, y calcula con intervalos y
+pruebas exactas si el aviso provoca la bajada. Las hipótesis del Lean UX Process (1.2.2.3) dejaron
+de ser afirmaciones y pasaron a tener un criterio de rechazo escrito antes de ver los datos.
+
+**Sobre lo que todavía no sabemos.** La hipótesis central (H1: el aviso al 85 % hace reducir carga
+a tiempo) no está confirmada ni refutada: el piloto con locales reales empieza cuando estos firmen
+su inscripción. Presentar como resultado el ensayo técnico de la Figura 214 habría sido más
+cómodo y deshonesto; por eso la sección 8.4.1 queda preparada para recibir los datos y no
+rellenada con supuestos. Lo que sí se hizo fue ensayar el piloto con datos sintéticos (8.4.1): el
+análisis encuentra el efecto cuando se lo pone y no lo inventa cuando no está, así que el día que
+lleguen los datos reales el panel los va a leer bien.
+
+**Sobre la responsabilidad profesional.** La revisión previa a la entrega encontró defectos que no
+se veían en una demostración y que comprometían a usuarios reales: credenciales de un integrante
+dentro de la aplicación móvil, datos inventados sembrados en cuentas reales y planes de pago que se
+activaban sin cobrar. Se corrigieron y se registraron en el informe (5.2.5, 5.5 y la Matriz de
+Evaluación Ética y de Impacto). El criterio fue el mismo que en el primer hito con la regla de hora
+punta: un defecto que nadie habría notado sigue siendo un defecto.
+
 > Las conclusiones se amplían en cada entrega.
 
-## Recomendaciones
+**Recomendaciones**
 
-- Cerrar la deuda técnica DT01 a DT05 antes del segundo hito, empezando por el envío de `siteId`
-  desde la aplicación web, que hoy impide dar de alta dispositivos contra la API.
-- Automatizar la ejecución de las 68 pruebas en cada *Pull Request*.
-- Incorporar pruebas de la aplicación web, hoy inexistentes.
-- Instrumentar el producto para poder medir los objetivos declarados en el capítulo III.
+- Ejecutar el piloto de cuatro semanas con tres locales, dos de cadena y uno independiente, y
+  completar 8.4.1 con lo que muestre el panel.
+- Configurar las claves de Stripe en producción antes de vender (DT08): hoy la prueba gratis
+  funciona, pero nadie puede pagar al terminarla.
+- Distribuir la aplicación móvil con Firebase App Distribution a partir del APK que genera el CI y
+  construir la notificación *push* (US50), que es la condición del experimento E3.
+- Cambiar la contraseña de la cuenta cuya credencial estuvo publicada en la aplicación móvil:
+  salió del código, pero sigue en el historial del repositorio.
+- Repetir la re-puntuación del backlog de preguntas (8.4.2) al cerrar E1, con los resultados.
 
-## Bibliografía
+## Video App Validation
+
+La validación de la aplicación móvil con usuarios se hace distribuyéndola con Firebase App
+Distribution. El APK de *release* se descarga del *workflow* `Mobile CI` (artefacto
+`sems-android-apk`), ya compilado contra el *backend* de producción.
+
+**Recorrido de la aplicación (disponible).** Antes de la validación con usuarios se grabó un
+recorrido de la versión de este hito por las ocho pantallas que usará el responsable del local:
+inicio de sesión, resumen, monitoreo, alertas de demanda accionables, dispositivos, suscripción
+con prueba gratis, analítica y configuración. Se grabó contra la base de ensayo de 8.4.1, así que
+las lecturas y las alertas son simuladas.
+
+| Dato | Valor |
+| :-- | :-- |
+| Enlace | [sems-app-validation.mp4](assets/videos/sems-app-validation.mp4) |
+| Duración | 00:57 |
+| Contenido | Recorrido de la app en un entorno de ensayo con lecturas simuladas |
+
+**Validación con usuarios (pendiente).** Falta la sesión con responsables de locales que
+instalen el APK por Firebase App Distribution. Ese video es el que valida la app; el recorrido
+anterior solo muestra qué se va a validar.
+
+| Dato | Valor |
+| :-- | :-- |
+| Enlace | `<Pendiente: video de la validación con Firebase App Distribution>` |
+| Duración | `<mm:ss>` |
+| Participantes | `<Responsables de locales que instalaron la app>` |
+
+## Video About-the-Team
+
+| Dato | Valor |
+| :-- | :-- |
+| Enlace (Microsoft Stream) | `<Pendiente>` |
+| Enlace (YouTube) | `<Pendiente>` |
+| Duración | `<mm:ss>` |
+
+| Sección | Inicio (hh:mm:ss) |
+| :-- | :-- |
+| Presentación de cada integrante | `<Pendiente>` |
+| Proceso de trabajo y sesiones reales | `<Pendiente>` |
+| Testimonios: actividades, logros y competencias | `<Pendiente>` |
+
+# Bibliografía
 
 > Referencias en formato APA. Se amplía en cada entrega.
+
+- Association for Computing Machinery & IEEE Computer Society. (1999). *Software engineering code of ethics and professional practice* (Versión 5.2). https://ethics.acm.org/code-of-ethics/software-engineering-code/
+- Congreso de la República del Perú. (2011). *Ley N.º 29733, Ley de Protección de Datos Personales*. Diario Oficial El Peruano.
+- Fisher, R. A. (1935). *The design of experiments*. Oliver & Boyd.
+- Kohavi, R., Tang, D., & Xu, Y. (2020). *Trustworthy online controlled experiments: A practical guide to A/B testing*. Cambridge University Press.
+- Kish, L. (1965). *Survey sampling*. John Wiley & Sons.
+- Newcombe, R. G. (1998). Interval estimation for the difference between independent proportions: Comparison of eleven methods. *Statistics in Medicine, 17*(8), 873–890. https://doi.org/10.1002/(SICI)1097-0258(19980430)17:8<873::AID-SIM779>3.0.CO;2-I
+- Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. *Journal of the American Statistical Association, 22*(158), 209–212. https://doi.org/10.1080/01621459.1927.10502953
 
 - Bass, L., Clements, P., & Kazman, R. (2021). *Software architecture in practice* (4th ed.). Addison-Wesley.
 - Evans, E. (2003). *Domain-driven design: Tackling complexity in the heart of software*. Addison-Wesley.
@@ -6893,10 +7482,9 @@ aceptar un dato de circulación frecuente que resultó no coincidir con el anuar
 - Organismo Supervisor de la Inversión en Energía y Minería. (s. f.). *Anexo B: Opciones tarifarias y condiciones de aplicación de las tarifas a usuario final*. OSINERGMIN. https://www.osinergmin.gob.pe/Resoluciones/pdf/ANEXO_B_Resolucion_1908.pdf
 - Organismo Supervisor de la Inversión en Energía y Minería. (s. f.). *Pliegos tarifarios aplicables al cliente final*. OSINERGMIN. https://www.osinergmin.gob.pe/seccion/institucional/regulacion-tarifaria/pliegos-tarifarios/electricidad/pliegos-tarifiarios-cliente-final
 
-## Anexos
+# Anexos
 
-
-**Anexo A. Videos**
+## Anexo A. Videos de Exposiciones
 
 | Entrega | Video | URL | Duración |
 | :-- | :-- | :-- | :-- |
@@ -6905,8 +7493,13 @@ aceptar un dato de circulación frecuente que resultó no coincidir con el anuar
 | TB1 | About-the-Web | [About The Web.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202317099_upc_edu_pe/IQCiqj1V0NFNR6a36M-WqL9ZAdBirps-UGO2j2cbT-akfcM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7s9ZfI) | 08:49 |
 | TB1 | About-the-Team | `<URL>` | `<mm:ss>` |
 | TB1 | Evidencia de entrevistas | `<URL>` | `<mm:ss>` |
+| AV2 | Exposición | `<URL privado de Microsoft Stream>` | `<mm:ss>` |
+| TB2 | Exposición | `<URL privado de Microsoft Stream>` | `<mm:ss>` |
+| TB2 | About-the-Product (pre-lanzamiento) | `<URL>` | `<mm:ss>` |
+| TB2 | App Validation (recorrido con datos de ensayo) | [sems-app-validation.mp4](assets/videos/sems-app-validation.mp4) | 00:57 |
+| TB2 | About-the-Team | `<URL>` | `<mm:ss>` |
 
-**Anexo B. Enlaces del proyecto**
+## Anexo B. Enlaces del proyecto
 
 | Recurso | URL |
 | :-- | :-- |
@@ -6916,6 +7509,7 @@ aceptar un dato de circulación frecuente que resultó no coincidir con el anuar
 | Repositorio de la aplicación web | <https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Web-Application> |
 | Repositorio de la API | <https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Backend> |
 | Repositorio de la aplicación móvil | <https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Mobile-App> |
+| Términos y condiciones | <https://sems-diseno-de-experimentos.github.io/SEMS-Landing-Page/terms.html> |
 | Landing Page desplegado | <https://sems-diseno-de-experimentos.github.io/SEMS-Landing-Page/> |
 | Aplicación web desplegada | <https://sems-web-application-fyld.vercel.app/>|
 | API desplegada | <https://sems-backend-diseno.onrender.com> |
