@@ -7367,6 +7367,62 @@ la que el equipo comparte lo que los datos dicen y decide qué cambia.
 explica qué podría estar midiendo mal; quien habla con los locales trae lo que dijeron. Ninguna
 decisión de producto se toma con una semana de datos de un solo local.
 
+**Tarjetas de aprendizaje del ensayo técnico**
+
+A partir del ensayo con datos sintéticos documentado en la sección 8.4.1, se identificaron aprendizajes relacionados con el funcionamiento de la instrumentación, el análisis estadístico y los mecanismos de seguridad del proceso experimental.
+
+#### Learning Card 01 - Funcionamiento del análisis experimental
+
+| Campo | Contenido |
+| :-- | :-- |
+| Creíamos que | El panel de experimentación permitiría distinguir escenarios con efecto de aquellos sin diferencias significativas. |
+| Observamos | El escenario sintético con efecto presentó una diferencia de 46.2 puntos porcentuales, mientras que el escenario sin efecto presentó una diferencia de 3.9 puntos porcentuales. |
+| Por lo tanto aprendimos | El mecanismo de análisis permite diferenciar los escenarios simulados de acuerdo con las condiciones configuradas. |
+| Y por eso vamos a | Mantener el procedimiento de análisis establecido para la evaluación de los episodios reales. |
+| Evidencia | Sección 8.4.1 - Figuras 216 y 217. |
+
+#### Learning Card 02 - Tamaño de muestra
+
+| Campo | Contenido |
+| :-- | :-- |
+| Creíamos que | El tamaño de muestra calculado permitiría evaluar las diferencias esperadas durante el experimento. |
+| Observamos | En el escenario sintético sin efecto se identificó una correlación intraclase de 0.041 y un efecto de diseño de 2.2, incrementando el tamaño requerido de 17 a 38 episodios por grupo. |
+| Por lo tanto aprendimos | La dependencia entre episodios de un mismo establecimiento debe considerarse al determinar el tamaño de muestra. |
+| Y por eso vamos a | Mantener el ajuste por agrupamiento y aplicar las reglas de extensión del piloto cuando corresponda. |
+| Evidencia | Sección 8.4.1 - Ensayo del piloto con datos sintéticos. |
+
+#### Learning Card 03 - Seguridad del grupo de control
+
+| Campo | Contenido |
+| :-- | :-- |
+| Creíamos que | El corte de seguridad permitiría proteger a los establecimientos ante episodios que superen la potencia contratada. |
+| Observamos | Durante el escenario sintético B, un episodio del grupo de control recibió el aviso de seguridad y fue excluido del análisis. |
+| Por lo tanto aprendimos | El mecanismo respondió conforme a la regla de seguridad establecida en el diseño experimental. |
+| Y por eso vamos a | Conservar el corte de seguridad como condición obligatoria durante la ejecución de los experimentos. |
+| Evidencia | Sección 8.4.1 - Ensayo del escenario B. |
+
+#### Learning Card 04 - Alcance del experimento E2
+
+| Campo | Contenido |
+| :-- | :-- |
+| Creíamos que | La comparación entre las variantes de alerta permitiría obtener información sobre la utilidad de las recomendaciones accionables. |
+| Observamos | El ensayo sintético no permitió distinguir estadísticamente una diferencia de 10 puntos porcentuales entre las variantes. |
+| Por lo tanto aprendimos | El tamaño de muestra del piloto presenta limitaciones para detectar diferencias pequeñas entre las variantes de alerta. |
+| Y por eso vamos a | Mantener E2 como un experimento exploratorio y evaluar la necesidad de ampliar la muestra en ciclos posteriores. |
+| Evidencia | Sección 8.4.1 - Análisis del ensayo sintético. |
+
+**Integración del aprendizaje con el Product Backlog**
+
+Los aprendizajes técnicos permiten orientar las siguientes decisiones del ciclo de vida del producto:
+
+- Mantener la instrumentación de episodios y eventos de interacción.
+- Conservar los mecanismos de asignación aleatoria de los experimentos.
+- Aplicar los criterios estadísticos definidos previamente.
+- Mantener las condiciones de seguridad de los participantes.
+- Evaluar las funcionalidades de acuerdo con las prioridades establecidas en el Question Backlog.
+
+De esta manera, SEMS incorpora un proceso de aprendizaje continuo que vincula la experimentación, el análisis de información y la evolución del producto, diferenciando la verificación técnica de la validación de las hipótesis de negocio.
+
 ## 8.6. To-Be Software Platform Pre-launch
 
 ### 8.6.1. About-the-Product Intro Video
