@@ -7294,19 +7294,43 @@ Se corrieron dos escenarios, porque un análisis que siempre da «significativo�
 
 ### 8.4.2. Re-scored and Re-prioritized Question Backlog
 
-La primera re-puntuación no depende de los resultados sino del costo de responder, que cambió
-con lo construido en este hito. La re-puntuación por resultados se hace al cerrar E1.
+La actualización del Question Backlog considera los avances realizados durante la implementación de SEMS y la disponibilidad de componentes que facilitan la ejecución de los experimentos.
 
-| Pregunta | Costo de responder antes | Costo de responder ahora | Motivo | Nueva prioridad |
-| :-- | :-- | :-- | :-- | :-- |
-| Q1 — ¿la alerta provoca la reducción? | Medio | **Bajo** | Episodio, sorteo y panel implementados; solo falta el piloto | **Ahora** |
-| Q3 — ¿la alerta accionable funciona mejor? | Bajo | **Bajo** | Texto B implementado sobre el mismo piloto | **Ahora** (exploratorio) |
-| Q5 — ¿se usa la vista por zona? | Bajo, pero sin usuarios | **Bajo** | El evento `zone_breakdown_viewed` ya se registra con cada visita | Sube de «Después» a **Siguiente** |
-| Q4 — ¿se entiende el desglose de la factura? | Bajo | **Bajo** | El evento `bill_estimate_viewed` permite elegir a quién entrevistar | **Siguiente** |
-| Q2 — ¿*push* en vez de correo? | Medio | Medio | La app móvil ya se distribuye, pero falta el servicio de *push* (US50) | **Siguiente** |
-| Q8 — ¿la instalación por zona es aceptable? | Alto | Alto | Sin cambios: exige trabajo de campo | Siguiente |
-| Q7 — ¿cuántas alertas antes de la fatiga? | Alto | Medio | `alert_sent` y `alert_opened` permiten medir la caída de aperturas por semana | Después |
-| Q6 — ¿cuánto se desplaza el consumo de punta? | Alto | Alto | Sigue necesitando dos meses y decenas de locales | Después |
+Se mantienen los cuatro criterios de evaluación establecidos en la sección 8.1.4: confianza, riesgo, impacto e interés. Adicionalmente, se considera el costo de responder cada pregunta, debido a que la instrumentación y los componentes desarrollados permiten reducir el esfuerzo necesario para obtener información.
+
+| ID | Confianza | Riesgo | Impacto | Interés | Puntuación | Costo anterior | Costo actual | Prioridad operativa anterior | Nueva prioridad operativa |
+| :-- | --: | --: | --: | --: | --: | :-- | :-- | :-- | :-- |
+| Q1 | 1 | 5 | 5 | 5 | 20 | Medio | Bajo | Ahora | Ahora |
+| Q3 | 2 | 5 | 5 | 4 | 18 | Bajo | Bajo | Ahora | Ahora (exploratorio) |
+| Q2 | 4 | 4 | 5 | 5 | 16 | Medio | Medio | Siguiente | Siguiente |
+| Q8 | 2 | 4 | 4 | 4 | 16 | Alto | Alto | Siguiente | Siguiente |
+| Q4 | 3 | 3 | 4 | 4 | 14 | Bajo | Bajo | Siguiente | Siguiente |
+| Q6 | 2 | 3 | 4 | 3 | 14 | Alto | Alto | Después | Después |
+| Q7 | 2 | 3 | 3 | 3 | 13 | Alto | Medio | Después | Después |
+| Q5 | 3 | 2 | 3 | 3 | 11 | Bajo | Bajo | Después | Siguiente |
+
+**Justificación de la repriorización**
+
+| ID | Justificación |
+| :-- | :-- |
+| Q1 | La implementación del registro de episodios, la asignación aleatoria y el panel de experimentación reduce el esfuerzo técnico necesario para ejecutar el piloto. |
+| Q3 | La incorporación de la variante de alerta accionable permite evaluar esta pregunta dentro del mismo proceso experimental de E1. |
+| Q2 | La disponibilidad de la aplicación móvil facilita la futura evaluación de las preferencias de notificación, aunque se requiere el servicio de notificaciones push. |
+| Q8 | La evaluación de la aceptación de la instalación por zona continúa dependiendo de actividades de campo. |
+| Q4 | El evento `bill_estimate_viewed` facilita la identificación de usuarios que interactúan con la estimación de facturación eléctrica. |
+| Q6 | La evaluación del desplazamiento del consumo energético requiere periodos de observación más amplios. |
+| Q7 | Los eventos `alert_sent` y `alert_opened` permiten analizar la frecuencia de alertas y el comportamiento de apertura de los usuarios. |
+| Q5 | El evento `zone_breakdown_viewed` reduce la dificultad de recopilar información sobre el uso de las visualizaciones por zona. |
+
+**Análisis de la nueva priorización**
+
+Las preguntas Q1 y Q3 conservan la mayor prioridad debido a su relación directa con la propuesta de valor de SEMS.
+
+La pregunta Q5 pasa a la categoría Siguiente, debido a que la instrumentación implementada facilita la recolección de información sobre el comportamiento de los usuarios.
+
+La pregunta Q7 presenta una reducción en el costo de responder gracias al registro de eventos relacionados con el envío y apertura de alertas.
+
+La actualización del backlog distingue entre la prioridad de aprendizaje y la viabilidad operativa de cada investigación. Los puntajes de confianza, riesgo, impacto e interés se mantienen mientras no exista nueva evidencia de field que justifique su modificación.
 
 ## 8.5. Continuous Learning
 
