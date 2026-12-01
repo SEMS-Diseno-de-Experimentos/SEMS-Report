@@ -97,6 +97,11 @@ Universidad Peruana de Ciencias Aplicadas
 | 0.3.7 | 30/11/26 | @Alexiz248 | docs: registrar los defectos encontrados en la revisión de noviembre |
 | 0.3.8 | 01/12/26 | @Alexiz248 | docs: actualizar las cifras de pruebas, CI y despliegue |
 | 0.4.0 | 01/12/26 | @Alexiz248 | docs: reestructurar el informe según el enunciado del TB2 (Partes I a III, 5.2.4 Acuerdo de Servicio, 8.3.3 a 8.6, Matriz de Evaluación Ética y de Impacto) |
+| 0.4.1 | 01/12/26 | @eliocerdan | docs: actualizar los criterios de evaluación y priorización del Question Backlog |
+| 0.4.2 | 01/12/26 | @eliocerdan | docs: actualizar el Re-scored and Re-prioritized Question Backlog |
+| 0.4.3 | 01/12/26 | @eliocerdan | docs: incorporar tarjetas de aprendizaje continuo basadas en los ensayos técnicos |
+| 0.4.4 | 01/12/26 | @eliocerdan | docs: incorporar el resumen de la plataforma To-Be |
+| 0.4.5 | 01/12/26 | @eliocerdan | docs: actualizar los aportes individuales del Student Outcome correspondientes al AV2 y TB2 |
 
 # Project Report Collaboration Insights
 
