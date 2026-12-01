@@ -6973,6 +6973,22 @@ La validación de la aplicación móvil con usuarios se hace distribuyéndola co
 Distribution. El APK de *release* se descarga del *workflow* `Mobile CI` (artefacto
 `sems-android-apk`), ya compilado contra el *backend* de producción.
 
+**Recorrido de la aplicación (disponible).** Antes de la validación con usuarios se grabó un
+recorrido de la versión de este hito por las ocho pantallas que usará el responsable del local:
+inicio de sesión, resumen, monitoreo, alertas de demanda accionables, dispositivos, suscripción
+con prueba gratis, analítica y configuración. Se grabó contra la base de ensayo de 8.4.1, así que
+las lecturas y las alertas son simuladas.
+
+| Dato | Valor |
+| :-- | :-- |
+| Enlace | [sems-app-validation.mp4](assets/videos/sems-app-validation.mp4) |
+| Duración | 00:57 |
+| Contenido | Recorrido de la app en un entorno de ensayo con lecturas simuladas |
+
+**Validación con usuarios (pendiente).** Falta la sesión con responsables de locales que
+instalen el APK por Firebase App Distribution. Ese video es el que valida la app; el recorrido
+anterior solo muestra qué se va a validar.
+
 | Dato | Valor |
 | :-- | :-- |
 | Enlace | `<Pendiente: video de la validación con Firebase App Distribution>` |
@@ -7032,7 +7048,7 @@ Distribution. El APK de *release* se descarga del *workflow* `Mobile CI` (artefa
 | AV2 | Exposición | `<URL privado de Microsoft Stream>` | `<mm:ss>` |
 | TB2 | Exposición | `<URL privado de Microsoft Stream>` | `<mm:ss>` |
 | TB2 | About-the-Product (pre-lanzamiento) | `<URL>` | `<mm:ss>` |
-| TB2 | App Validation | `<URL>` | `<mm:ss>` |
+| TB2 | App Validation (recorrido con datos de ensayo) | [sems-app-validation.mp4](assets/videos/sems-app-validation.mp4) | 00:57 |
 | TB2 | About-the-Team | `<URL>` | `<mm:ss>` |
 
 ## Anexo B. Enlaces del proyecto
