@@ -2691,6 +2691,11 @@ request* y, en el *backend*, con una prueba que falla sin la corrección:
 | 20 | Web | Cinco llamadas no coincidían con el contrato de la API: el consumo diario se agrupaba por día UTC y no por día de Lima, la baja de un medidor usaba un *endpoint* inexistente, el estado de un hallazgo se leía de un campo que no existe, el pago enviaba el plan con otra clave y el *token* se decodificaba como *base64* y no *base64url*. La analítica, además, leía varios campos con nombres que la API no publica | Web #6 y #7 | Verificado en el navegador contra la API; la aplicación web no tiene suite automatizada |
 | 21 | Web | La pantalla prometía lo que el plan no daba: cupo de 3 y 10 dispositivos cuando el plan incluye 10 y 50, "Plus" como nombre de un plan inexistente, la última lectura de cada medidor fija en cero, la hora en la zona del navegador, la fecha de renovación confundida con la de cancelación y etiquetas en castellano con la interfaz en inglés | Web #8 | Verificado en el navegador contra la API |
 | 22 | Web | Al fallar el alta de un dispositivo el formulario no decía nada; el `409` del cupo de medidores se explicaba como un código de serie incorrecto; la meta mensual de consumo solo vivía en el navegador aunque la API ya la guarda | Web #9 | Verificado en el navegador contra la API, incluida la meta leída desde un segundo navegador sin datos locales |
+| 23 | Alerts | El correo de una alerta de consumo del módulo de energía guardaba en el registro de notificaciones un identificador que no existe en `al_alerts`. En producción esas 42 filas impedían crear la clave foránea, la migración fallaba en cada arranque (SQLSTATE 23503) y toda la API respondía `500` | Backend #27 | `MigrationTests.ForeignKeys_NotificationLogOfAnEnergyAlert_DoNotBlockTheMigration` (contra PostgreSQL) y `NotificationServiceTests` |
+| 24 | Web | Los paneles, el gráfico de 14 días, el ahorro por quincena y el reporte de 30 días se calculaban con las últimas 200 lecturas: con siete equipos eso son tres días, y con un medidor que reporta cada 15 minutos, unas horas | Web #10 | `energy.service.test.js` |
+| 25 | Web | Las alertas de demanda llegaban como `CRITICAL` y `WARNING` y la pantalla las mostraba las dos como severidad media y tipo "Umbral": el aviso que dispara el cargo por potencia de todo el mes se veía igual que cualquier otro | Web #10 | `alerts.service.test.js` |
+| 26 | Landing | Los siete botones que llevan a la aplicación apuntaban a un dominio que responde `404`, y la tabla de planes mostraba otro catálogo (S/ 0, S/ 149 y S/ 399) en lugar del que se cobra (S/ 29.90, S/ 79.90 y S/ 129.90) | Landing #1 | Verificado en el navegador, en escritorio y en móvil |
+| 27 | Pruebas | La prueba de la proyección de factura calculaba el mes en UTC y el motor en hora de Lima: fallaba las cinco últimas horas de cada mes cuya duración no coincide con la del siguiente | Backend #31 | La propia `InsightEngineTests` |
 
 Además de las correcciones, el *pipeline* del *backend* ejecuta desde el PR #23 la suite completa también
 contra PostgreSQL 16, que es el motor de producción: hasta entonces solo se probaba sobre SQLite, que
@@ -2994,6 +2999,12 @@ PostgreSQL porque el equipo de desarrollo no tiene Docker disponible. Tampoco se
 *InMemory* de *Entity Framework Core* porque no aplica índices únicos, y sin ellos las pruebas de RUC,
 código de local, código de medidor y correo duplicados no tendrían validez. El esquema se crea a partir
 del modelo con `EnsureCreated` y los planes se cargan con el mismo `PlanSeeder` de producción.
+
+Desde noviembre de 2026 el CI ejecuta además la suite entera contra PostgreSQL 16, en un servicio de
+GitHub Actions que no requiere Docker en las máquinas del equipo: las migraciones se aplican una vez a
+una base plantilla y cada fábrica de pruebas recibe una copia. SQLite acepta cosas que PostgreSQL
+rechaza (fechas sin zona horaria en columnas `timestamptz`, por ejemplo), y ese segundo trabajo es el
+que las detecta.
 
 El token se obtiene como lo haría un cliente: registro e inicio de sesión contra `/api/v1/auth`. El
 *webhook* de Stripe se prueba con eventos firmados con el secreto de prueba, de modo que la verificación
@@ -5166,7 +5177,7 @@ que las secciones siguientes se lean sabiendo dónde hay evidencia y dónde hay 
 
 | Producto | Repositorio | Integración continua | Entrega y despliegue | Monitoreo |
 | :-- | :-- | :-- | :-- | :-- |
-| Backend (ASP.NET Core 8) | SEMS-Backend | `Backend CI` en GitHub Actions: *restore*, *build* en Release y 582 pruebas en cada `pull_request` y `push` a `develop` y `main` | Imagen Docker en dos etapas, desplegada sola en Render | Logs de Render, más `/health`, `/health/ready` y `/metrics` publicados por la propia API |
+| Backend (ASP.NET Core 8) | SEMS-Backend | `Backend CI` en GitHub Actions: *restore*, *build* en Release y la suite completa (623 pruebas al 1 de diciembre de 2026) en cada `pull_request` y `push` a `develop` y `main`, dos veces: sobre SQLite y sobre PostgreSQL 16, el motor de producción | Imagen Docker en dos etapas, desplegada sola en Render | Logs de Render, más `/health`, `/health/ready` y `/metrics` publicados por la propia API |
 | Landing Page (HTML/CSS/JS) | SEMS-Landing-Page | Sin pipeline: el sitio no se compila ni tiene pruebas | `Deploy to GitHub Pages`: publica solo en cada `push` a `main` | Historial del *workflow* y disponibilidad de la URL |
 | Web Application (Vue 3 + Vite) | SEMS-Web-Application | **Ninguna.** `npm run lint` y `npm run build` se ejecutan a mano (DT05) | Vercel construye y publica solo desde la rama conectada | Estado `Ready` del *deployment* en Vercel |
 | Mobile Application (Flutter) | SEMS-Mobile-App | **Ninguna.** `flutter analyze` y `flutter test` se ejecutan a mano (DT06) | **Ninguno.** No hay construcción ni distribución a tienda | Ninguno |
@@ -5222,7 +5233,7 @@ sobre el historial real de los cinco repositorios, contando solo *commits* que n
 | Práctica | Cómo se verificó | Resultado |
 | :-- | :-- | :-- |
 | GitFlow y *feature branching* | Ramas remotas de cada repositorio | Solo el *backend* la aplica de verdad: trabaja sobre `develop` con ramas `feat/…` que entran por *pull request*. Su rama `main` se reintegró en `develop` en el PR 14 y se borró, de modo que `develop` es hoy la rama por defecto. Los otros cuatro repositorios trabajan con una sola rama `main` |
-| *Pull requests* | *Pull requests* abiertos en SEMS-Backend | 11 en total, con la puerta de CI obligatoria; ninguna integración a `develop` por *push* directo |
+| *Pull requests* | *Pull requests* abiertos en SEMS-Backend | 31 al 1 de diciembre de 2026, con la puerta de CI obligatoria; ninguna integración a `develop` por *push* directo |
 | *Conventional Commits* | Prefijo `feat`/`fix`/`docs`/`test`/`refactor`/`chore`/`ci` en el asunto | Backend 48 de 52 (92 %), Landing Page 2 de 2 (100 %), Web Application 3 de 5 (60 %), Reporte 51 de 89 (57 %), Mobile Application 0 de 3 (0 %) |
 | *Semantic Versioning* | Etiquetas del repositorio | Una sola: `v2.0.0` en SEMS-Backend, por la migración de Java a ASP.NET Core. El resto de repositorios no etiqueta versiones |
 
@@ -5802,7 +5813,7 @@ conviene dejarlo explícito porque comparten el nombre:
 | Qué vigilan | La demanda eléctrica del local del cliente | La salud del propio sistema |
 | Quién las recibe | El responsable del establecimiento | El equipo de desarrollo |
 | Cómo llegan | Correo disparado por el evento de dominio `AlertTriggered`, más el listado en la aplicación | Estado rojo del *workflow* en GitHub Actions, estado del *deployment* en Vercel y Render, y los correos que esas plataformas envían a quien integró el cambio |
-| Qué las sostiene | 582 pruebas, entre ellas `DemandAlertEndpointsTests` y `DemandChargePreventionFlowTests` | La revisión manual del equipo |
+| Qué las sostiene | 623 pruebas, entre ellas `DemandAlertEndpointsTests` y `DemandChargePreventionFlowTests` | La revisión manual del equipo |
 
 Las primeras son una funcionalidad del producto, especificada en US29 y US30 y verificada en el
 capítulo VI. Las segundas son el objeto de esta sección.
@@ -5833,8 +5844,8 @@ De esta manera, el equipo puede mantenerse informado sobre el estado de los proc
 
 # Capítulo VIII: Experiment-Driven Development
 
-Los capítulos VI y VII demuestran que el producto hace lo que dice hacer: 582 pruebas verdes, 70.5 %
-de cobertura y un *pipeline* que no deja entrar una rama rota. Nada de eso dice si el producto sirve
+Los capítulos VI y VII demuestran que el producto hace lo que dice hacer: 623 pruebas verdes (582 en la
+medición de cobertura del 2 de noviembre, que dio 70.5 %) y un *pipeline* que no deja entrar una rama rota. Nada de eso dice si el producto sirve
 para lo que fue construido. Este capítulo se ocupa de esa otra pregunta, y la trata como lo que es:
 algo que se mide, no algo que se argumenta.
 
@@ -5852,7 +5863,7 @@ importante que necesitamos aprender primero», y es lo que este capítulo convie
 
 | Dimensión | Estado |
 | :-- | :-- |
-| Backend | **Construido:** ASP.NET Core 8, monolito modular de ocho contextos, 582 pruebas verdes, 70.5 % de cobertura de líneas, en la rama `develop`. **Desplegado:** Render sirve el código del *release* —el Swagger en línea publica las rutas nuevas—, pero sin base de datos: `/health/ready` responde `503` |
+| Backend | **Construido:** ASP.NET Core 8, monolito modular de ocho contextos, 623 pruebas verdes (70.5 % de cobertura de líneas en la medición del 2 de noviembre), en la rama `develop`. **Desplegado:** Render sirve el código del *release* —el Swagger en línea publica las rutas nuevas—, con la base en Supabase; desde el 30 de noviembre de 2026 `/health/ready` responde `200` y el registro, el inicio de sesión y la recuperación de contraseña funcionan en producción |
 | Aplicación web | **Construido:** Vue 3 + Vite con registro, organización, locales, zonas, medidores, reglas de demanda, factura estimada, consumo por zona y comparación entre locales. **Desplegado:** Vercel sirve ya la versión comercial, pero en modo demostración: no llega a llamar al *backend* |
 | Aplicación móvil | Iniciada (48 archivos Dart) y sin distribución |
 | Landing Page | Publicada en GitHub Pages |
