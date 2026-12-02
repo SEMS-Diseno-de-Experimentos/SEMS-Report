@@ -1822,11 +1822,21 @@ User Flow:
 
 ### 4.5.1. Android Mobile Applications Prototyping
 
-> `<Enlace al prototipo de Android.>`
+El prototipo de Android es la propia aplicación en Flutter: en lugar de un prototipo navegable en
+Figma, el equipo pasó de los mock-ups de 4.4.3 a una versión funcional conectada al backend.
+
+| Dato | Valor |
+| :-- | :-- |
+| Recorrido de la aplicación | [sems-app-validation.mp4](https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Report/blob/main/assets/videos/sems-app-validation.mp4) |
+| Instalable (APK) | Artefacto `sems-android-apk` del *workflow* [Mobile CI](https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Mobile-App/actions/workflows/mobile-ci.yml) |
+| Repositorio | <https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Mobile-App> |
 
 ### 4.5.2. iOS Mobile Applications Prototyping
 
-> `<Enlace al prototipo de iOS.>`
+No se construyó un prototipo para iOS. La aplicación está hecha en Flutter, que permite compilarla
+para iOS, pero el equipo no contó con un equipo Mac ni con una cuenta de desarrollador de Apple para
+generarla y distribuirla. Los mock-ups de 4.4.3 siguen las convenciones de navegación de iOS y son
+la referencia de diseño para esa plataforma.
 
 ## 4.6. Web Applications UX/UI Design
 
@@ -2291,7 +2301,7 @@ segundo motor.
 | :-- | :-- | :-- | :-- |
 | Control de versiones | Git | 2.4x | <https://git-scm.com> |
 | Alojamiento y colaboración | GitHub | — | <https://github.com> |
-| Gestión del producto | `<Pivotal Tracker / Jira / Trello>` | — | `<URL del tablero>` |
+| Gestión del producto | Jira Software | — | <https://upc-team-m57tll9j.atlassian.net/jira/software/projects/HU/list/?filter=allissues&jql=project%20%3D%20%22HU%22%20ORDER%20BY%20created%20DESC> |
 | Editor de código | Visual Studio Code | 1.9x | <https://code.visualstudio.com> |
 | Entorno del backend | .NET SDK | 8.0 | <https://dotnet.microsoft.com> |
 | Entorno de la web | Node.js | 20 LTS | <https://nodejs.org> |
