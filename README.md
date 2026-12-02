@@ -7646,9 +7646,8 @@ anterior solo muestra qué se va a validar.
 
 | Dato | Valor |
 | :-- | :-- |
-| Enlace (Microsoft Stream) | `<Pendiente>` |
-| Enlace (YouTube) | `<Pendiente>` |
-| Duración | `<mm:ss>` |
+| Enlace | [energix-about-the-team-tb2.mp4](https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Report/blob/main/assets/videos/energix-about-the-team-tb2.mp4) |
+| Duración | 07:35 |
 
 | Sección | Inicio (hh:mm:ss) |
 | :-- | :-- |
@@ -7693,10 +7692,10 @@ anterior solo muestra qué se va a validar.
 | TB1 | About-the-Team | `<URL>` | `<mm:ss>` |
 | TB1 | Evidencia de entrevistas | `<URL>` | `<mm:ss>` |
 | AV2 | Exposición | `<URL privado de Microsoft Stream>` | `<mm:ss>` |
-| TB2 | Exposición | `<URL privado de Microsoft Stream>` | `<mm:ss>` |
+| TB2 | Exposición | [energix-expo-tb2.mp4](https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Report/blob/main/assets/videos/energix-expo-tb2.mp4) | 15:16 |
 | TB2 | About-the-Product (pre-lanzamiento) | [sems-about-the-product-tb2.mp4](https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Report/blob/main/assets/videos/sems-about-the-product-tb2.mp4) | 00:49 |
 | TB2 | App Validation (recorrido con datos de ensayo) | [sems-app-validation.mp4](assets/videos/sems-app-validation.mp4) | 00:57 |
-| TB2 | About-the-Team | `<URL>` | `<mm:ss>` |
+| TB2 | About-the-Team | [energix-about-the-team-tb2.mp4](https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Report/blob/main/assets/videos/energix-about-the-team-tb2.mp4) | 07:35 |
 
 ## Anexo B. Enlaces del proyecto
 
