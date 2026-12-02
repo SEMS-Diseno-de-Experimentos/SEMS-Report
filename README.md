@@ -4193,7 +4193,7 @@ Pregunta: ¿Recomendaría SEMS a otro propietario de un establecimiento similar 
 | URL del video | [Ver video en SharePoint](https://drive.google.com/drive/folders/1w_WQyLCHmkiup2mhkWzIvfTI0g4gWi6J?usp=sharing) |
 | Timing de inicio | 00:25                                                                                                                                                                      |
 | Duración | 13:50                                                                                                                                                                      |
-| Screenshot | <img src="assets\images\interviews\needfinding\validation-interviews-2.png" alt="Captura Entrevista Valia" width="250">                                                    |
+| Screenshot | <img src="assets/images/interviews/needfinding/validation-interviews-2.png" alt="Captura Entrevista Valia" width="250">                                                    |
 
 **Resumen de la entrevista**
 
@@ -4281,7 +4281,7 @@ Valoración General: La plataforma se consideró una solución potencialmente ú
 | URL del video | [Ver video en SharePoint](https://drive.google.com/drive/folders/1w_WQyLCHmkiup2mhkWzIvfTI0g4gWi6J?usp=sharing) |
 | Timing de inicio | 00:00 |
 | Duración | 10:00 |
-| Screenshot | <img src="assets\images\interviews\needfinding\validation-interviews-1.png" alt="Captura Entrevista Yuli" width="250"> |
+| Screenshot | <img src="assets/images/interviews/needfinding/validation-interviews-1.png" alt="Captura Entrevista Yuli" width="250"> |
 
 **Resumen de la entrevista**
 
