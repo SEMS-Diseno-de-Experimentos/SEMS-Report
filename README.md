@@ -7453,9 +7453,15 @@ De esta manera, SEMS incorpora un proceso de aprendizaje continuo que vincula la
 
 | Dato | Valor |
 | :-- | :-- |
-| Enlace | `<Pendiente: video de pre-lanzamiento con el estado To-Be>` |
-| Duración | `<mm:ss>` |
+| Enlace | [sems-about-the-product-tb2.mp4](https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Report/blob/main/assets/videos/sems-about-the-product-tb2.mp4) |
+| Duración | 00:49 |
 | Contenido mínimo | Prueba gratis de 30 días, inscripción al piloto con consentimiento, alerta accionable, testimonio de un entrevistado de validación |
+
+El video recorre lo que el producto suma en este hito: la prueba gratis de 30 días, la
+inscripción de un local al piloto con consentimiento, la alerta accionable que nombra la zona y
+los kW por bajar, y el panel de resultados del experimento. Se grabó sobre el entorno de ensayo de
+8.4.1, así que las cifras del panel son simuladas y el propio video lo indica. Falta el testimonio
+de un entrevistado de validación, que el equipo agregará cuando tenga su autorización.
 
 ### 8.6.2. Resumen usando Gees FrameWork
 
@@ -7688,7 +7694,7 @@ anterior solo muestra qué se va a validar.
 | TB1 | Evidencia de entrevistas | `<URL>` | `<mm:ss>` |
 | AV2 | Exposición | `<URL privado de Microsoft Stream>` | `<mm:ss>` |
 | TB2 | Exposición | `<URL privado de Microsoft Stream>` | `<mm:ss>` |
-| TB2 | About-the-Product (pre-lanzamiento) | `<URL>` | `<mm:ss>` |
+| TB2 | About-the-Product (pre-lanzamiento) | [sems-about-the-product-tb2.mp4](https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Report/blob/main/assets/videos/sems-about-the-product-tb2.mp4) | 00:49 |
 | TB2 | App Validation (recorrido con datos de ensayo) | [sems-app-validation.mp4](assets/videos/sems-app-validation.mp4) | 00:57 |
 | TB2 | About-the-Team | `<URL>` | `<mm:ss>` |
 
