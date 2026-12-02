@@ -103,6 +103,7 @@ Universidad Peruana de Ciencias Aplicadas
 | 0.4.4 | 01/12/26 | @eliocerdan | docs: incorporar el resumen de la plataforma To-Be |
 | 0.4.5 | 01/12/26 | @eliocerdan | docs: actualizar los aportes individuales del Student Outcome correspondientes al AV2 y TB2 |
 | 0.4.6 | 02/12/26 | @Alexiz248 | docs: completar los Collaboration Insights, actualizar las pruebas a 709, registrar las alertas en español y revisar el estado de la auditoría UX recibida |
+| 0.5.0 | 02/12/26 | @Alexiz248 | docs: cerrar el informe del TB2 con los videos de la exposición, About-the-Team y About-the-Product, los enlaces del tablero y los prototipos, y los Student Outcome del equipo |
 
 # Project Report Collaboration Insights
 
@@ -7658,11 +7659,15 @@ anterior solo muestra qué se va a validar.
 | Enlace | [energix-about-the-team-tb2.mp4](https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Report/blob/main/assets/videos/energix-about-the-team-tb2.mp4) |
 | Duración | 07:35 |
 
-| Sección | Inicio (hh:mm:ss) |
+El video está ordenado por integrante: cada uno se presenta en su propio tramo.
+
+| Integrante | Inicio (hh:mm:ss) |
 | :-- | :-- |
-| Presentación de cada integrante | `<Pendiente>` |
-| Proceso de trabajo y sesiones reales | `<Pendiente>` |
-| Testimonios: actividades, logros y competencias | `<Pendiente>` |
+| Encalada Salazar, Alexis | 00:00:00 |
+| Merino Ordinola, Winnie Lisbeth | 00:00:47 |
+| Noriega Collado, Jean Fabio | 00:02:25 |
+| Rojas Tello, Nestor Alonso | 00:05:42 |
+| Ramos Cerdan, Elias Daniel | 00:06:37 |
 
 # Bibliografía
 
@@ -7695,12 +7700,12 @@ anterior solo muestra qué se va a validar.
 
 | Entrega | Video | URL | Duración |
 | :-- | :-- | :-- | :-- |
-| TB1 | Exposición | `<URL privado de Microsoft Stream>` | `<mm:ss>` |
+| TB1 | Exposición | Sin enlace registrado | — |
 | TB1 | About-the-Product | [About The Product.mp4](https://drive.google.com/file/d/1SeW9uNyC9-8mRB1SelsoQhsQTjGhZHvT/view?usp=sharing) | 00:30 |
 | TB1 | About-the-Web | [About The Web.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202317099_upc_edu_pe/IQCiqj1V0NFNR6a36M-WqL9ZAdBirps-UGO2j2cbT-akfcM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7s9ZfI) | 08:49 |
-| TB1 | About-the-Team | `<URL>` | `<mm:ss>` |
-| TB1 | Evidencia de entrevistas | `<URL>` | `<mm:ss>` |
-| AV2 | Exposición | `<URL privado de Microsoft Stream>` | `<mm:ss>` |
+| TB1 | About-the-Team | Sin enlace registrado | — |
+| TB1 | Evidencia de entrevistas | Enlaces por entrevista en [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas) | — |
+| AV2 | Exposición | Sin enlace registrado | — |
 | TB2 | Exposición | [energix-expo-tb2.mp4](https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Report/blob/main/assets/videos/energix-expo-tb2.mp4) | 15:16 |
 | TB2 | About-the-Product (pre-lanzamiento) | [sems-about-the-product-tb2.mp4](https://github.com/SEMS-Diseno-de-Experimentos/SEMS-Report/blob/main/assets/videos/sems-about-the-product-tb2.mp4) | 00:49 |
 | TB2 | App Validation (recorrido con datos de ensayo) | [sems-app-validation.mp4](assets/videos/sems-app-validation.mp4) | 00:57 |
