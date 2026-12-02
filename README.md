@@ -102,6 +102,7 @@ Universidad Peruana de Ciencias Aplicadas
 | 0.4.3 | 01/12/26 | @eliocerdan | docs: incorporar tarjetas de aprendizaje continuo basadas en los ensayos técnicos |
 | 0.4.4 | 01/12/26 | @eliocerdan | docs: incorporar el resumen de la plataforma To-Be |
 | 0.4.5 | 01/12/26 | @eliocerdan | docs: actualizar los aportes individuales del Student Outcome correspondientes al AV2 y TB2 |
+| 0.4.6 | 02/12/26 | @Alexiz248 | docs: completar los Collaboration Insights, actualizar las pruebas a 709, registrar las alertas en español y revisar el estado de la auditoría UX recibida |
 
 # Project Report Collaboration Insights
 
@@ -128,7 +129,19 @@ Se reestructuró el informe según el enunciado del TB2: Partes I a III, el Acue
 de campo (entrevistas To-Be, resultados del piloto, videos) quedan marcadas como pendientes y no
 se completan con supuestos.
 
-> `<Agregar la captura de GitHub Insights del repositorio del informe para AV2 y TB2.>`
+Commits al repositorio del informe por integrante, contados en la rama principal según la API de
+GitHub al 02/12/2026 (incluye los commits hechos con correos no vinculados a una cuenta):
+
+| Integrante | Commits al informe |
+| :-- | --: |
+| Encalada Salazar, Alexis (@Alexiz248) | 68 |
+| Noriega Collado, Jean Fabio (@dumbaskidd) | 26 |
+| Rojas Tello, Nestor Alonso (@nes-ro) | 21 |
+| Ramos Cerdan, Elias Daniel (@eliocerdan) | 14 |
+| Merino Ordinola, Winnie Lisbeth (@winniemerino) | 13 |
+
+El número de commits mide cuántas veces se guardaron cambios, no el tamaño del trabajo: un
+commit puede ser una coma o una sección entera.
 
 # Tabla de contenidos
 
@@ -2683,7 +2696,7 @@ cambiaba el plan sin cobrar; ahora pasa por el checkout, igual que la aplicació
 | Endpoints | 132 |
 | Módulos | 8 |
 | Tablas | 38 |
-| Pruebas | 707 automatizadas (unitarias, de integración, BDD y de sistema), en verde contra SQLite y PostgreSQL |
+| Pruebas | 709 automatizadas al 02/12/2026 (460 unitarias, 189 de integración, 54 BDD y 6 de sistema), en verde contra SQLite y PostgreSQL |
 | Idiomas de la API | Inglés por defecto; español latinoamericano (es-419) con la cabecera `Accept-Language` |
 
 **Estado de la implementación por módulo**
@@ -5400,21 +5413,21 @@ Usar un criterio uniforme: marcar los obligatorios con una leyenda explicada o i
 
 #### 6.4.2.4. Resumen de modificaciones para subsanar hallazgos
 
-A partir de los hallazgos se definieron las siguientes modificaciones para SEMS. Su implementación está pendiente.
+A partir de los hallazgos se definieron las siguientes modificaciones para SEMS. El estado se revisó contra el código de la aplicación web el 02/12/2026: una está resuelta, cuatro lo están en parte y el resto sigue pendiente.
 
 | Hallazgo(s) | Modificación propuesta | Prioridad | Estado | Evidencia de cierre requerida |
 | :-- | :-- | :-- | :-- | :-- |
-| 1–2 | Mostrar errores y confirmaciones por cada operación de dispositivos y alertas | Alta | Pendiente | Capturas del fallo y del reintento exitoso, con referencia al cambio |
-| 3 | Confirmar el estado del pago con el servidor antes de anunciar éxito | Alta | Pendiente | Resultado de pago pendiente, confirmado y no confirmado en entorno de pruebas |
-| 4–5 | Identificar interruptores y completar nombre y gestión de foco de los diálogos | Alta | Pendiente | Árbol de accesibilidad y registro del recorrido con teclado |
+| 1–2 | Mostrar errores y confirmaciones por cada operación de dispositivos y alertas | Alta | Parcial: el formulario de dispositivos ya muestra el motivo del error; las operaciones de alertas todavía no | Capturas del fallo y del reintento exitoso, con referencia al cambio |
+| 3 | Confirmar el estado del pago con el servidor antes de anunciar éxito | Alta | Resuelto (web PR #11): el plan lo aplica el servidor cuando Stripe confirma el cobro; el navegador ya no lo cambia al volver del pago | Resultado de pago pendiente, confirmado y no confirmado en entorno de pruebas |
+| 4–5 | Identificar interruptores y completar nombre y gestión de foco de los diálogos | Alta | Parcial: los interruptores muestran su etiqueta y tienen rol `switch` (web PR #11 y #15); los diálogos tienen `aria-modal` pero aún no nombre accesible ni gestión de foco | Árbol de accesibilidad y registro del recorrido con teclado |
 | 6 | Ajustar altura y desplazamiento del formulario móvil si se confirma el recorte | Media | Por verificar | Captura a 390 × 844 px y comprobación de acceso a todos los controles |
 | 7 y 9 | Orientar la recuperación ante fallos de acceso, registro y verificación | Media | Pendiente | Mensajes por tipo de error y opción de solicitar otro enlace |
 | 8 | Confirmar la eliminación de medios de pago y comunicar su resultado | Media | Pendiente | Confirmación antes de retirar una tarjeta de prueba y resultado posterior |
-| 10–11 | Unificar etiquetas de tipos y traducir perfiles de consumo | Media | Pendiente | Formulario y tarjeta coherentes en español e inglés |
+| 10–11 | Unificar etiquetas de tipos y traducir perfiles de consumo | Media | Parcial: los perfiles de consumo ya se muestran en español e inglés (web PR #9) | Formulario y tarjeta coherentes en español e inglés |
 | 12 | Sincronizar los datos adicionales del dispositivo o advertir que son locales | Media | Pendiente | Comparación entre navegadores o aviso explícito de almacenamiento local |
 | 13 | Acercar el guardado al selector de segmento y avisar de cambios pendientes | Media | Pendiente | Cambio de segmento y confirmación de persistencia |
 | 14 | Corregir el destino o la etiqueta del enlace sobre Energix | Media | Pendiente | Enlace y sección de destino con contenido coherente |
-| 15 | Incorporar recuperación ante permisos de cámara denegados | Media | Pendiente | Estado de error con reintento y alternativa manual |
+| 15 | Incorporar recuperación ante permisos de cámara denegados | Media | Parcial: se informa que no hay acceso a la cámara, sin reintento ni alternativa manual | Estado de error con reintento y alternativa manual |
 | 16 | Identificar de forma uniforme los campos obligatorios y opcionales | Media | Pendiente | Formulario antes de enviar y validación de campos |
 
 # Capítulo VII: DevOps Practices
@@ -6759,21 +6772,27 @@ la prueba de Fisher reproduce el ejemplo clásico de 3/4 frente a 1/4 (p = 0.485
 | SEMS-Backend | feat/experimento-alertas-de-demanda | 68514bd | feat(analytics): record product events from the tracking plan | 01/12/2026 |
 | SEMS-Backend | feat/experimento-alertas-de-demanda | e9871a3 | feat(alerts): run the demand alert experiment with episodes and random arms | 01/12/2026 |
 | SEMS-Backend | feat/i18n-de-la-api | 549f330 | feat(i18n): answer API messages in English or Latin American Spanish | 01/12/2026 |
+| SEMS-Backend | feat/alertas-en-espanol | 69b01d0 | feat(alerts): store a Spanish version of alert titles and messages | 01/12/2026 |
+| SEMS-Web-Application | fix/alertas-en-espanol-y-switches | 93fe102 | fix(ui): show alerts in Spanish and keep the toggle knob inside its track | 01/12/2026 |
 
 #### 8.3.3.6. Team Collaboration Insights
 
-Commits por integrante desde el TB1 (08/10/2026) hasta el cierre de este hito, contados a partir
-del historial de cada repositorio en GitHub:
+Commits por integrante en la rama principal de cada repositorio, según la API de GitHub al
+02/12/2026. Incluye los commits hechos con correos no vinculados a una cuenta de GitHub, que la
+página de Insights no atribuye a nadie (por ejemplo, 137 de los 152 commits de Jean Fabio en la
+aplicación móvil):
 
-| Integrante | Backend | Web | Landing | Móvil | Informe |
-| :-- | --: | --: | --: | --: | --: |
-| Encalada Salazar, Alexis (@Alexiz248) | 76 | 44 | 5 | 2 | 27 |
-| Noriega Collado, Jean Fabio (@dumbaskidd) | 9 | 0 | 0 | 30 | 0 |
-| Rojas Tello, Nestor Alonso (@nes-ro) | 3 | 0 | 0 | 3 | 3 |
-| Merino Ordinola, Winnie Lisbeth (@winniemerino) | 3 | 0 | 0 | 2 | 5 |
-| Ramos Cerdan, Elias Daniel (@eliocerdan) | 2 | 0 | 0 | 2 | 1 |
+| Integrante | Backend | Web | Landing | Móvil | Informe | Total |
+| :-- | --: | --: | --: | --: | --: | --: |
+| Encalada Salazar, Alexis (@Alexiz248) | 120 | 58 | 9 | 27 | 68 | 282 |
+| Noriega Collado, Jean Fabio (@dumbaskidd) | 9 | 0 | 0 | 152 | 26 | 187 |
+| Rojas Tello, Nestor Alonso (@nes-ro) | 3 | 0 | 0 | 21 | 21 | 45 |
+| Merino Ordinola, Winnie Lisbeth (@winniemerino) | 3 | 0 | 0 | 22 | 13 | 38 |
+| Ramos Cerdan, Elias Daniel (@eliocerdan) | 4 | 0 | 0 | 22 | 14 | 40 |
 
-> `<Agregar las capturas de GitHub Insights de cada repositorio para el periodo del TB2.>`
+Los repositorios se reparten por especialidad: el backend y la web concentran los commits de
+Alexis, la aplicación móvil los de Jean Fabio, y el informe reúne a los cinco integrantes. El
+número de commits mide cuántas veces se guardaron cambios, no el tamaño del trabajo.
 
 ### 8.3.4. To-Be Validation Interviews
 
@@ -7554,7 +7573,7 @@ haber verificado en la fuente primaria la cifra de participación del sector com
 aceptar un dato de circulación frecuente que resultó no coincidir con el anuario oficial.
 
 **Sobre el TB2: de demostrar que el software funciona a poder demostrar que sirve.** Los
-capítulos VI y VII prueban que SEMS hace lo que dice: 707 pruebas automatizadas, CI en los tres
+capítulos VI y VII prueban que SEMS hace lo que dice: 709 pruebas automatizadas, CI en los tres
 productos y despliegue continuo. El capítulo VIII agrega lo que faltaba: el producto ahora registra
 cada cruce del umbral como un episodio, decide al azar si avisa y cómo, y calcula con intervalos y
 pruebas exactas si el aviso provoca la bajada. Las hipótesis del Lean UX Process (1.2.2.3) dejaron
