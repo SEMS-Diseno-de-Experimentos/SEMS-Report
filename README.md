@@ -1833,10 +1833,9 @@ Figma, el equipo pasó de los mock-ups de 4.4.3 a una versión funcional conecta
 
 ### 4.5.2. iOS Mobile Applications Prototyping
 
-No se construyó un prototipo para iOS. La aplicación está hecha en Flutter, que permite compilarla
-para iOS, pero el equipo no contó con un equipo Mac ni con una cuenta de desarrollador de Apple para
-generarla y distribuirla. Los mock-ups de 4.4.3 siguen las convenciones de navegación de iOS y son
-la referencia de diseño para esa plataforma.
+En este hito no se generó una versión para iOS. La aplicación está hecha en Flutter, que permite
+compilarla para iOS desde el mismo código, pero el CI solo produce el APK de Android. Los mock-ups de
+4.4.3 siguen las convenciones de navegación de iOS y son la referencia de diseño para esa plataforma.
 
 ## 4.6. Web Applications UX/UI Design
 
